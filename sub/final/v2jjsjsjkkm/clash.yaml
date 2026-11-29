@@ -465,15 +465,10 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@mehrosaboran`", server: 20.166.121.63, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: RoARJLTlMJOFVIuQ, udp: true, tfo: false}
-  - {name: "@mehrosaboran", server: ipfast.kingmna.com, port: 443, type: trojan, password: Z-jckziI1rW4yrUMorrv0Q, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER, headers: {Host: cdn.akamai.steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@mehrosaboran 2", server: ipfast.kingmna.com, port: 443, type: trojan, password: Z-jckziI1rW4yrUMorrv0Q, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER, headers: {Host: cdn.akamai.steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@mehrosaboran 3", server: ipfast.kingmna.com, port: 443, type: trojan, password: Z-jckziI1rW4yrUMorrv0Q, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER, headers: {Host: cdn.akamai.steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@mehrosaboran 4", server: ipfast.kingmna.com, port: 443, type: trojan, password: Z-jckziI1rW4yrUMorrv0Q, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER, headers: {Host: cdn.akamai.steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@mehrosaboran 5", server: ipfast.kingmna.com, port: 443, type: trojan, password: Z-jckziI1rW4yrUMorrv0Q, sni: cdn.akamai.steamstatic.com, skip-cert-verify: false, network: ws, ws-opts: {path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER, headers: {Host: cdn.akamai.steamstatic.com}}, udp: true, tfo: false}
-  - {name: "@mehrosaboran 6", server: 172.64.154.113, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227, servername: freeceshi6.frii.site, network: ws, ws-opts: {path: "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome?ed#Telegram---mehrosaboran", headers: {Host: freeceshi6.frii.site}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@mehrosaboran` 2", server: rial-ge2.torshikhoone.ir, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 7c89d64c-5e6d-4c25-ba54-97ae754ebb33, servername: tgju.org, host: tgju.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw, short-id: b1c9c3d3cc3b662b}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@mehrosaboran 7", server: rial-ge4.torshikhoone.ir, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 7c89d64c-5e6d-4c25-ba54-97ae754ebb33, servername: tgju.org, host: tgju.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw, short-id: b1c9c3d3cc3b662b}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@mehrosaboran", server: ipfast.kingmna.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed, servername: cdn.akamai.steamstatic.com, network: ws, ws-opts: {path: /, headers: {Host: cdn.akamai.steamstatic.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@mehrosaboran 2", server: ipfast.kingmna.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed, servername: cdn.akamai.steamstatic.com, network: ws, ws-opts: {path: /, headers: {Host: cdn.akamai.steamstatic.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@mehrosaboran 3", server: ipfast.kingmna.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed, servername: cdn.akamai.steamstatic.com, network: ws, ws-opts: {path: /, headers: {Host: cdn.akamai.steamstatic.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@mehrosaboran 4", server: ipfast.kingmna.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 0b7f8d97-44ed-403b-a8f6-39f49a6160ed, servername: cdn.akamai.steamstatic.com, network: ws, ws-opts: {path: /, headers: {Host: cdn.akamai.steamstatic.com}}, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -490,45 +485,30 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - "@mehrosaboran`"
       - "@mehrosaboran"
       - "@mehrosaboran 2"
       - "@mehrosaboran 3"
       - "@mehrosaboran 4"
-      - "@mehrosaboran 5"
-      - "@mehrosaboran 6"
-      - "@mehrosaboran` 2"
-      - "@mehrosaboran 7"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - "@mehrosaboran`"
       - "@mehrosaboran"
       - "@mehrosaboran 2"
       - "@mehrosaboran 3"
       - "@mehrosaboran 4"
-      - "@mehrosaboran 5"
-      - "@mehrosaboran 6"
-      - "@mehrosaboran` 2"
-      - "@mehrosaboran 7"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - "@mehrosaboran`"
       - "@mehrosaboran"
       - "@mehrosaboran 2"
       - "@mehrosaboran 3"
       - "@mehrosaboran 4"
-      - "@mehrosaboran 5"
-      - "@mehrosaboran 6"
-      - "@mehrosaboran` 2"
-      - "@mehrosaboran 7"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -544,45 +524,30 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@mehrosaboran`"
       - "@mehrosaboran"
       - "@mehrosaboran 2"
       - "@mehrosaboran 3"
       - "@mehrosaboran 4"
-      - "@mehrosaboran 5"
-      - "@mehrosaboran 6"
-      - "@mehrosaboran` 2"
-      - "@mehrosaboran 7"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@mehrosaboran`"
       - "@mehrosaboran"
       - "@mehrosaboran 2"
       - "@mehrosaboran 3"
       - "@mehrosaboran 4"
-      - "@mehrosaboran 5"
-      - "@mehrosaboran 6"
-      - "@mehrosaboran` 2"
-      - "@mehrosaboran 7"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@mehrosaboran`"
       - "@mehrosaboran"
       - "@mehrosaboran 2"
       - "@mehrosaboran 3"
       - "@mehrosaboran 4"
-      - "@mehrosaboran 5"
-      - "@mehrosaboran 6"
-      - "@mehrosaboran` 2"
-      - "@mehrosaboran 7"
   - name: دانلود منیجر 📥
     type: select
     proxies:
