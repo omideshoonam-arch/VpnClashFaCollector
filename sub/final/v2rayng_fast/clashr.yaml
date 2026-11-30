@@ -5,74 +5,74 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: "@V2rayng_Fast`", server: 51.158.206.20, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: Tel@V2rayng_Fast 🇧🇷`, server: 172.64.154.113, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227, servername: freeceshi6.frii.site, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: freeceshi6.frii.site}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: Tel@V2rayng_Fast 🇩🇪, server: 172.64.154.113, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227, servername: freeceshi6.frii.site, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: freeceshi6.frii.site}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: Tel@V2rayng_Fast 🇬🇧, server: 172.64.154.113, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227, servername: freeceshi6.frii.site, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: freeceshi6.frii.site}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: Tel@V2rayng_Fast 🇮🇹, server: 172.64.154.113, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227, servername: freeceshi6.frii.site, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: freeceshi6.frii.site}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: Tel@V2rayng_Fast 💙, server: 172.64.154.113, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227, servername: freeceshi6.frii.site, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: freeceshi6.frii.site}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@V2rayng_Fast", server: 172.64.154.113, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227, servername: freeceshi6.frii.site, network: ws, ws-opts: {path: /proxyip=ProxyIP.JP.CMLiussss.netfp=chrome, headers: {Host: freeceshi6.frii.site}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: Tel@V2rayng_Fast 💟, server: 172.64.154.113, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227, servername: freeceshi6.frii.site, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: freeceshi6.frii.site}}, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - "@V2rayng_Fast`"
+      - Tel@V2rayng_Fast 🇧🇷`
+      - Tel@V2rayng_Fast 🇩🇪
       - Tel@V2rayng_Fast 🇬🇧
-      - Tel@V2rayng_Fast 🇮🇹
       - Tel@V2rayng_Fast 💙
-      - "@V2rayng_Fast"
+      - Tel@V2rayng_Fast 💟
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "@V2rayng_Fast`"
+      - Tel@V2rayng_Fast 🇧🇷`
+      - Tel@V2rayng_Fast 🇩🇪
       - Tel@V2rayng_Fast 🇬🇧
-      - Tel@V2rayng_Fast 🇮🇹
       - Tel@V2rayng_Fast 💙
-      - "@V2rayng_Fast"
+      - Tel@V2rayng_Fast 💟
   - name: 🌍 国外媒体
     type: select
     proxies:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - "@V2rayng_Fast`"
+      - Tel@V2rayng_Fast 🇧🇷`
+      - Tel@V2rayng_Fast 🇩🇪
       - Tel@V2rayng_Fast 🇬🇧
-      - Tel@V2rayng_Fast 🇮🇹
       - Tel@V2rayng_Fast 💙
-      - "@V2rayng_Fast"
+      - Tel@V2rayng_Fast 💟
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@V2rayng_Fast`"
+      - Tel@V2rayng_Fast 🇧🇷`
+      - Tel@V2rayng_Fast 🇩🇪
       - Tel@V2rayng_Fast 🇬🇧
-      - Tel@V2rayng_Fast 🇮🇹
       - Tel@V2rayng_Fast 💙
-      - "@V2rayng_Fast"
+      - Tel@V2rayng_Fast 💟
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - "@V2rayng_Fast`"
+      - Tel@V2rayng_Fast 🇧🇷`
+      - Tel@V2rayng_Fast 🇩🇪
       - Tel@V2rayng_Fast 🇬🇧
-      - Tel@V2rayng_Fast 🇮🇹
       - Tel@V2rayng_Fast 💙
-      - "@V2rayng_Fast"
+      - Tel@V2rayng_Fast 💟
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@V2rayng_Fast`"
+      - Tel@V2rayng_Fast 🇧🇷`
+      - Tel@V2rayng_Fast 🇩🇪
       - Tel@V2rayng_Fast 🇬🇧
-      - Tel@V2rayng_Fast 🇮🇹
       - Tel@V2rayng_Fast 💙
-      - "@V2rayng_Fast"
+      - Tel@V2rayng_Fast 💟
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -100,11 +100,11 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - "@V2rayng_Fast`"
+      - Tel@V2rayng_Fast 🇧🇷`
+      - Tel@V2rayng_Fast 🇩🇪
       - Tel@V2rayng_Fast 🇬🇧
-      - Tel@V2rayng_Fast 🇮🇹
       - Tel@V2rayng_Fast 💙
-      - "@V2rayng_Fast"
+      - Tel@V2rayng_Fast 💟
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
