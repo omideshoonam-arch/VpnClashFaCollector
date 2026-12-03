@@ -465,35 +465,54 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
+  - {name: "", server: 107.175.76.215, port: 1288, type: vmess, uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
   - {name: BR_16_@Surfboardv2ray, server: 103.88.232.55, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@mitivpn 🇨🇱", server: 170.239.86.176, port: 40708, type: vmess, uuid: 53005ac8-eed1-4e32-8183-7152e099877a, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: "/arki?ed=2048"}, udp: true, tfo: false}
-  - {name: "@filembad", server: 67.220.85.46, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad", server: 2001:bc8:32d7:1a9::2, port: 18901, type: vmess, uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /github.com/Alvin9999-newpac/fanqiang}, udp: true, tfo: false}
   - {name: US_18_@Surfboardv2ray, server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
   - {name: US_17_@Surfboardv2ray, server: 172.111.36.253, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: US_20_@Surfboardv2ray, server: 38.64.138.187, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: US_19_@Surfboardv2ray, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: bj1aa2zyjxyamyuk.v.3dns.vip, udp: true, tfo: false}
-  - {name: "@filembad 2", server: 57.129.132.223, port: 80, type: vmess, uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: "/vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", headers: {Host: google.com}}, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee", server: 67.220.85.46, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 2", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@filembad 3", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 4", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@vasl_bashim", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 4", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 67.220.95.3, udp: true, tfo: false}
   - {name: "@FarazV2ray", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 5", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 6", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com, udp: true, tfo: false}
-  - {name: "@filembad 7", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 8", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 9", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com, udp: true, tfo: false}
-  - {name: "@filembad 10", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 11", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 67.220.95.3, udp: true, tfo: false}
-  - {name: "@FarazV2ray 2", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 12", server: 129.146.143.80, port: 48111, type: vmess, uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 129.146.143.80, udp: true, tfo: false}
-  - {name: "@filembad 13", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: "@vpnine1", udp: true, tfo: false}
-  - {name: "@FarazV2ray 3", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com, udp: true, tfo: false}
-  - {name: نت ملی 50 گیگ 49 ت ! تست رایگان🤯TICKV2BOT@, server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 2", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@meliproxy", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 5", server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 6", server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: bj1aa2zyjxyamyuk.v.3dns.vip, udp: true, tfo: false}
+  - {name: "@filembad 7", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 8", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 2", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com, udp: true, tfo: false}
+  - {name: "@vasl_bashim 2", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@vasl_bashim 3", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@vpnbaz 🍭", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 14", server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 15", server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 169.197.142.22, udp: true, tfo: false}
+  - {name: "@vasl_bashim 4", server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 9", server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 10", server: 23.162.200.198, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 11", server: 23.162.200.198, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 12", server: 38.91.107.49, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@vasl_bashim 5", server: 38.91.107.49, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 13", server: 38.91.107.49, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@vasl_bashim 6", server: 38.91.107.49, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 38.91.107.49, udp: true, tfo: false}
+  - {name: "@filembad 14", server: 39.108.113.127, port: 10086, type: vmess, uuid: a625d148-e988-4008-b957-e9051a6371d2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: "@vasl_bashim 7", server: 39.108.113.127, port: 10086, type: vmess, uuid: 256eef44-c312-41fd-b9b4-48c329744fee, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: "@filembad 15", server: 39.108.113.127, port: 10086, type: vmess, uuid: 256eef44-c312-41fd-b9b4-48c329744fee, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: "@vasl_bashim 8", server: 39.108.113.127, port: 10086, type: vmess, uuid: a625d148-e988-4008-b957-e9051a6371d2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: "@filembad 16", server: 39.108.113.127, port: 10086, type: vmess, uuid: a625d148-e988-4008-b957-e9051a6371d2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: "@filembad 17", server: 39.108.113.127, port: 10086, type: vmess, uuid: a625d148-e988-4008-b957-e9051a6371d2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: "@filembad 18", server: 39.108.113.127, port: 10086, type: vmess, uuid: a625d148-e988-4008-b957-e9051a6371d2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: ⚡@V2ray_official, server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: "/truth?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
+  - {name: "@filembad 19", server: dashboard.nixamarket.top, port: 12427, type: vmess, uuid: db822522-e7b7-4e66-82da-7d2ffa3afd23, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 20", server: kZkskskksospp313616.wenviRa.ir, port: 41787, type: vmess, uuid: a19e1aef-a9b5-4cc4-84b6-b9aa2091b6ea, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: grpc, servername: kZkskskksospp313616.wenviRa.ir, grpc-opts: {grpc-service-name: /}, udp: true, tfo: false}
+  - {name: 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6, server: kZkskskksospp313616.wenviRa.ir, port: 41787, type: vmess, uuid: a19e1aef-a9b5-4cc4-84b6-b9aa2091b6ea, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: grpc, servername: kZkskskksospp313616.wenviRa.ir, grpc-opts: {grpc-service-name: /}, udp: true, tfo: false}
+  - {name: "@filembad 21", server: kZkskskksospp313616.wenviRa.ir, port: 41787, type: vmess, uuid: f56f575c-027a-4386-9a3d-2dd61f2a7a3b, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: grpc, servername: kZkskskksospp313616.wenviRa.ir, grpc-opts: {grpc-service-name: /}, udp: true, tfo: false}
+  - {name: 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 2, server: kZkskskksospp313616.wenviRa.ir, port: 41787, type: vmess, uuid: f56f575c-027a-4386-9a3d-2dd61f2a7a3b, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: grpc, servername: kZkskskksospp313616.wenviRa.ir, grpc-opts: {grpc-service-name: /}, udp: true, tfo: false}
+  - {name: "@filembad 22", server: kZkskskksospp313616.wenviRa.ir, port: 41787, type: vmess, uuid: f7d67ea9-e991-49c0-8811-12296c045e30, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: grpc, servername: kZkskskksospp313616.wenviRa.ir, grpc-opts: {grpc-service-name: /}, udp: true, tfo: false}
+  - {name: 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 3, server: kZkskskksospp313616.wenviRa.ir, port: 41787, type: vmess, uuid: f7d67ea9-e991-49c0-8811-12296c045e30, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: grpc, servername: kZkskskksospp313616.wenviRa.ir, grpc-opts: {grpc-service-name: /}, udp: true, tfo: false}
+  - {name: "@filembad 23", server: mahditst3.goalir.co.uk, port: 8443, type: vmess, uuid: 6ef34825-b053-4687-8d12-beaf773ffb0a, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 24", server: pishambaku.hormozmobile10.ir, port: 42830, type: vmess, uuid: a123c7fd-00a9-4309-8bd8-d386a9017032, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 25", server: pishambaku.hormozmobile10.ir, port: 47448, type: vmess, uuid: b7104213-5203-42d7-8781-3817b4ea0a53, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -510,6 +529,7 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
+      - ""
       - BR_16_@Surfboardv2ray
       - "@mitivpn 🇨🇱"
       - "@filembad"
@@ -517,34 +537,53 @@ proxy-groups:
       - US_17_@Surfboardv2ray
       - US_20_@Surfboardv2ray
       - US_19_@Surfboardv2ray
-      - "@filembad 2"
       - "Channel : @proxy_kafee"
+      - "@filembad 2"
       - "@filembad 3"
+      - "@vasl_bashim"
       - "@filembad 4"
       - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
+      - "Channel : @proxy_kafee 2"
+      - "@vasl_bashim 2"
+      - "@vasl_bashim 3"
+      - "@vpnbaz 🍭"
+      - "@vasl_bashim 4"
       - "@filembad 9"
       - "@filembad 10"
       - "@filembad 11"
-      - "@FarazV2ray 2"
       - "@filembad 12"
+      - "@vasl_bashim 5"
       - "@filembad 13"
-      - "@FarazV2ray 3"
-      - نت ملی 50 گیگ 49 ت ! تست رایگان🤯TICKV2BOT@
-      - "Channel : @proxy_kafee 2"
-      - "@meliproxy"
-      - "@vpnbaz 🍭"
+      - "@vasl_bashim 6"
       - "@filembad 14"
+      - "@vasl_bashim 7"
       - "@filembad 15"
+      - "@vasl_bashim 8"
+      - "@filembad 16"
+      - "@filembad 17"
+      - "@filembad 18"
+      - ⚡@V2ray_official
+      - "@filembad 19"
+      - "@filembad 20"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6
+      - "@filembad 21"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 2
+      - "@filembad 22"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 3
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
+      - ""
       - BR_16_@Surfboardv2ray
       - "@mitivpn 🇨🇱"
       - "@filembad"
@@ -552,34 +591,53 @@ proxy-groups:
       - US_17_@Surfboardv2ray
       - US_20_@Surfboardv2ray
       - US_19_@Surfboardv2ray
-      - "@filembad 2"
       - "Channel : @proxy_kafee"
+      - "@filembad 2"
       - "@filembad 3"
+      - "@vasl_bashim"
       - "@filembad 4"
       - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
+      - "Channel : @proxy_kafee 2"
+      - "@vasl_bashim 2"
+      - "@vasl_bashim 3"
+      - "@vpnbaz 🍭"
+      - "@vasl_bashim 4"
       - "@filembad 9"
       - "@filembad 10"
       - "@filembad 11"
-      - "@FarazV2ray 2"
       - "@filembad 12"
+      - "@vasl_bashim 5"
       - "@filembad 13"
-      - "@FarazV2ray 3"
-      - نت ملی 50 گیگ 49 ت ! تست رایگان🤯TICKV2BOT@
-      - "Channel : @proxy_kafee 2"
-      - "@meliproxy"
-      - "@vpnbaz 🍭"
+      - "@vasl_bashim 6"
       - "@filembad 14"
+      - "@vasl_bashim 7"
       - "@filembad 15"
+      - "@vasl_bashim 8"
+      - "@filembad 16"
+      - "@filembad 17"
+      - "@filembad 18"
+      - ⚡@V2ray_official
+      - "@filembad 19"
+      - "@filembad 20"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6
+      - "@filembad 21"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 2
+      - "@filembad 22"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 3
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
+      - ""
       - BR_16_@Surfboardv2ray
       - "@mitivpn 🇨🇱"
       - "@filembad"
@@ -587,28 +645,46 @@ proxy-groups:
       - US_17_@Surfboardv2ray
       - US_20_@Surfboardv2ray
       - US_19_@Surfboardv2ray
-      - "@filembad 2"
       - "Channel : @proxy_kafee"
+      - "@filembad 2"
       - "@filembad 3"
+      - "@vasl_bashim"
       - "@filembad 4"
       - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
+      - "Channel : @proxy_kafee 2"
+      - "@vasl_bashim 2"
+      - "@vasl_bashim 3"
+      - "@vpnbaz 🍭"
+      - "@vasl_bashim 4"
       - "@filembad 9"
       - "@filembad 10"
       - "@filembad 11"
-      - "@FarazV2ray 2"
       - "@filembad 12"
+      - "@vasl_bashim 5"
       - "@filembad 13"
-      - "@FarazV2ray 3"
-      - نت ملی 50 گیگ 49 ت ! تست رایگان🤯TICKV2BOT@
-      - "Channel : @proxy_kafee 2"
-      - "@meliproxy"
-      - "@vpnbaz 🍭"
+      - "@vasl_bashim 6"
       - "@filembad 14"
+      - "@vasl_bashim 7"
       - "@filembad 15"
+      - "@vasl_bashim 8"
+      - "@filembad 16"
+      - "@filembad 17"
+      - "@filembad 18"
+      - ⚡@V2ray_official
+      - "@filembad 19"
+      - "@filembad 20"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6
+      - "@filembad 21"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 2
+      - "@filembad 22"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 3
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -624,6 +700,7 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - ""
       - BR_16_@Surfboardv2ray
       - "@mitivpn 🇨🇱"
       - "@filembad"
@@ -631,34 +708,53 @@ proxy-groups:
       - US_17_@Surfboardv2ray
       - US_20_@Surfboardv2ray
       - US_19_@Surfboardv2ray
-      - "@filembad 2"
       - "Channel : @proxy_kafee"
+      - "@filembad 2"
       - "@filembad 3"
+      - "@vasl_bashim"
       - "@filembad 4"
       - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
+      - "Channel : @proxy_kafee 2"
+      - "@vasl_bashim 2"
+      - "@vasl_bashim 3"
+      - "@vpnbaz 🍭"
+      - "@vasl_bashim 4"
       - "@filembad 9"
       - "@filembad 10"
       - "@filembad 11"
-      - "@FarazV2ray 2"
       - "@filembad 12"
+      - "@vasl_bashim 5"
       - "@filembad 13"
-      - "@FarazV2ray 3"
-      - نت ملی 50 گیگ 49 ت ! تست رایگان🤯TICKV2BOT@
-      - "Channel : @proxy_kafee 2"
-      - "@meliproxy"
-      - "@vpnbaz 🍭"
+      - "@vasl_bashim 6"
       - "@filembad 14"
+      - "@vasl_bashim 7"
       - "@filembad 15"
+      - "@vasl_bashim 8"
+      - "@filembad 16"
+      - "@filembad 17"
+      - "@filembad 18"
+      - ⚡@V2ray_official
+      - "@filembad 19"
+      - "@filembad 20"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6
+      - "@filembad 21"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 2
+      - "@filembad 22"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 3
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - ""
       - BR_16_@Surfboardv2ray
       - "@mitivpn 🇨🇱"
       - "@filembad"
@@ -666,34 +762,53 @@ proxy-groups:
       - US_17_@Surfboardv2ray
       - US_20_@Surfboardv2ray
       - US_19_@Surfboardv2ray
-      - "@filembad 2"
       - "Channel : @proxy_kafee"
+      - "@filembad 2"
       - "@filembad 3"
+      - "@vasl_bashim"
       - "@filembad 4"
       - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
+      - "Channel : @proxy_kafee 2"
+      - "@vasl_bashim 2"
+      - "@vasl_bashim 3"
+      - "@vpnbaz 🍭"
+      - "@vasl_bashim 4"
       - "@filembad 9"
       - "@filembad 10"
       - "@filembad 11"
-      - "@FarazV2ray 2"
       - "@filembad 12"
+      - "@vasl_bashim 5"
       - "@filembad 13"
-      - "@FarazV2ray 3"
-      - نت ملی 50 گیگ 49 ت ! تست رایگان🤯TICKV2BOT@
-      - "Channel : @proxy_kafee 2"
-      - "@meliproxy"
-      - "@vpnbaz 🍭"
+      - "@vasl_bashim 6"
       - "@filembad 14"
+      - "@vasl_bashim 7"
       - "@filembad 15"
+      - "@vasl_bashim 8"
+      - "@filembad 16"
+      - "@filembad 17"
+      - "@filembad 18"
+      - ⚡@V2ray_official
+      - "@filembad 19"
+      - "@filembad 20"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6
+      - "@filembad 21"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 2
+      - "@filembad 22"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 3
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - ""
       - BR_16_@Surfboardv2ray
       - "@mitivpn 🇨🇱"
       - "@filembad"
@@ -701,28 +816,46 @@ proxy-groups:
       - US_17_@Surfboardv2ray
       - US_20_@Surfboardv2ray
       - US_19_@Surfboardv2ray
-      - "@filembad 2"
       - "Channel : @proxy_kafee"
+      - "@filembad 2"
       - "@filembad 3"
+      - "@vasl_bashim"
       - "@filembad 4"
       - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
+      - "Channel : @proxy_kafee 2"
+      - "@vasl_bashim 2"
+      - "@vasl_bashim 3"
+      - "@vpnbaz 🍭"
+      - "@vasl_bashim 4"
       - "@filembad 9"
       - "@filembad 10"
       - "@filembad 11"
-      - "@FarazV2ray 2"
       - "@filembad 12"
+      - "@vasl_bashim 5"
       - "@filembad 13"
-      - "@FarazV2ray 3"
-      - نت ملی 50 گیگ 49 ت ! تست رایگان🤯TICKV2BOT@
-      - "Channel : @proxy_kafee 2"
-      - "@meliproxy"
-      - "@vpnbaz 🍭"
+      - "@vasl_bashim 6"
       - "@filembad 14"
+      - "@vasl_bashim 7"
       - "@filembad 15"
+      - "@vasl_bashim 8"
+      - "@filembad 16"
+      - "@filembad 17"
+      - "@filembad 18"
+      - ⚡@V2ray_official
+      - "@filembad 19"
+      - "@filembad 20"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6
+      - "@filembad 21"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 2
+      - "@filembad 22"
+      - 🇺🇸 United States | Xhttp 🌼 ViP 🔥 ip6 3
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
   - name: دانلود منیجر 📥
     type: select
     proxies:
