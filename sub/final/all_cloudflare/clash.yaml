@@ -465,16 +465,42 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: chatgpt.com:2083, server: chatgpt.com, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: 701dfa97-cf44-4ea1-8318-4358075a41e0, servername: arzooni.vezzeee.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /ed=4096, headers: {Host: arzooni.vezzeee.com}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 237656 | ⚡️Telegram - t.me/SOSkeyNET, server: chatgpt.com, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: 701dfa97-cf44-4ea1-8318-4358075a41e0, servername: arzooni.vezzeee.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /ed=4096, headers: {Host: arzooni.vezzeee.com}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: chatgpt.com:2083 2, server: chatgpt.com, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: 8fba9e6f-2bba-4b3c-9e77-481f325f6f78, servername: arzooni.vezzeee.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /ed=4096, headers: {Host: arzooni.vezzeee.com}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 237573 | ⚡️Telegram - t.me/SOSkeyNET, server: chatgpt.com, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: 8fba9e6f-2bba-4b3c-9e77-481f325f6f78, servername: arzooni.vezzeee.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /ed=4096, headers: {Host: arzooni.vezzeee.com}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 132.243.167.204:8443, server: 132.243.167.204, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 96c05d38-f509-4968-8970-4a11918983ec, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@NamiraConfigs", server: 132.243.167.204, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 96c05d38-f509-4968-8970-4a11918983ec, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 237627 | ⚡️Telegram - t.me/SOSkeyNET, server: 132.243.167.204, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 96c05d38-f509-4968-8970-4a11918983ec, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: chatgpt.com:2083 3, server: chatgpt.com, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: 9f9f3f6a-05a1-415b-8b08-23d9abea7a78, servername: arzooni.vezzeee.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /ed=4096, headers: {Host: arzooni.vezzeee.com}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 237520 | ⚡️Telegram - t.me/SOSkeyNET, server: chatgpt.com, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: 9f9f3f6a-05a1-415b-8b08-23d9abea7a78, servername: arzooni.vezzeee.com, alpn: [http%2F1.1], network: ws, ws-opts: {path: /ed=4096, headers: {Host: arzooni.vezzeee.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: volem-9nd9.gizav-ya55m8.workers.dev:2086, server: volem-9nd9.gizav-ya55m8.workers.dev, port: 2086, type: trojan, password: 6fb158db-f3aa-45e0-bbf1-14c224268565, skip-cert-verify: false, network: ws, ws-opts: {path: "/stream/DEVCOP/14c224268565?ed=2048"}, udp: true, tfo: false}
+  - {name: 238007 | ⚡️Telegram - t.me/SOSkeyNET, server: volem-9nd9.gizav-ya55m8.workers.dev, port: 2086, type: trojan, password: 6fb158db-f3aa-45e0-bbf1-14c224268565, skip-cert-verify: false, network: ws, ws-opts: {path: "/stream/DEVCOP/14c224268565?ed=2048"}, udp: true, tfo: false}
+  - {name: soki-pbvh.gizav-ya55m8.workers.dev:2053, server: soki-pbvh.gizav-ya55m8.workers.dev, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 187eea71-1e39-458a-a4c3-a0d2a9b53eea, servername: soki-pbvh.gizav-ya55m8.workers.dev, network: ws, ws-opts: {path: "/stream/DEVCOP/a0d2a9b53eea?ed=2048", headers: {Host: soki-pbvh.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238119 | ⚡️Telegram - t.me/SOSkeyNET, server: soki-pbvh.gizav-ya55m8.workers.dev, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 187eea71-1e39-458a-a4c3-a0d2a9b53eea, servername: soki-pbvh.gizav-ya55m8.workers.dev, network: ws, ws-opts: {path: "/stream/DEVCOP/a0d2a9b53eea?ed=2048", headers: {Host: soki-pbvh.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: soki-pbvh.gizav-ya55m8.workers.dev:2083, server: soki-pbvh.gizav-ya55m8.workers.dev, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: 187eea71-1e39-458a-a4c3-a0d2a9b53eea, servername: soki-pbvh.gizav-ya55m8.workers.dev, network: ws, ws-opts: {path: "/stream/DEVCOP/a0d2a9b53eea?ed=2048", headers: {Host: soki-pbvh.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238120 | ⚡️Telegram - t.me/SOSkeyNET, server: soki-pbvh.gizav-ya55m8.workers.dev, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: 187eea71-1e39-458a-a4c3-a0d2a9b53eea, servername: soki-pbvh.gizav-ya55m8.workers.dev, network: ws, ws-opts: {path: "/stream/DEVCOP/a0d2a9b53eea?ed=2048", headers: {Host: soki-pbvh.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: soki-pbvh.gizav-ya55m8.workers.dev:2087, server: soki-pbvh.gizav-ya55m8.workers.dev, port: 2087, type: vless, tls: true, packet-encoding: xudp, uuid: 187eea71-1e39-458a-a4c3-a0d2a9b53eea, servername: soki-pbvh.gizav-ya55m8.workers.dev, network: ws, ws-opts: {path: "/stream/DEVCOP/a0d2a9b53eea?ed=2048", headers: {Host: soki-pbvh.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238121 | ⚡️Telegram - t.me/SOSkeyNET, server: soki-pbvh.gizav-ya55m8.workers.dev, port: 2087, type: vless, tls: true, packet-encoding: xudp, uuid: 187eea71-1e39-458a-a4c3-a0d2a9b53eea, servername: soki-pbvh.gizav-ya55m8.workers.dev, network: ws, ws-opts: {path: "/stream/DEVCOP/a0d2a9b53eea?ed=2048", headers: {Host: soki-pbvh.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: soki-pbvh.gizav-ya55m8.workers.dev:443, server: soki-pbvh.gizav-ya55m8.workers.dev, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 187eea71-1e39-458a-a4c3-a0d2a9b53eea, servername: soki-pbvh.gizav-ya55m8.workers.dev, network: ws, ws-opts: {path: "/stream/DEVCOP/a0d2a9b53eea?ed=2048", headers: {Host: soki-pbvh.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238118 | ⚡️Telegram - t.me/SOSkeyNET, server: soki-pbvh.gizav-ya55m8.workers.dev, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 187eea71-1e39-458a-a4c3-a0d2a9b53eea, servername: soki-pbvh.gizav-ya55m8.workers.dev, network: ws, ws-opts: {path: "/stream/DEVCOP/a0d2a9b53eea?ed=2048", headers: {Host: soki-pbvh.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@NamiraConfigs", server: 45.131.210.163, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-cb1761775307, servername: dyzi5veguhzs.y09920213769.workers.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/cb1761775307/loc-0, headers: {Host: dyzi5veguhzs.y09920213769.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 237984 | ⚡️Telegram - t.me/SOSkeyNET, server: 45.131.210.163, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-cb1761775307, servername: dyzi5veguhzs.y09920213769.workers.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/cb1761775307/loc-0, headers: {Host: dyzi5veguhzs.y09920213769.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 104.20.0.89:2053, server: 104.20.0.89, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de, servername: farsnewsir.pages.dev, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: farsnewsir.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 237961 | ⚡️Telegram - t.me/SOSkeyNET, server: 104.20.0.89, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de, servername: farsnewsir.pages.dev, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: farsnewsir.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: Tel@V2rayng_Fast 🇧🇷, server: 104.20.0.89, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de, servername: farsnewsir.pages.dev, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: farsnewsir.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 188.114.98.0:443, server: 188.114.98.0, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de, servername: farsnewsir.pages.dev, alpn: [http/1.1], network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: farsnewsir.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238109 | ⚡️Telegram - t.me/SOSkeyNET, server: 188.114.98.0, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de, servername: farsnewsir.pages.dev, alpn: [http/1.1], network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: farsnewsir.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: volem-9nd9.gizav-ya55m8.workers.dev:2086 2, server: volem-9nd9.gizav-ya55m8.workers.dev, port: 2086, type: vless, tls: true, packet-encoding: xudp, uuid: 6fb158db-f3aa-45e0-bbf1-14c224268565, network: ws, ws-opts: {path: "/stream/DEVCOP/14c224268565?ed=2048", headers: {Host: volem-9nd9.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238006 | ⚡️Telegram - t.me/SOSkeyNET, server: volem-9nd9.gizav-ya55m8.workers.dev, port: 2086, type: vless, tls: true, packet-encoding: xudp, uuid: 6fb158db-f3aa-45e0-bbf1-14c224268565, network: ws, ws-opts: {path: "/stream/DEVCOP/14c224268565?ed=2048", headers: {Host: volem-9nd9.gizav-ya55m8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: ✅39@oneclickvpnkeys, server: 132.243.167.204, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 96c05d38-f509-4968-8970-4a11918983ec, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad`", server: 177.202.65.183, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 96c05d38-f509-4968-8970-4a11918983ec, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 177.202.65.183:8443, server: 177.202.65.183, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 96c05d38-f509-4968-8970-4a11918983ec, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: 177.202.65.183, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 96c05d38-f509-4968-8970-4a11918983ec, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 237833 | ⚡️Telegram - t.me/SOSkeyNET, server: 177.202.65.183, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 96c05d38-f509-4968-8970-4a11918983ec, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "***🐦‍🔥***-@SPEEDS_VPN", server: 104.24.39.51, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: bf4c614f-c46d-4db9-b031-62f7e4b85c2c, servername: hex.1tb.workers.dev, network: ws, ws-opts: {path: ws, headers: {Host: hex.1tb.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 104.18.33.244:443, server: 104.18.33.244, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238039 | ⚡️Telegram - t.me/SOSkeyNET, server: 104.18.33.244, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 104.18.42.97:2096, server: 104.18.42.97, port: 2096, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238038 | ⚡️Telegram - t.me/SOSkeyNET, server: 104.18.42.97, port: 2096, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 141.101.113.1:2096, server: 141.101.113.1, port: 2096, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238037 | ⚡️Telegram - t.me/SOSkeyNET, server: 141.101.113.1, port: 2096, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 172.64.229.105:2083, server: 172.64.229.105, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238036 | ⚡️Telegram - t.me/SOSkeyNET, server: 172.64.229.105, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 8.35.211.192:2053, server: 8.35.211.192, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 238035 | ⚡️Telegram - t.me/SOSkeyNET, server: 8.35.211.192, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: e04db99d-fdb4-4102-a40d-20851cda5018, servername: adax.wallweb2ah66w.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: adax.wallweb2ah66w.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 3", server: icook.tw, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: f8f5d3a5-54bd-4f52-9759-137bdbf950db, servername: icook.tw, network: ws, ws-opts: {path: /, headers: {Host: icook.tw}}, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -491,48 +517,126 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - chatgpt.com:2083
-      - 237656 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 2
-      - 237573 | ⚡️Telegram - t.me/SOSkeyNET
-      - 132.243.167.204:8443
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086
+      - 238007 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2053
+      - 238119 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2083
+      - 238120 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2087
+      - 238121 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:443
+      - 238118 | ⚡️Telegram - t.me/SOSkeyNET
       - "@NamiraConfigs"
-      - 237627 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 3
-      - 237520 | ⚡️Telegram - t.me/SOSkeyNET
+      - 237984 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.20.0.89:2053
+      - 237961 | ⚡️Telegram - t.me/SOSkeyNET
+      - Tel@V2rayng_Fast 🇧🇷
+      - 188.114.98.0:443
+      - 238109 | ⚡️Telegram - t.me/SOSkeyNET
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086 2
+      - 238006 | ⚡️Telegram - t.me/SOSkeyNET
+      - ✅39@oneclickvpnkeys
+      - "@filembad`"
+      - 177.202.65.183:8443
+      - "@filembad` 2"
+      - 237833 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 104.18.33.244:443
+      - 238039 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.18.42.97:2096
+      - 238038 | ⚡️Telegram - t.me/SOSkeyNET
+      - 141.101.113.1:2096
+      - 238037 | ⚡️Telegram - t.me/SOSkeyNET
+      - 172.64.229.105:2083
+      - 238036 | ⚡️Telegram - t.me/SOSkeyNET
+      - 8.35.211.192:2053
+      - 238035 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad` 3"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - chatgpt.com:2083
-      - 237656 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 2
-      - 237573 | ⚡️Telegram - t.me/SOSkeyNET
-      - 132.243.167.204:8443
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086
+      - 238007 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2053
+      - 238119 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2083
+      - 238120 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2087
+      - 238121 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:443
+      - 238118 | ⚡️Telegram - t.me/SOSkeyNET
       - "@NamiraConfigs"
-      - 237627 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 3
-      - 237520 | ⚡️Telegram - t.me/SOSkeyNET
+      - 237984 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.20.0.89:2053
+      - 237961 | ⚡️Telegram - t.me/SOSkeyNET
+      - Tel@V2rayng_Fast 🇧🇷
+      - 188.114.98.0:443
+      - 238109 | ⚡️Telegram - t.me/SOSkeyNET
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086 2
+      - 238006 | ⚡️Telegram - t.me/SOSkeyNET
+      - ✅39@oneclickvpnkeys
+      - "@filembad`"
+      - 177.202.65.183:8443
+      - "@filembad` 2"
+      - 237833 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 104.18.33.244:443
+      - 238039 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.18.42.97:2096
+      - 238038 | ⚡️Telegram - t.me/SOSkeyNET
+      - 141.101.113.1:2096
+      - 238037 | ⚡️Telegram - t.me/SOSkeyNET
+      - 172.64.229.105:2083
+      - 238036 | ⚡️Telegram - t.me/SOSkeyNET
+      - 8.35.211.192:2053
+      - 238035 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad` 3"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - chatgpt.com:2083
-      - 237656 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 2
-      - 237573 | ⚡️Telegram - t.me/SOSkeyNET
-      - 132.243.167.204:8443
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086
+      - 238007 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2053
+      - 238119 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2083
+      - 238120 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2087
+      - 238121 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:443
+      - 238118 | ⚡️Telegram - t.me/SOSkeyNET
       - "@NamiraConfigs"
-      - 237627 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 3
-      - 237520 | ⚡️Telegram - t.me/SOSkeyNET
+      - 237984 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.20.0.89:2053
+      - 237961 | ⚡️Telegram - t.me/SOSkeyNET
+      - Tel@V2rayng_Fast 🇧🇷
+      - 188.114.98.0:443
+      - 238109 | ⚡️Telegram - t.me/SOSkeyNET
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086 2
+      - 238006 | ⚡️Telegram - t.me/SOSkeyNET
+      - ✅39@oneclickvpnkeys
+      - "@filembad`"
+      - 177.202.65.183:8443
+      - "@filembad` 2"
+      - 237833 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 104.18.33.244:443
+      - 238039 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.18.42.97:2096
+      - 238038 | ⚡️Telegram - t.me/SOSkeyNET
+      - 141.101.113.1:2096
+      - 238037 | ⚡️Telegram - t.me/SOSkeyNET
+      - 172.64.229.105:2083
+      - 238036 | ⚡️Telegram - t.me/SOSkeyNET
+      - 8.35.211.192:2053
+      - 238035 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad` 3"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -548,48 +652,126 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - chatgpt.com:2083
-      - 237656 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 2
-      - 237573 | ⚡️Telegram - t.me/SOSkeyNET
-      - 132.243.167.204:8443
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086
+      - 238007 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2053
+      - 238119 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2083
+      - 238120 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2087
+      - 238121 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:443
+      - 238118 | ⚡️Telegram - t.me/SOSkeyNET
       - "@NamiraConfigs"
-      - 237627 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 3
-      - 237520 | ⚡️Telegram - t.me/SOSkeyNET
+      - 237984 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.20.0.89:2053
+      - 237961 | ⚡️Telegram - t.me/SOSkeyNET
+      - Tel@V2rayng_Fast 🇧🇷
+      - 188.114.98.0:443
+      - 238109 | ⚡️Telegram - t.me/SOSkeyNET
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086 2
+      - 238006 | ⚡️Telegram - t.me/SOSkeyNET
+      - ✅39@oneclickvpnkeys
+      - "@filembad`"
+      - 177.202.65.183:8443
+      - "@filembad` 2"
+      - 237833 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 104.18.33.244:443
+      - 238039 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.18.42.97:2096
+      - 238038 | ⚡️Telegram - t.me/SOSkeyNET
+      - 141.101.113.1:2096
+      - 238037 | ⚡️Telegram - t.me/SOSkeyNET
+      - 172.64.229.105:2083
+      - 238036 | ⚡️Telegram - t.me/SOSkeyNET
+      - 8.35.211.192:2053
+      - 238035 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad` 3"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - chatgpt.com:2083
-      - 237656 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 2
-      - 237573 | ⚡️Telegram - t.me/SOSkeyNET
-      - 132.243.167.204:8443
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086
+      - 238007 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2053
+      - 238119 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2083
+      - 238120 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2087
+      - 238121 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:443
+      - 238118 | ⚡️Telegram - t.me/SOSkeyNET
       - "@NamiraConfigs"
-      - 237627 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 3
-      - 237520 | ⚡️Telegram - t.me/SOSkeyNET
+      - 237984 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.20.0.89:2053
+      - 237961 | ⚡️Telegram - t.me/SOSkeyNET
+      - Tel@V2rayng_Fast 🇧🇷
+      - 188.114.98.0:443
+      - 238109 | ⚡️Telegram - t.me/SOSkeyNET
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086 2
+      - 238006 | ⚡️Telegram - t.me/SOSkeyNET
+      - ✅39@oneclickvpnkeys
+      - "@filembad`"
+      - 177.202.65.183:8443
+      - "@filembad` 2"
+      - 237833 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 104.18.33.244:443
+      - 238039 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.18.42.97:2096
+      - 238038 | ⚡️Telegram - t.me/SOSkeyNET
+      - 141.101.113.1:2096
+      - 238037 | ⚡️Telegram - t.me/SOSkeyNET
+      - 172.64.229.105:2083
+      - 238036 | ⚡️Telegram - t.me/SOSkeyNET
+      - 8.35.211.192:2053
+      - 238035 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad` 3"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - chatgpt.com:2083
-      - 237656 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 2
-      - 237573 | ⚡️Telegram - t.me/SOSkeyNET
-      - 132.243.167.204:8443
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086
+      - 238007 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2053
+      - 238119 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2083
+      - 238120 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:2087
+      - 238121 | ⚡️Telegram - t.me/SOSkeyNET
+      - soki-pbvh.gizav-ya55m8.workers.dev:443
+      - 238118 | ⚡️Telegram - t.me/SOSkeyNET
       - "@NamiraConfigs"
-      - 237627 | ⚡️Telegram - t.me/SOSkeyNET
-      - chatgpt.com:2083 3
-      - 237520 | ⚡️Telegram - t.me/SOSkeyNET
+      - 237984 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.20.0.89:2053
+      - 237961 | ⚡️Telegram - t.me/SOSkeyNET
+      - Tel@V2rayng_Fast 🇧🇷
+      - 188.114.98.0:443
+      - 238109 | ⚡️Telegram - t.me/SOSkeyNET
+      - volem-9nd9.gizav-ya55m8.workers.dev:2086 2
+      - 238006 | ⚡️Telegram - t.me/SOSkeyNET
+      - ✅39@oneclickvpnkeys
+      - "@filembad`"
+      - 177.202.65.183:8443
+      - "@filembad` 2"
+      - 237833 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 104.18.33.244:443
+      - 238039 | ⚡️Telegram - t.me/SOSkeyNET
+      - 104.18.42.97:2096
+      - 238038 | ⚡️Telegram - t.me/SOSkeyNET
+      - 141.101.113.1:2096
+      - 238037 | ⚡️Telegram - t.me/SOSkeyNET
+      - 172.64.229.105:2083
+      - 238036 | ⚡️Telegram - t.me/SOSkeyNET
+      - 8.35.211.192:2053
+      - 238035 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad` 3"
   - name: دانلود منیجر 📥
     type: select
     proxies:
