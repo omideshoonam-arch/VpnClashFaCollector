@@ -465,32 +465,23 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: 5@oneclickvpnkeys, server: 151.244.72.56, port: 8444, type: hysteria2, ports: 8444, password: "%2FePbb0p3SYbaNNNHIaV+f9jineCeAv0h", obfs: salamander, obfs-password: sKt8jyHeuoAfPlYZqNqULtZAknPZatHF, sni: n-eu-kdcs.cedarloopsync.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 2@oneclickvpnkeys, server: 45.139.196.53, port: 443, type: hysteria2, ports: 443, password: 409d337a-0b96-44a4-a034-ff0febbbd2a5, sni: us.oneokser.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 3@oneclickvpnkeys, server: 45.139.196.56, port: 443, type: hysteria2, ports: 443, password: 409d337a-0b96-44a4-a034-ff0febbbd2a5, sni: edge1.oneokser.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 5@oneclickvpnkeys 2, server: 45.139.196.59, port: 443, type: hysteria2, ports: 443, password: 409d337a-0b96-44a4-a034-ff0febbbd2a5, sni: proxy.oneokser.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 7@oneclickvpnkeys, server: 45.139.196.60, port: 443, type: hysteria2, ports: 443, password: 409d337a-0b96-44a4-a034-ff0febbbd2a5, sni: cache.oneokser.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 4@oneclickvpnkeys, server: 82.27.2.201, port: 8444, type: hysteria2, ports: 8444, password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B, obfs: salamander, obfs-password: s5QzprxeXIlUCLrTILWcY%2Fn7XwLUTzYv, sni: n-eu-oidh.amberfieldtech.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 12@oneclickvpnkeys`, server: 95.216.27.15, port: 8444, type: hysteria2, ports: 8444, password: capadm258b1ab7%3AC4wYg47vEaPHbS7sk8CVhbXO, obfs: salamander, obfs-password: RdUhzis2KPCYxV3y, sni: vpn.local, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 9@oneclickvpnkeys, server: 2.27.12.161, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14, servername: www.bing.com, host: www.bing.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA, short-id: be7988e8}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 8@oneclickvpnkeys, server: nl-egl-1.opentun.net, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14, servername: www.bing.com, host: www.bing.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA, short-id: be7988e8}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 4@oneclickvpnkeys 2, server: 51.68.34.78, port: 20275, type: vless, tls: true, packet-encoding: xudp, uuid: 1f6c7131-2910-4e5e-9703-e489c4da0031, network: ws, ws-opts: {path: /vless-5, headers: {Host: 51.68.34.78}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 6@oneclickvpnkeys, server: 178.254.168.56, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b, servername: brointelengence.com, host: brointelengence.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY, short-id: 1c3e8241a8743df9}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 8@oneclickvpnkeys 2, server: 13.143.185.101, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2, servername: img.recipedaily.site, alpn: [http%2F1.1], host: img.recipedaily.site, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 10@oneclickvpnkeys, server: n-eu-oidh.amberfieldtech.com, port: 9443, type: vless, tls: true, packet-encoding: xudp, uuid: 3878cfe7-36be-44d3-916d-08eb1ae0cec0, servername: cdn.jsdelivr.net, host: cdn.jsdelivr.net, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw, short-id: f0e7bc9cbdf5eab3}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 6@oneclickvpnkeys 2, server: 82.139.242.104, port: 35738, type: vless, tls: true, packet-encoding: xudp, uuid: 399c9cc0-6b40-4e09-a1c6-be1aaecedbfe, servername: www.ebay.com, host: www.ebay.com, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 15@oneclickvpnkeys, server: 195.216.168.101, port: 9543, type: vless, tls: true, packet-encoding: xudp, uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15, servername: storage.yandexcloud.net, host: storage.yandexcloud.net, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc, short-id: 123abcdf}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 2@oneclickvpnkeys 2, server: 144.31.62.205, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92, servername: 31cge.67resserv67.info, host: 31cge.67resserv67.info, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: ev-NKBEGGWsoiRwEuzzU-3SV5XsFyjSyDTi4F601MH0, short-id: 29455a3a790acbd0}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 3@oneclickvpnkeys 2, server: 177.1.187.187, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92, servername: mcde.67resserv67.info, host: mcde.67resserv67.info, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE, short-id: 29455a3a790acbd0}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 11@oneclickvpnkeys, server: 31.76.109.243, port: 44444, type: vless, tls: true, packet-encoding: xudp, uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242, servername: nd02.stillgrid.net, host: nd02.stillgrid.net, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE, short-id: 54e6b22bb76580ce}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 14@oneclickvpnkeys, server: ov-germany1.09vpn.com, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26, network: ws, ws-opts: {path: /vless/, headers: {Host: OV-Germany1.09vpn.com}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 63@oneclickvpnkeys, server: n-eu-kdcs.cedarloopsync.com, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 88896e1e-f57f-4756-8b8c-03c957c52638, servername: n-eu-kdcs.cedarloopsync.com, host: n-eu-kdcs.cedarloopsync.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc, short-id: 05f38d9594e5b99b}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 1@oneclickvpnkeys, server: 45.82.120.18, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 93f3ef27-7198-4e03-a78c-2065f987d7c1, servername: moskva.machinavremeni.sbs, host: moskva.machinavremeni.sbs, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 12@oneclickvpnkeys, server: 144.31.166.216, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: a297506d-7144-40dd-95a8-8f36294ca7ba, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 10@oneclickvpnkeys 2, server: 82.27.2.201, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: b8f74944-eece-4b77-bd5e-d7a37a737275, servername: n-eu-oidh.amberfieldtech.com, network: ws, ws-opts: {path: /ws-vless, headers: {Host: n-eu-oidh.amberfieldtech.com}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 15@oneclickvpnkeys`, server: n-eu-oidh.amberfieldtech.com, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: b8f74944-eece-4b77-bd5e-d7a37a737275, servername: n-eu-oidh.amberfieldtech.com, host: n-eu-oidh.amberfieldtech.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw, short-id: 3315a86ce173209a}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 13@oneclickvpnkeys, server: 217.69.167.214, port: 43000, type: vless, tls: true, packet-encoding: xudp, uuid: ede99a99-241d-4435-9c83-3dc6886afd85, servername: 217.69.167.214, host: 217.69.167.214, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 9Tdu4aueAyXP09xWzjsvafcWiJgm6i5t_IyTy2D-L1c, short-id: 1e1ce2f0}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 34@oneclickvpnkeys, server: nl-egl-1.opentun.net, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b, servername: www.bing.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: opentun-grpc}, reality-opts: {public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA, short-id: be7988e8}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 93@oneclickvpnkeys, server: 132.243.223.7, port: 443, type: trojan, password: RYu8qCUwDP80Ts6d36977u6o0ea1qb0U, sni: fl.global-cdn.org, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 70@oneclickvpnkeys, server: 144.31.150.19, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 06285b43-b428-4512-9e49-715154406d4a, servername: fi-outgress.cdn.msemse.ru, host: fi-outgress.cdn.msemse.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww, short-id: 56cf3d9448b626bf}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 66@oneclickvpnkeys, server: 151.241.173.174, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 188d6799-e350-489d-929a-9a598fdf187f, servername: www.apple.com, host: www.apple.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU, short-id: e868a1491c7bbafe}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 69@oneclickvpnkeys, server: 5.222.1.72, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b, servername: app66.killershop.shop, host: app66.killershop.shop, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8, short-id: 1b2a3f}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 91@oneclickvpnkeys, server: 172.213.240.54, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 385773c5-dcda-436f-a271-7226ec6da178, servername: dl.google.com, host: dl.google.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE, short-id: 8d068b86dc62227f}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 67@oneclickvpnkeys, server: 202.61.246.28, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 4b1f802a-1004-4ab1-8f8a-a44c0cb70f87, servername: www.apple.com, host: www.apple.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM, short-id: d7f53772804d2cd0}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 94@oneclickvpnkeys, server: leviko-nl2736.shopingggg.ir, port: 9543, type: vless, tls: true, packet-encoding: xudp, uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15, servername: storage.yandexcloud.net, host: storage.yandexcloud.net, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc, short-id: 123abcdf}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 72@oneclickvpnkeys, server: 150.40.126.36, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337, servername: static-7wpa.sagereef.org, alpn: [h2], network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: mobile.api.Event}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 99@oneclickvpnkeys, server: 45.95.169.31, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337, servername: cloud-3ijg.sagereef.org, alpn: [h2], network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: mobile.api.Event}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 98@oneclickvpnkeys, server: 89.35.14.41, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337, servername: feeds-k8uw.sagereef.org, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: mobile.api.Event}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 96@oneclickvpnkeys, server: shop-2pbd.sagereef.org, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337, servername: shop-2pbd.sagereef.org, alpn: [h2], network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: mobile.api.Event}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 75@oneclickvpnkeys`, server: 109.122.201.190, port: 8449, type: vless, tls: true, packet-encoding: xudp, uuid: a8dffcbf-d83e-4711-8694-3a865c39704f, servername: ok.ru, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: s04dbffe7}, reality-opts: {public-key: _nWd7-fiMCQIkexIV9jWzi0bx43uNLcGH_oOVV5N5BI, short-id: 6b8336509ed43442}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 74@oneclickvpnkeys, server: 8a35b5t.nl6.hopnode.icu, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: ce519fe7-8b39-45bf-b696-329fd74870b8, servername: 8a35b5t.nl6.hopnode.icu, host: 8a35b5t.nl6.hopnode.icu, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: cbzEIlE4oaBBDCxaS9N5wpBfu_TveFh6vXJsUxtWuFE, short-id: 91491f78d5bcced7}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 97@oneclickvpnkeys, server: 195.206.235.114, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b, servername: 85d9e9g.pl17.hopnode.icu, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: df97e0be0d84}, reality-opts: {public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w, short-id: 5cbfeb6eeec6c9d0}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 68@oneclickvpnkeys, server: n-eu-kdcs.cedarloopsync.com, port: 10443, type: vless, tls: true, packet-encoding: xudp, uuid: ec55cce3-9349-42a5-a90e-75755f636a4a, servername: n-eu-kdcs.cedarloopsync.com, network: ws, ws-opts: {path: /ws-vless-free, headers: {Host: n-eu-kdcs.cedarloopsync.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 73@oneclickvpnkeys, server: de-fra-2.opentun.net, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b, servername: www.bing.com, host: www.bing.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA, short-id: be7988e8}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 63@oneclickvpnkeys, server: uk.menzyla.ru, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: fb57976e-6bdf-4382-a0d7-8da0aa2c2d0f, servername: uk.filezix.com, host: uk.filezix.com, path: /, reality-opts: {public-key: HQZtEaAIlF-frbPcDo6tB4nZCbO4qBf2hOI89B65UEM, short-id: dfed98d880ed9d00}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -507,96 +498,69 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - 5@oneclickvpnkeys
-      - 2@oneclickvpnkeys
-      - 3@oneclickvpnkeys
-      - 5@oneclickvpnkeys 2
-      - 7@oneclickvpnkeys
-      - 4@oneclickvpnkeys
-      - 12@oneclickvpnkeys`
-      - 9@oneclickvpnkeys
-      - 8@oneclickvpnkeys
-      - 4@oneclickvpnkeys 2
-      - 6@oneclickvpnkeys
-      - 8@oneclickvpnkeys 2
-      - 10@oneclickvpnkeys
-      - 6@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys
-      - 2@oneclickvpnkeys 2
-      - 3@oneclickvpnkeys 2
-      - 11@oneclickvpnkeys
-      - 14@oneclickvpnkeys
+      - 93@oneclickvpnkeys
+      - 70@oneclickvpnkeys
+      - 66@oneclickvpnkeys
+      - 69@oneclickvpnkeys
+      - 91@oneclickvpnkeys
+      - 67@oneclickvpnkeys
+      - 94@oneclickvpnkeys
+      - 72@oneclickvpnkeys
+      - 99@oneclickvpnkeys
+      - 98@oneclickvpnkeys
+      - 96@oneclickvpnkeys
+      - 75@oneclickvpnkeys`
+      - 74@oneclickvpnkeys
+      - 97@oneclickvpnkeys
+      - 68@oneclickvpnkeys
+      - 73@oneclickvpnkeys
       - 63@oneclickvpnkeys
-      - 1@oneclickvpnkeys
-      - 12@oneclickvpnkeys
-      - 10@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys`
-      - 13@oneclickvpnkeys
-      - 34@oneclickvpnkeys
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - 5@oneclickvpnkeys
-      - 2@oneclickvpnkeys
-      - 3@oneclickvpnkeys
-      - 5@oneclickvpnkeys 2
-      - 7@oneclickvpnkeys
-      - 4@oneclickvpnkeys
-      - 12@oneclickvpnkeys`
-      - 9@oneclickvpnkeys
-      - 8@oneclickvpnkeys
-      - 4@oneclickvpnkeys 2
-      - 6@oneclickvpnkeys
-      - 8@oneclickvpnkeys 2
-      - 10@oneclickvpnkeys
-      - 6@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys
-      - 2@oneclickvpnkeys 2
-      - 3@oneclickvpnkeys 2
-      - 11@oneclickvpnkeys
-      - 14@oneclickvpnkeys
+      - 93@oneclickvpnkeys
+      - 70@oneclickvpnkeys
+      - 66@oneclickvpnkeys
+      - 69@oneclickvpnkeys
+      - 91@oneclickvpnkeys
+      - 67@oneclickvpnkeys
+      - 94@oneclickvpnkeys
+      - 72@oneclickvpnkeys
+      - 99@oneclickvpnkeys
+      - 98@oneclickvpnkeys
+      - 96@oneclickvpnkeys
+      - 75@oneclickvpnkeys`
+      - 74@oneclickvpnkeys
+      - 97@oneclickvpnkeys
+      - 68@oneclickvpnkeys
+      - 73@oneclickvpnkeys
       - 63@oneclickvpnkeys
-      - 1@oneclickvpnkeys
-      - 12@oneclickvpnkeys
-      - 10@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys`
-      - 13@oneclickvpnkeys
-      - 34@oneclickvpnkeys
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - 5@oneclickvpnkeys
-      - 2@oneclickvpnkeys
-      - 3@oneclickvpnkeys
-      - 5@oneclickvpnkeys 2
-      - 7@oneclickvpnkeys
-      - 4@oneclickvpnkeys
-      - 12@oneclickvpnkeys`
-      - 9@oneclickvpnkeys
-      - 8@oneclickvpnkeys
-      - 4@oneclickvpnkeys 2
-      - 6@oneclickvpnkeys
-      - 8@oneclickvpnkeys 2
-      - 10@oneclickvpnkeys
-      - 6@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys
-      - 2@oneclickvpnkeys 2
-      - 3@oneclickvpnkeys 2
-      - 11@oneclickvpnkeys
-      - 14@oneclickvpnkeys
+      - 93@oneclickvpnkeys
+      - 70@oneclickvpnkeys
+      - 66@oneclickvpnkeys
+      - 69@oneclickvpnkeys
+      - 91@oneclickvpnkeys
+      - 67@oneclickvpnkeys
+      - 94@oneclickvpnkeys
+      - 72@oneclickvpnkeys
+      - 99@oneclickvpnkeys
+      - 98@oneclickvpnkeys
+      - 96@oneclickvpnkeys
+      - 75@oneclickvpnkeys`
+      - 74@oneclickvpnkeys
+      - 97@oneclickvpnkeys
+      - 68@oneclickvpnkeys
+      - 73@oneclickvpnkeys
       - 63@oneclickvpnkeys
-      - 1@oneclickvpnkeys
-      - 12@oneclickvpnkeys
-      - 10@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys`
-      - 13@oneclickvpnkeys
-      - 34@oneclickvpnkeys
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -612,96 +576,69 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 5@oneclickvpnkeys
-      - 2@oneclickvpnkeys
-      - 3@oneclickvpnkeys
-      - 5@oneclickvpnkeys 2
-      - 7@oneclickvpnkeys
-      - 4@oneclickvpnkeys
-      - 12@oneclickvpnkeys`
-      - 9@oneclickvpnkeys
-      - 8@oneclickvpnkeys
-      - 4@oneclickvpnkeys 2
-      - 6@oneclickvpnkeys
-      - 8@oneclickvpnkeys 2
-      - 10@oneclickvpnkeys
-      - 6@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys
-      - 2@oneclickvpnkeys 2
-      - 3@oneclickvpnkeys 2
-      - 11@oneclickvpnkeys
-      - 14@oneclickvpnkeys
+      - 93@oneclickvpnkeys
+      - 70@oneclickvpnkeys
+      - 66@oneclickvpnkeys
+      - 69@oneclickvpnkeys
+      - 91@oneclickvpnkeys
+      - 67@oneclickvpnkeys
+      - 94@oneclickvpnkeys
+      - 72@oneclickvpnkeys
+      - 99@oneclickvpnkeys
+      - 98@oneclickvpnkeys
+      - 96@oneclickvpnkeys
+      - 75@oneclickvpnkeys`
+      - 74@oneclickvpnkeys
+      - 97@oneclickvpnkeys
+      - 68@oneclickvpnkeys
+      - 73@oneclickvpnkeys
       - 63@oneclickvpnkeys
-      - 1@oneclickvpnkeys
-      - 12@oneclickvpnkeys
-      - 10@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys`
-      - 13@oneclickvpnkeys
-      - 34@oneclickvpnkeys
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 5@oneclickvpnkeys
-      - 2@oneclickvpnkeys
-      - 3@oneclickvpnkeys
-      - 5@oneclickvpnkeys 2
-      - 7@oneclickvpnkeys
-      - 4@oneclickvpnkeys
-      - 12@oneclickvpnkeys`
-      - 9@oneclickvpnkeys
-      - 8@oneclickvpnkeys
-      - 4@oneclickvpnkeys 2
-      - 6@oneclickvpnkeys
-      - 8@oneclickvpnkeys 2
-      - 10@oneclickvpnkeys
-      - 6@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys
-      - 2@oneclickvpnkeys 2
-      - 3@oneclickvpnkeys 2
-      - 11@oneclickvpnkeys
-      - 14@oneclickvpnkeys
+      - 93@oneclickvpnkeys
+      - 70@oneclickvpnkeys
+      - 66@oneclickvpnkeys
+      - 69@oneclickvpnkeys
+      - 91@oneclickvpnkeys
+      - 67@oneclickvpnkeys
+      - 94@oneclickvpnkeys
+      - 72@oneclickvpnkeys
+      - 99@oneclickvpnkeys
+      - 98@oneclickvpnkeys
+      - 96@oneclickvpnkeys
+      - 75@oneclickvpnkeys`
+      - 74@oneclickvpnkeys
+      - 97@oneclickvpnkeys
+      - 68@oneclickvpnkeys
+      - 73@oneclickvpnkeys
       - 63@oneclickvpnkeys
-      - 1@oneclickvpnkeys
-      - 12@oneclickvpnkeys
-      - 10@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys`
-      - 13@oneclickvpnkeys
-      - 34@oneclickvpnkeys
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 5@oneclickvpnkeys
-      - 2@oneclickvpnkeys
-      - 3@oneclickvpnkeys
-      - 5@oneclickvpnkeys 2
-      - 7@oneclickvpnkeys
-      - 4@oneclickvpnkeys
-      - 12@oneclickvpnkeys`
-      - 9@oneclickvpnkeys
-      - 8@oneclickvpnkeys
-      - 4@oneclickvpnkeys 2
-      - 6@oneclickvpnkeys
-      - 8@oneclickvpnkeys 2
-      - 10@oneclickvpnkeys
-      - 6@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys
-      - 2@oneclickvpnkeys 2
-      - 3@oneclickvpnkeys 2
-      - 11@oneclickvpnkeys
-      - 14@oneclickvpnkeys
+      - 93@oneclickvpnkeys
+      - 70@oneclickvpnkeys
+      - 66@oneclickvpnkeys
+      - 69@oneclickvpnkeys
+      - 91@oneclickvpnkeys
+      - 67@oneclickvpnkeys
+      - 94@oneclickvpnkeys
+      - 72@oneclickvpnkeys
+      - 99@oneclickvpnkeys
+      - 98@oneclickvpnkeys
+      - 96@oneclickvpnkeys
+      - 75@oneclickvpnkeys`
+      - 74@oneclickvpnkeys
+      - 97@oneclickvpnkeys
+      - 68@oneclickvpnkeys
+      - 73@oneclickvpnkeys
       - 63@oneclickvpnkeys
-      - 1@oneclickvpnkeys
-      - 12@oneclickvpnkeys
-      - 10@oneclickvpnkeys 2
-      - 15@oneclickvpnkeys`
-      - 13@oneclickvpnkeys
-      - 34@oneclickvpnkeys
   - name: دانلود منیجر 📥
     type: select
     proxies:
