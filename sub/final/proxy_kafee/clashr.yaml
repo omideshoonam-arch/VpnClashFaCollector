@@ -5,34 +5,17 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: "Channel : @proxy_kafee", server: 193.29.139.235, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true, tfo: false}
-  - {name: "@proxy_kafee", server: 141.98.101.178, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee`", server: swi-mws.msemse.ru, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 06285b43-b428-4512-9e49-715154406d4a, servername: swi-mws.msemse.ru, host: swi-mws.msemse.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw, short-id: eb13cdb2a5bce514}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 2", server: tr.subscriptionservice.ir, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 2806c236-e19f-44f3-b60f-83e0a2f50211, host: play.googleapis.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 3", server: tr.subscriptionservice.ir, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 2c13e06f-278f-4ec4-a1d7-8094d1dc4277, host: play.googleapis.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 4", server: 172.213.240.54, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 385773c5-dcda-436f-a271-7226ec6da178, servername: dl.google.com, host: dl.google.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE, short-id: 8d068b86dc62227f}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 5", server: tr.subscriptionservice.ir, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 52ecd916-ded6-4668-a572-8f40c5936875, host: play.googleapis.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 6", server: pl.alderfield.apruxdomain.xyz, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 697becba-665a-4d3b-9bc3-984599dd2d5c, servername: chatgpt.com, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: api}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @Daily_Configs", server: 196.240.125.29, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 6e9bf2c2-2531-4ac1-9cc3-d181b7f57008, servername: api-v1-6b18d7ee.sirius.com.de, alpn: [h2], host: api-v1-6b18d7ee.sirius.com.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@proxy_kafee 2", server: 45.131.4.255, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: FCEAD694-2E27-4EEB-8836-9D4ACF3E028B, servername: ws.liuzedong.ltd, network: ws, ws-opts: {path: /ws, headers: {Host: ws.liuzedong.ltd}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 7", server: koe.montago-shop.ir, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: a63c268c-f4e8-4811-bc22-d7b0bd30083d, host: graphs.4cdn.de, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 8", server: ser4.plasmoon.ir, port: 2060, type: vless, tls: true, packet-encoding: xudp, uuid: a826bd78-614f-45e1-9b9c-c4a2ad54bebb, servername: tun2.plasmoon.ir, alpn: [http%2F1.1], host: tun2.plasmoon.ir, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee `", server: 31.15.17.161, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: b3ee68a7-2685-4cb1-b178-ae8dde77988a, host: tgju.org, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 9", server: tr.subscriptionservice.ir, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: e63564af-8695-442a-9ca4-b7f2ef74c46e, host: play.googleapis.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: US_31_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: US_34_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 84.17.41.2, udp: true, tfo: false}
-  - {name: US_38_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: down-cdn.dingtalk.com, udp: true, tfo: false}
-  - {name: US_37_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: US_32_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: none, udp: true, tfo: false}
-  - {name: US_36_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: bj1aa2zyjxyamyuk.v.3dns.vip, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 10", server: 104.21.15.251, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: CA_33_@proxy_kafee, server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: CA_39_@proxy_kafee, server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: CA_40_@proxy_kafee, server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 11", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: US_35_@proxy_kafee, server: 162.251.62.31, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@proxy_kafee 3", server: 172.64.147.239, port: 8443, type: vmess, uuid: 60441548-b68e-43b2-8191-e3b884be4b3c, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: v2ray1.dozapp.xyz, network: ws, ws-opts: {path: /lMnsZUN4/, headers: {Host: v2ray1.dozapp.xyz}}, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee 12", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee", server: 34.241.13.130, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 2", server: plcdn-a2.msemse.ru, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 06285b43-b428-4512-9e49-715154406d4a, servername: usher.ttvnw.net, host: usher.ttvnw.net, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM, short-id: db6c5ea1b87e1f59}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: NL_27_@proxy_kafee, server: 178.254.168.56, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b, servername: brointelengence.com, host: brointelengence.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY, short-id: 1c3e8241a8743df9}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: NL_30_@proxy_kafee`, server: 178.254.168.56, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b, servername: brointelengence.com, host: brointelengence.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY, short-id: 1c3e8241a8743df9}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 3", server: beta.altheora.ir, port: 33568, type: vless, tls: true, packet-encoding: xudp, uuid: 858cb260-c4ba-4c61-b855-72db4a6e590e, servername: aparat.com, host: aparat.com, path: /, reality-opts: {public-key: wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI, short-id: 913ba29b511713ad}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee `", server: 2.31.216.133, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: d10ea503-b527-4b00-8636-bdf5d44845af, servername: tgju.org, host: tgju.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY, short-id: e17a4b39c5853660}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 4", server: 80.74.24.31, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: ea3aea03-9b34-4e4f-b65a-c6845db78b46, servername: stats.vk-portal.net, host: stats.vk-portal.net, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do, short-id: 3c6fc84d}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 5", server: 195.62.48.51, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: f0c92f6b-7531-4d30-9af5-a663a4936ee9, servername: dl-cdn.alpinelinux.org, host: dl-cdn.alpinelinux.org, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: BR_28_@proxy_kafee, server: 103.14.27.207, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: CA_26_@proxy_kafee, server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com, udp: true, tfo: false}
+  - {name: CA_29_@proxy_kafee, server: 23.162.200.198, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -40,33 +23,16 @@ proxy-groups:
       - ♻️ 自动选择
       - DIRECT
       - "Channel : @proxy_kafee"
-      - "@proxy_kafee"
-      - "Channel : @proxy_kafee`"
       - "Channel : @proxy_kafee 2"
+      - NL_27_@proxy_kafee
+      - NL_30_@proxy_kafee`
       - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee `"
       - "Channel : @proxy_kafee 4"
       - "Channel : @proxy_kafee 5"
-      - "Channel : @proxy_kafee 6"
-      - "Channel : @Daily_Configs"
-      - "@proxy_kafee 2"
-      - "Channel : @proxy_kafee 7"
-      - "Channel : @proxy_kafee 8"
-      - "Channel : @proxy_kafee `"
-      - "Channel : @proxy_kafee 9"
-      - US_31_@proxy_kafee
-      - US_34_@proxy_kafee
-      - US_38_@proxy_kafee
-      - US_37_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_36_@proxy_kafee
-      - "Channel : @proxy_kafee 10"
-      - CA_33_@proxy_kafee
-      - CA_39_@proxy_kafee
-      - CA_40_@proxy_kafee
-      - "Channel : @proxy_kafee 11"
-      - US_35_@proxy_kafee
-      - "@proxy_kafee 3"
-      - "Channel : @proxy_kafee 12"
+      - BR_28_@proxy_kafee
+      - CA_26_@proxy_kafee
+      - CA_29_@proxy_kafee
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -74,33 +40,16 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "Channel : @proxy_kafee"
-      - "@proxy_kafee"
-      - "Channel : @proxy_kafee`"
       - "Channel : @proxy_kafee 2"
+      - NL_27_@proxy_kafee
+      - NL_30_@proxy_kafee`
       - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee `"
       - "Channel : @proxy_kafee 4"
       - "Channel : @proxy_kafee 5"
-      - "Channel : @proxy_kafee 6"
-      - "Channel : @Daily_Configs"
-      - "@proxy_kafee 2"
-      - "Channel : @proxy_kafee 7"
-      - "Channel : @proxy_kafee 8"
-      - "Channel : @proxy_kafee `"
-      - "Channel : @proxy_kafee 9"
-      - US_31_@proxy_kafee
-      - US_34_@proxy_kafee
-      - US_38_@proxy_kafee
-      - US_37_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_36_@proxy_kafee
-      - "Channel : @proxy_kafee 10"
-      - CA_33_@proxy_kafee
-      - CA_39_@proxy_kafee
-      - CA_40_@proxy_kafee
-      - "Channel : @proxy_kafee 11"
-      - US_35_@proxy_kafee
-      - "@proxy_kafee 3"
-      - "Channel : @proxy_kafee 12"
+      - BR_28_@proxy_kafee
+      - CA_26_@proxy_kafee
+      - CA_29_@proxy_kafee
   - name: 🌍 国外媒体
     type: select
     proxies:
@@ -108,132 +57,64 @@ proxy-groups:
       - ♻️ 自动选择
       - 🎯 全球直连
       - "Channel : @proxy_kafee"
-      - "@proxy_kafee"
-      - "Channel : @proxy_kafee`"
       - "Channel : @proxy_kafee 2"
+      - NL_27_@proxy_kafee
+      - NL_30_@proxy_kafee`
       - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee `"
       - "Channel : @proxy_kafee 4"
       - "Channel : @proxy_kafee 5"
-      - "Channel : @proxy_kafee 6"
-      - "Channel : @Daily_Configs"
-      - "@proxy_kafee 2"
-      - "Channel : @proxy_kafee 7"
-      - "Channel : @proxy_kafee 8"
-      - "Channel : @proxy_kafee `"
-      - "Channel : @proxy_kafee 9"
-      - US_31_@proxy_kafee
-      - US_34_@proxy_kafee
-      - US_38_@proxy_kafee
-      - US_37_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_36_@proxy_kafee
-      - "Channel : @proxy_kafee 10"
-      - CA_33_@proxy_kafee
-      - CA_39_@proxy_kafee
-      - CA_40_@proxy_kafee
-      - "Channel : @proxy_kafee 11"
-      - US_35_@proxy_kafee
-      - "@proxy_kafee 3"
-      - "Channel : @proxy_kafee 12"
+      - BR_28_@proxy_kafee
+      - CA_26_@proxy_kafee
+      - CA_29_@proxy_kafee
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - "Channel : @proxy_kafee"
-      - "@proxy_kafee"
-      - "Channel : @proxy_kafee`"
       - "Channel : @proxy_kafee 2"
+      - NL_27_@proxy_kafee
+      - NL_30_@proxy_kafee`
       - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee `"
       - "Channel : @proxy_kafee 4"
       - "Channel : @proxy_kafee 5"
-      - "Channel : @proxy_kafee 6"
-      - "Channel : @Daily_Configs"
-      - "@proxy_kafee 2"
-      - "Channel : @proxy_kafee 7"
-      - "Channel : @proxy_kafee 8"
-      - "Channel : @proxy_kafee `"
-      - "Channel : @proxy_kafee 9"
-      - US_31_@proxy_kafee
-      - US_34_@proxy_kafee
-      - US_38_@proxy_kafee
-      - US_37_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_36_@proxy_kafee
-      - "Channel : @proxy_kafee 10"
-      - CA_33_@proxy_kafee
-      - CA_39_@proxy_kafee
-      - CA_40_@proxy_kafee
-      - "Channel : @proxy_kafee 11"
-      - US_35_@proxy_kafee
-      - "@proxy_kafee 3"
-      - "Channel : @proxy_kafee 12"
+      - BR_28_@proxy_kafee
+      - CA_26_@proxy_kafee
+      - CA_29_@proxy_kafee
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
       - "Channel : @proxy_kafee"
-      - "@proxy_kafee"
-      - "Channel : @proxy_kafee`"
       - "Channel : @proxy_kafee 2"
+      - NL_27_@proxy_kafee
+      - NL_30_@proxy_kafee`
       - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee `"
       - "Channel : @proxy_kafee 4"
       - "Channel : @proxy_kafee 5"
-      - "Channel : @proxy_kafee 6"
-      - "Channel : @Daily_Configs"
-      - "@proxy_kafee 2"
-      - "Channel : @proxy_kafee 7"
-      - "Channel : @proxy_kafee 8"
-      - "Channel : @proxy_kafee `"
-      - "Channel : @proxy_kafee 9"
-      - US_31_@proxy_kafee
-      - US_34_@proxy_kafee
-      - US_38_@proxy_kafee
-      - US_37_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_36_@proxy_kafee
-      - "Channel : @proxy_kafee 10"
-      - CA_33_@proxy_kafee
-      - CA_39_@proxy_kafee
-      - CA_40_@proxy_kafee
-      - "Channel : @proxy_kafee 11"
-      - US_35_@proxy_kafee
-      - "@proxy_kafee 3"
-      - "Channel : @proxy_kafee 12"
+      - BR_28_@proxy_kafee
+      - CA_26_@proxy_kafee
+      - CA_29_@proxy_kafee
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - "Channel : @proxy_kafee"
-      - "@proxy_kafee"
-      - "Channel : @proxy_kafee`"
       - "Channel : @proxy_kafee 2"
+      - NL_27_@proxy_kafee
+      - NL_30_@proxy_kafee`
       - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee `"
       - "Channel : @proxy_kafee 4"
       - "Channel : @proxy_kafee 5"
-      - "Channel : @proxy_kafee 6"
-      - "Channel : @Daily_Configs"
-      - "@proxy_kafee 2"
-      - "Channel : @proxy_kafee 7"
-      - "Channel : @proxy_kafee 8"
-      - "Channel : @proxy_kafee `"
-      - "Channel : @proxy_kafee 9"
-      - US_31_@proxy_kafee
-      - US_34_@proxy_kafee
-      - US_38_@proxy_kafee
-      - US_37_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_36_@proxy_kafee
-      - "Channel : @proxy_kafee 10"
-      - CA_33_@proxy_kafee
-      - CA_39_@proxy_kafee
-      - CA_40_@proxy_kafee
-      - "Channel : @proxy_kafee 11"
-      - US_35_@proxy_kafee
-      - "@proxy_kafee 3"
-      - "Channel : @proxy_kafee 12"
+      - BR_28_@proxy_kafee
+      - CA_26_@proxy_kafee
+      - CA_29_@proxy_kafee
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -262,33 +143,16 @@ proxy-groups:
       - 🎯 全球直连
       - ♻️ 自动选择
       - "Channel : @proxy_kafee"
-      - "@proxy_kafee"
-      - "Channel : @proxy_kafee`"
       - "Channel : @proxy_kafee 2"
+      - NL_27_@proxy_kafee
+      - NL_30_@proxy_kafee`
       - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee `"
       - "Channel : @proxy_kafee 4"
       - "Channel : @proxy_kafee 5"
-      - "Channel : @proxy_kafee 6"
-      - "Channel : @Daily_Configs"
-      - "@proxy_kafee 2"
-      - "Channel : @proxy_kafee 7"
-      - "Channel : @proxy_kafee 8"
-      - "Channel : @proxy_kafee `"
-      - "Channel : @proxy_kafee 9"
-      - US_31_@proxy_kafee
-      - US_34_@proxy_kafee
-      - US_38_@proxy_kafee
-      - US_37_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_36_@proxy_kafee
-      - "Channel : @proxy_kafee 10"
-      - CA_33_@proxy_kafee
-      - CA_39_@proxy_kafee
-      - CA_40_@proxy_kafee
-      - "Channel : @proxy_kafee 11"
-      - US_35_@proxy_kafee
-      - "@proxy_kafee 3"
-      - "Channel : @proxy_kafee 12"
+      - BR_28_@proxy_kafee
+      - CA_26_@proxy_kafee
+      - CA_29_@proxy_kafee
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连

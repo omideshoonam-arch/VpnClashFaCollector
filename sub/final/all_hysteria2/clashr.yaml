@@ -5,53 +5,116 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: "@filembad`", server: ru-mow-01.theunknows.com, port: 444, type: hysteria2, ports: 444, password: a8dffcbf-d83e-4711-8694-3a865c39704f, sni: ru-mow-01.theunknows.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad` 2", server: 49.12.106.247, port: 8443, type: hysteria2, ports: 8443, password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY, obfs: salamander, obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI, sni: 49.12.106.247, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 45.139.196.56:443, server: 45.139.196.56, port: 443, type: hysteria2, ports: 443, password: 409d337a-0b96-44a4-a034-ff0febbbd2a5, sni: edge1.oneokser.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 241533 | ⚡️Telegram - t.me/SOSkeyNET, server: 45.139.196.56, port: 443, type: hysteria2, ports: 443, password: 409d337a-0b96-44a4-a034-ff0febbbd2a5, sni: edge1.oneokser.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩, server: 171.22.183.158, port: 42848, type: hysteria2, ports: 42848, password: 04920673-035c-410d-94e4-5b1469d3fb6f, sni: 171.22.183.158, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad`", server: 45.139.196.60, port: 443, type: hysteria2, ports: 443, password: 409d337a-0b96-44a4-a034-ff0febbbd2a5, sni: cache.oneokser.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 241534 | ⚡️Telegram - t.me/SOSkeyNET, server: 45.139.196.60, port: 443, type: hysteria2, ports: 443, password: 409d337a-0b96-44a4-a034-ff0febbbd2a5, sni: cache.oneokser.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 241654 | ⚡️Telegram - t.me/SOSkeyNET, server: 5.175.236.198, port: 14443, type: hysteria2, ports: 14443, password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158, sni: top8hs.online, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 95@oneclickvpnkeys, server: 5.175.236.198, port: 14443, type: hysteria2, ports: 14443, password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158, sni: top8hs.online, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: sinavm6.soft10.ir, port: 31154, type: hysteria2, ports: 31154, password: SiNAVM-SiNAVM-SiNAVM-SiNAVM, obfs: salamander, obfs-password: SiNAVM, sni: sinavm6.soft10.ir, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@SiNAVM کانال تلگرامی—", server: sinavm6.soft10.ir, port: 31154, type: hysteria2, ports: 31154, password: SiNAVM-SiNAVM-SiNAVM-SiNAVM, obfs: salamander, obfs-password: SiNAVM, sni: sinavm6.soft10.ir, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 3", server: sinavm6.soft10.ir, port: 37968, type: hysteria2, ports: 37968, password: SiNAVM-SiNAVM-SiNAVM-SiNAVM, obfs: salamander, obfs-password: SiNAVM, sni: sinavm6.soft10.ir, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@SiNAVM کانال تلگرامی— 2", server: sinavm6.soft10.ir, port: 37968, type: hysteria2, ports: 37968, password: SiNAVM-SiNAVM-SiNAVM-SiNAVM, obfs: salamander, obfs-password: SiNAVM, sni: sinavm6.soft10.ir, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
+      - 45.139.196.56:443
+      - 241533 | ⚡️Telegram - t.me/SOSkeyNET
+      - برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
       - "@filembad`"
+      - 241534 | ⚡️Telegram - t.me/SOSkeyNET
+      - 241654 | ⚡️Telegram - t.me/SOSkeyNET
+      - 95@oneclickvpnkeys
       - "@filembad` 2"
+      - "@SiNAVM کانال تلگرامی—"
+      - "@filembad` 3"
+      - "@SiNAVM کانال تلگرامی— 2"
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
+      - 45.139.196.56:443
+      - 241533 | ⚡️Telegram - t.me/SOSkeyNET
+      - برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
       - "@filembad`"
+      - 241534 | ⚡️Telegram - t.me/SOSkeyNET
+      - 241654 | ⚡️Telegram - t.me/SOSkeyNET
+      - 95@oneclickvpnkeys
       - "@filembad` 2"
+      - "@SiNAVM کانال تلگرامی—"
+      - "@filembad` 3"
+      - "@SiNAVM کانال تلگرامی— 2"
   - name: 🌍 国外媒体
     type: select
     proxies:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
+      - 45.139.196.56:443
+      - 241533 | ⚡️Telegram - t.me/SOSkeyNET
+      - برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
       - "@filembad`"
+      - 241534 | ⚡️Telegram - t.me/SOSkeyNET
+      - 241654 | ⚡️Telegram - t.me/SOSkeyNET
+      - 95@oneclickvpnkeys
       - "@filembad` 2"
+      - "@SiNAVM کانال تلگرامی—"
+      - "@filembad` 3"
+      - "@SiNAVM کانال تلگرامی— 2"
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
+      - 45.139.196.56:443
+      - 241533 | ⚡️Telegram - t.me/SOSkeyNET
+      - برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
       - "@filembad`"
+      - 241534 | ⚡️Telegram - t.me/SOSkeyNET
+      - 241654 | ⚡️Telegram - t.me/SOSkeyNET
+      - 95@oneclickvpnkeys
       - "@filembad` 2"
+      - "@SiNAVM کانال تلگرامی—"
+      - "@filembad` 3"
+      - "@SiNAVM کانال تلگرامی— 2"
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
+      - 45.139.196.56:443
+      - 241533 | ⚡️Telegram - t.me/SOSkeyNET
+      - برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
       - "@filembad`"
+      - 241534 | ⚡️Telegram - t.me/SOSkeyNET
+      - 241654 | ⚡️Telegram - t.me/SOSkeyNET
+      - 95@oneclickvpnkeys
       - "@filembad` 2"
+      - "@SiNAVM کانال تلگرامی—"
+      - "@filembad` 3"
+      - "@SiNAVM کانال تلگرامی— 2"
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
+      - 45.139.196.56:443
+      - 241533 | ⚡️Telegram - t.me/SOSkeyNET
+      - برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
       - "@filembad`"
+      - 241534 | ⚡️Telegram - t.me/SOSkeyNET
+      - 241654 | ⚡️Telegram - t.me/SOSkeyNET
+      - 95@oneclickvpnkeys
       - "@filembad` 2"
+      - "@SiNAVM کانال تلگرامی—"
+      - "@filembad` 3"
+      - "@SiNAVM کانال تلگرامی— 2"
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -79,8 +142,17 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
+      - 45.139.196.56:443
+      - 241533 | ⚡️Telegram - t.me/SOSkeyNET
+      - برای اتصال دائمی جوین شو🦠 TelegramID ⌲Express_freevpn 🪩
       - "@filembad`"
+      - 241534 | ⚡️Telegram - t.me/SOSkeyNET
+      - 241654 | ⚡️Telegram - t.me/SOSkeyNET
+      - 95@oneclickvpnkeys
       - "@filembad` 2"
+      - "@SiNAVM کانال تلگرامی—"
+      - "@filembad` 3"
+      - "@SiNAVM کانال تلگرامی— 2"
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
