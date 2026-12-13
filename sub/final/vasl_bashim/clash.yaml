@@ -465,16 +465,12 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@vasl_bashim", server: 8.211.49.41, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true, tfo: false}
-  - {name: "@vasl_bashim 2", server: 82.38.31.178, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
-  - {name: "@vasl_bashim 3", server: 173.244.56.9, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, udp: true, tfo: false}
-  - {name: "@vasl_bashim 4", server: 149.40.57.134, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@vasl_bashim 5", server: sanaeipanel.vudfaro.ir, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 7a87ea64-2889-4a45-a94c-10633df85b5c, servername: aparat.com, host: aparat.com, path: /, reality-opts: {public-key: tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo, short-id: 9678f70a3852}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@vasl_bashim`", server: sanaeipanel.vudfaro.ir, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 7a87ea64-2889-4a45-a94c-10633df85b5c, servername: aparat.com, host: aparat.com, path: /, reality-opts: {public-key: tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo, short-id: 9678f70a3852}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@vasl_bashim 6", server: swe4.mlbaz.ir, port: 8880, type: vless, tls: true, packet-encoding: xudp, uuid: a0299431-182f-40e1-b25e-73be4ecdb233, host: ajax.googleapis.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@vasl_bashim 7", server: 2.31.216.133, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: d10ea503-b527-4b00-8636-bdf5d44845af, servername: tgju.org, host: tgju.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY, short-id: e17a4b39c5853660}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@vasl_bashim 8", server: DEONE.zqpm.ir, port: 22421, type: vless, tls: true, packet-encoding: xudp, uuid: ef05d108-108d-42af-a6e4-95fa1f24fbf1, servername: yahoo.com, host: yahoo.com, path: /, reality-opts: {public-key: PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo, short-id: 2efbb0033df59520}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@vasl_bashim 9", server: dashboard.nixzmarket.top, port: 16803, type: vmess, uuid: f38559d6-5417-4be4-813d-2feff25cf09c, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@vasl_bashim", server: 82.38.31.202, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "@vasl_bashim 2", server: 185.176.204.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@vasl_bashim 3", server: ntl.vmagnum.win, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 842932c4-0abc-49b0-8110-9a0f5340f6dd, servername: api.adhara.gripe, alpn: [h2], host: api.adhara.gripe, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@vasl_bashim`", server: 46.203.233.70, port: 15785, type: vless, tls: true, packet-encoding: xudp, uuid: 864d04fe-b664-431a-fdc4-455ded6c8938, servername: dl.google.com, host: dl.google.com, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@vasl_bashim 4", server: ultrade9.scalenot.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: a9326747-fcd9-466d-b451-9495457edfae, servername: storage.yandexcloud.net, host: storage.yandexcloud.net, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 569wS1NplrATtDNPloCVs9H6kA2W05ab9KNMO7LFIhs, short-id: 54861d36}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@vasl_bashim 5", server: 104.16.117.43, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f, servername: site.check-looks.space, network: ws, ws-opts: {path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: site.check-looks.space}}, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -494,13 +490,9 @@ proxy-groups:
       - "@vasl_bashim"
       - "@vasl_bashim 2"
       - "@vasl_bashim 3"
+      - "@vasl_bashim`"
       - "@vasl_bashim 4"
       - "@vasl_bashim 5"
-      - "@vasl_bashim`"
-      - "@vasl_bashim 6"
-      - "@vasl_bashim 7"
-      - "@vasl_bashim 8"
-      - "@vasl_bashim 9"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
@@ -510,13 +502,9 @@ proxy-groups:
       - "@vasl_bashim"
       - "@vasl_bashim 2"
       - "@vasl_bashim 3"
+      - "@vasl_bashim`"
       - "@vasl_bashim 4"
       - "@vasl_bashim 5"
-      - "@vasl_bashim`"
-      - "@vasl_bashim 6"
-      - "@vasl_bashim 7"
-      - "@vasl_bashim 8"
-      - "@vasl_bashim 9"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
@@ -526,13 +514,9 @@ proxy-groups:
       - "@vasl_bashim"
       - "@vasl_bashim 2"
       - "@vasl_bashim 3"
+      - "@vasl_bashim`"
       - "@vasl_bashim 4"
       - "@vasl_bashim 5"
-      - "@vasl_bashim`"
-      - "@vasl_bashim 6"
-      - "@vasl_bashim 7"
-      - "@vasl_bashim 8"
-      - "@vasl_bashim 9"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -551,13 +535,9 @@ proxy-groups:
       - "@vasl_bashim"
       - "@vasl_bashim 2"
       - "@vasl_bashim 3"
+      - "@vasl_bashim`"
       - "@vasl_bashim 4"
       - "@vasl_bashim 5"
-      - "@vasl_bashim`"
-      - "@vasl_bashim 6"
-      - "@vasl_bashim 7"
-      - "@vasl_bashim 8"
-      - "@vasl_bashim 9"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
@@ -567,13 +547,9 @@ proxy-groups:
       - "@vasl_bashim"
       - "@vasl_bashim 2"
       - "@vasl_bashim 3"
+      - "@vasl_bashim`"
       - "@vasl_bashim 4"
       - "@vasl_bashim 5"
-      - "@vasl_bashim`"
-      - "@vasl_bashim 6"
-      - "@vasl_bashim 7"
-      - "@vasl_bashim 8"
-      - "@vasl_bashim 9"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
@@ -583,13 +559,9 @@ proxy-groups:
       - "@vasl_bashim"
       - "@vasl_bashim 2"
       - "@vasl_bashim 3"
+      - "@vasl_bashim`"
       - "@vasl_bashim 4"
       - "@vasl_bashim 5"
-      - "@vasl_bashim`"
-      - "@vasl_bashim 6"
-      - "@vasl_bashim 7"
-      - "@vasl_bashim 8"
-      - "@vasl_bashim 9"
   - name: دانلود منیجر 📥
     type: select
     proxies:

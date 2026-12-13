@@ -5,438 +5,473 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: "", server: uk01a.anyco.vip, port: 443, type: vmess, uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: uk01a.anyco.vip, network: ws, ws-opts: {path: /ccLS/fsldse_192.m3u8, headers: {Host: www.bing.com}}, udp: true, tfo: false}
-  - {name: "@V2rayNGVPN > کانفیگ رایگان", server: 169.197.141.159, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: avgobeat.org, network: ws, ws-opts: {path: /linkvws, headers: {Host: avgobeat.org}}, udp: true, tfo: false}
-  - {name: "@V2rayNGVPN > کانفیگ رایگان 2", server: avgobeat.org, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: avgobeat.org, network: ws, ws-opts: {path: /linkvws, headers: {Host: avgobeat.org}}, udp: true, tfo: false}
-  - {name: "@filembad", server: 165.140.217.56, port: 443, type: vmess, uuid: b65a2d69-5634-42a2-e4be-54e8a6176900, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 2", server: 172.111.146.64, port: 80, type: vmess, uuid: 05b8c783-7f59-47f9-9923-06a465679f6a, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /vmess/}, udp: true, tfo: false}
-  - {name: "@filembad 3", server: wwww.speedtest.org, port: 443, type: vmess, uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowsmsidownloads.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowsmsidownloads.com}}, udp: true, tfo: false}
-  - {name: برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩, server: 46.105.222.157, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 4", server: 51.159.2.152, port: 8880, type: vmess, uuid: a2ecce43-c6fb-4978-8b1d-8018ddd9faf4, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
-  - {name: "@FarazV2ray", server: 67.220.85.46, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 5", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 6", server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: community.fastly.steamstatic.com, udp: true, tfo: false}
-  - {name: US_36_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: US_40_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 7", server: 104.21.3.99, port: 443, type: vmess, uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowsmsidownloads.com}}, udp: true, tfo: false}
-  - {name: "@filembad 8", server: 13.140.68.94, port: 80, type: vmess, uuid: 32adde06-2036-416a-de77-2665d5205883, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /@nkka404}, udp: true, tfo: false}
-  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 2", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@FarazV2ray 2", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@FarazV2ray 3", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 9", server: 141.193.213.20, port: 8443, type: vmess, uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: matrix.phonicsindia.mobi, network: ws, ws-opts: {path: /, headers: {Host: matrix.phonicsindia.mobi}}, udp: true, tfo: false}
-  - {name: SG_37_@proxy_kafee, server: 149.88.107.51, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad", server: x4.topspeedarash.com, port: 42188, type: vmess, uuid: 52844e52-315b-49f1-90fb-108c87faef07, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 2", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
+  - {name: "@filembad 3", server: usexku1-g01.jp01-nn-vm0.entry.fr0528.art, port: 21581, type: vmess, uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac, alterId: 1, cipher: auto, tls: true, skip-cert-verify: false, servername: usexku1-g01.jp01-nn-vm0.entry.fr0528.art, udp: true, tfo: false}
+  - {name: "@filembad 4", server: 51.83.225.123, port: 8443, type: vmess, uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 5", server: 62.60.217.179, port: 8888, type: vmess, uuid: 27848739-7e62-4138-9fd3-938a63964b6b, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 6", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 7", server: 83.147.19.242, port: 8448, type: vmess, uuid: ec23abba-e6ae-395a-8986-2bd39a377a78, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /xray/vmess, headers: {Host: google.com}}, udp: true, tfo: false}
+  - {name: "@filembad 8", server: 91.102.127.131, port: 443, type: vmess, uuid: 5d1528fd-3bf5-4948-8a76-24cd11bf1465, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 9", server: 104.21.7.133, port: 80, type: vmess, uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: vmess.lbw666.dpdns.org, network: ws, ws-opts: {path: /ws, headers: {Host: vmess.lbw666.dpdns.org}}, udp: true, tfo: false}
+  - {name: "@filembad 10", server: 107.150.19.24, port: 54321, type: vmess, uuid: 2659ef8a-3456-48f8-95fe-08b82d3f4984, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 11", server: 13.140.68.94, port: 80, type: vmess, uuid: 32adde06-2036-416a-de77-2665d5205883, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /@nkka404}, udp: true, tfo: false}
+  - {name: "@filembad 12", server: 13.140.68.94, port: 80, type: vmess, uuid: 32adde06-2036-416a-de77-2665d5205883, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /@nkka404}, udp: true, tfo: false}
+  - {name: "@filembad 13", server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: v2raynplus-v2raynplus-v2raynplus, udp: true, tfo: false}
+  - {name: ⚡@V2ray_official, server: 134.195.196.211, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: v2raynplus-v2raynplus-v2raynplus, udp: true, tfo: false}
+  - {name: SG_17_@proxy_kafee, server: 149.88.107.51, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 14", server: 149.88.23.202, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 15", server: 149.88.23.202, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 16", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 17", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: AT_29_@proxy_kafee, server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 🤍 کانال تلگرام", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 10", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 2, server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 11", server: 154.9.249.77, port: 20244, type: vmess, uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: 154.9.249.77}}, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray", server: 154.9.249.77, port: 20244, type: vmess, uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: 154.9.249.77}}, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 2", server: 154.9.249.77, port: 20244, type: vmess, uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: 154.9.249.77}}, udp: true, tfo: false}
-  - {name: برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 3, server: 162.251.62.31, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 12", server: 162.251.62.31, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 13", server: 169.197.141.159, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: avgobeat.org, network: ws, ws-opts: {path: /linkvws}, udp: true, tfo: false}
-  - {name: "@filembad 14", server: 169.197.141.159, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: avgobeat.org, network: ws, ws-opts: {path: /linkvws}, udp: true, tfo: false}
-  - {name: "@filembad 15", server: 169.197.141.159, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: avgobeat.org, network: ws, ws-opts: {path: /linkvws}, udp: true, tfo: false}
+  - {name: "@filembad 18", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@vpnbaz 🌊", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@FarazV2ray", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 19", server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: AT_30_@proxy_kafee, server: 154.47.19.225, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 20", server: 154.9.249.77, port: 20244, type: vmess, uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /b085d8e6, headers: {Host: 154.9.249.77}}, udp: true, tfo: false}
+  - {name: US_19_@proxy_kafee, server: 154.9.249.77, port: 20244, type: vmess, uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /b085d8e6, headers: {Host: 154.9.249.77}}, udp: true, tfo: false}
+  - {name: 50 گیگ 49 ت! تست رایگان😱TICKV2BOT@, server: 155.103.70.195, port: 26779, type: vmess, uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 21", server: 162.19.82.57, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 22", server: 168.110.63.247, port: 8081, type: vmess, uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /vless, headers: {Host: 168.110.63.247}}, udp: true, tfo: false}
+  - {name: US_20_@proxy_kafee, server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 23", server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 🔆 کانال تلگرام", server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 🔆 کانال تلگرام 2", server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 169.197.142.22, udp: true, tfo: false}
-  - {name: JP_39_@proxy_kafee, server: 172.111.146.64, port: 80, type: vmess, uuid: 05b8c783-7f59-47f9-9923-06a465679f6a, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /vmess/, headers: {Host: zoom.us}}, udp: true, tfo: false}
-  - {name: "@filembad 16", server: 172.111.146.64, port: 80, type: vmess, uuid: 05b8c783-7f59-47f9-9923-06a465679f6a, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: US_27_@proxy_kafee, server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: US_28_@proxy_kafee, server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 24", server: 172.111.36.126, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 25", server: 172.111.36.137, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: US_16_@proxy_kafee, server: 172.111.36.137, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 26", server: 172.111.36.137, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 🔆 کانال تلگرام 3", server: 172.64.145.93, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}, udp: true, tfo: false}
+  - {name: "@FarazV2ray 2", server: 172.67.156.121, port: 443, type: vmess, uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.gptcloudai.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.gptcloudai.com}}, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💜 کانال تلگرام", server: 172.67.153.127, port: 443, type: vmess, uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowsmsidownloads.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowsmsidownloads.com}}, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 🔆 کانال تلگرام 4", server: 172.67.153.127, port: 443, type: vmess, uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowsmsidownloads.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowsmsidownloads.com}}, udp: true, tfo: false}
-  - {name: "@filembad 17", server: 172.99.189.239, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💠 کانال تلگرام", server: 188.114.96.1, port: 443, type: vmess, uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowsmsidownloads.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowsmsidownloads.com}}, udp: true, tfo: false}
-  - {name: US_38_@proxy_kafee, server: 192.9.250.241, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: avgobeat.org, network: ws, ws-opts: {path: /linkvws, headers: {Host: avgobeat.org}}, udp: true, tfo: false}
-  - {name: "@filembad 18", server: 216.106.187.137, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: avgobeat.org, network: ws, ws-opts: {path: /linkvws, headers: {Host: avgobeat.org}}, udp: true, tfo: false}
-  - {name: "@filembad 19", server: 38.110.1.246, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 20", server: 38.110.1.246, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 3", server: uk01a.anyco.vip, port: 443, type: vmess, uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: www.bing.com}}, udp: true, tfo: false}
-  - {name: "@filembad 21", server: www.gptcloudai.com, port: 443, type: vmess, uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: "/truth?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", headers: {Host: www.gptcloudai.com}}, udp: true, tfo: false}
-  - {name: "@filembad 22", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
+  - {name: "@FarazV2ray 3", server: 188.114.96.2, port: 443, type: vmess, uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowsmsidownloads.com}}, udp: true, tfo: false}
+  - {name: "@filembad 27", server: 193.108.117.61, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: CA_26_@proxy_kafee, server: 23.162.200.198, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 28", server: 38.91.107.49, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 38.91.107.49, udp: true, tfo: false}
+  - {name: "@filembad 29", server: 38.110.1.246, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 30", server: 38.110.1.246, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 31", server: 38.110.1.246, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 38.110.1.246, udp: true, tfo: false}
   - {name: "@vpnbaz 🍭", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: "@filembad 23", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: "Channel : @proxy_kafee", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
+  - {name: "@filembad 32", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💚 کانال تلگرام", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: "/truth?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET", headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: "@filembad 24", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: "@filembad 25", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: "@filembad 26", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: "@filembad 27", server: leviko-at5939.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 28", server: leviko-at5939.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 33", server: wwww.speedtest.org, port: 443, type: vmess, uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowsmsidownloads.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowsmsidownloads.com}}, udp: true, tfo: false}
+  - {name: "@filembad 34", server: badboy.msi-tech.ir, port: 5443, type: vmess, uuid: 7f57d740-1731-4b66-8164-c7188903b3f2, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: badboy.msi-tech.ir, udp: true, tfo: false}
+  - {name: "@filembad 35", server: leviko-at5939.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 36", server: leviko-at5939.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 37", server: leviko-at5939.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 38", server: nomino.11hi8itbaf.workers.dev, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: nomino.11hi8itbaf.workers.dev, network: ws, ws-opts: {path: /guanwang.awsno.com/hls/cctv5phd.m3u8, headers: {Host: nomino.11hi8itbaf.workers.dev}}, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - ""
-      - "@V2rayNGVPN > کانفیگ رایگان"
-      - "@V2rayNGVPN > کانفیگ رایگان 2"
       - "@filembad"
       - "@filembad 2"
       - "@filembad 3"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
       - "@filembad 4"
-      - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
-      - US_36_@proxy_kafee
-      - US_40_@proxy_kafee
       - "@filembad 7"
       - "@filembad 8"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
-      - "@FarazV2ray 2"
-      - "@FarazV2ray 3"
       - "@filembad 9"
-      - SG_37_@proxy_kafee
-      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 10"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 2
       - "@filembad 11"
-      - "@MTproxy22_v2ray"
-      - "@MTproxy22_v2ray 2"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 3
       - "@filembad 12"
       - "@filembad 13"
+      - ⚡@V2ray_official
+      - SG_17_@proxy_kafee
       - "@filembad 14"
       - "@filembad 15"
-      - "@Vpn_Tehran 🔆 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
-      - JP_39_@proxy_kafee
       - "@filembad 16"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
-      - "@Vpn_Tehran 💜 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
       - "@filembad 17"
-      - "@Vpn_Tehran 💠 کانال تلگرام"
-      - US_38_@proxy_kafee
+      - AT_29_@proxy_kafee
+      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 18"
+      - "@vpnbaz 🌊"
+      - "@FarazV2ray"
       - "@filembad 19"
+      - AT_30_@proxy_kafee
       - "@filembad 20"
-      - "@MTproxy22_v2ray 3"
+      - US_19_@proxy_kafee
+      - 50 گیگ 49 ت! تست رایگان😱TICKV2BOT@
       - "@filembad 21"
       - "@filembad 22"
-      - "@vpnbaz 🍭"
+      - US_20_@proxy_kafee
       - "@filembad 23"
-      - "Channel : @proxy_kafee"
-      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
+      - US_27_@proxy_kafee
+      - US_28_@proxy_kafee
       - "@filembad 24"
       - "@filembad 25"
+      - US_16_@proxy_kafee
       - "@filembad 26"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
+      - "@FarazV2ray 2"
+      - "@Vpn_Tehran 💜 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
+      - "@Vpn_Tehran 💠 کانال تلگرام"
+      - "@FarazV2ray 3"
       - "@filembad 27"
+      - CA_26_@proxy_kafee
       - "@filembad 28"
+      - "@filembad 29"
+      - "@filembad 30"
+      - "@filembad 31"
+      - "@vpnbaz 🍭"
+      - "@filembad 32"
+      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@filembad 33"
+      - "@filembad 34"
+      - "@filembad 35"
+      - "@filembad 36"
+      - "@filembad 37"
+      - "@filembad 38"
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - ""
-      - "@V2rayNGVPN > کانفیگ رایگان"
-      - "@V2rayNGVPN > کانفیگ رایگان 2"
       - "@filembad"
       - "@filembad 2"
       - "@filembad 3"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
       - "@filembad 4"
-      - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
-      - US_36_@proxy_kafee
-      - US_40_@proxy_kafee
       - "@filembad 7"
       - "@filembad 8"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
-      - "@FarazV2ray 2"
-      - "@FarazV2ray 3"
       - "@filembad 9"
-      - SG_37_@proxy_kafee
-      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 10"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 2
       - "@filembad 11"
-      - "@MTproxy22_v2ray"
-      - "@MTproxy22_v2ray 2"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 3
       - "@filembad 12"
       - "@filembad 13"
+      - ⚡@V2ray_official
+      - SG_17_@proxy_kafee
       - "@filembad 14"
       - "@filembad 15"
-      - "@Vpn_Tehran 🔆 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
-      - JP_39_@proxy_kafee
       - "@filembad 16"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
-      - "@Vpn_Tehran 💜 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
       - "@filembad 17"
-      - "@Vpn_Tehran 💠 کانال تلگرام"
-      - US_38_@proxy_kafee
+      - AT_29_@proxy_kafee
+      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 18"
+      - "@vpnbaz 🌊"
+      - "@FarazV2ray"
       - "@filembad 19"
+      - AT_30_@proxy_kafee
       - "@filembad 20"
-      - "@MTproxy22_v2ray 3"
+      - US_19_@proxy_kafee
+      - 50 گیگ 49 ت! تست رایگان😱TICKV2BOT@
       - "@filembad 21"
       - "@filembad 22"
-      - "@vpnbaz 🍭"
+      - US_20_@proxy_kafee
       - "@filembad 23"
-      - "Channel : @proxy_kafee"
-      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
+      - US_27_@proxy_kafee
+      - US_28_@proxy_kafee
       - "@filembad 24"
       - "@filembad 25"
+      - US_16_@proxy_kafee
       - "@filembad 26"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
+      - "@FarazV2ray 2"
+      - "@Vpn_Tehran 💜 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
+      - "@Vpn_Tehran 💠 کانال تلگرام"
+      - "@FarazV2ray 3"
       - "@filembad 27"
+      - CA_26_@proxy_kafee
       - "@filembad 28"
+      - "@filembad 29"
+      - "@filembad 30"
+      - "@filembad 31"
+      - "@vpnbaz 🍭"
+      - "@filembad 32"
+      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@filembad 33"
+      - "@filembad 34"
+      - "@filembad 35"
+      - "@filembad 36"
+      - "@filembad 37"
+      - "@filembad 38"
   - name: 🌍 国外媒体
     type: select
     proxies:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - ""
-      - "@V2rayNGVPN > کانفیگ رایگان"
-      - "@V2rayNGVPN > کانفیگ رایگان 2"
       - "@filembad"
       - "@filembad 2"
       - "@filembad 3"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
       - "@filembad 4"
-      - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
-      - US_36_@proxy_kafee
-      - US_40_@proxy_kafee
       - "@filembad 7"
       - "@filembad 8"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
-      - "@FarazV2ray 2"
-      - "@FarazV2ray 3"
       - "@filembad 9"
-      - SG_37_@proxy_kafee
-      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 10"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 2
       - "@filembad 11"
-      - "@MTproxy22_v2ray"
-      - "@MTproxy22_v2ray 2"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 3
       - "@filembad 12"
       - "@filembad 13"
+      - ⚡@V2ray_official
+      - SG_17_@proxy_kafee
       - "@filembad 14"
       - "@filembad 15"
-      - "@Vpn_Tehran 🔆 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
-      - JP_39_@proxy_kafee
       - "@filembad 16"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
-      - "@Vpn_Tehran 💜 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
       - "@filembad 17"
-      - "@Vpn_Tehran 💠 کانال تلگرام"
-      - US_38_@proxy_kafee
+      - AT_29_@proxy_kafee
+      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 18"
+      - "@vpnbaz 🌊"
+      - "@FarazV2ray"
       - "@filembad 19"
+      - AT_30_@proxy_kafee
       - "@filembad 20"
-      - "@MTproxy22_v2ray 3"
+      - US_19_@proxy_kafee
+      - 50 گیگ 49 ت! تست رایگان😱TICKV2BOT@
       - "@filembad 21"
       - "@filembad 22"
-      - "@vpnbaz 🍭"
+      - US_20_@proxy_kafee
       - "@filembad 23"
-      - "Channel : @proxy_kafee"
-      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
+      - US_27_@proxy_kafee
+      - US_28_@proxy_kafee
       - "@filembad 24"
       - "@filembad 25"
+      - US_16_@proxy_kafee
       - "@filembad 26"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
+      - "@FarazV2ray 2"
+      - "@Vpn_Tehran 💜 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
+      - "@Vpn_Tehran 💠 کانال تلگرام"
+      - "@FarazV2ray 3"
       - "@filembad 27"
+      - CA_26_@proxy_kafee
       - "@filembad 28"
+      - "@filembad 29"
+      - "@filembad 30"
+      - "@filembad 31"
+      - "@vpnbaz 🍭"
+      - "@filembad 32"
+      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@filembad 33"
+      - "@filembad 34"
+      - "@filembad 35"
+      - "@filembad 36"
+      - "@filembad 37"
+      - "@filembad 38"
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - ""
-      - "@V2rayNGVPN > کانفیگ رایگان"
-      - "@V2rayNGVPN > کانفیگ رایگان 2"
       - "@filembad"
       - "@filembad 2"
       - "@filembad 3"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
       - "@filembad 4"
-      - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
-      - US_36_@proxy_kafee
-      - US_40_@proxy_kafee
       - "@filembad 7"
       - "@filembad 8"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
-      - "@FarazV2ray 2"
-      - "@FarazV2ray 3"
       - "@filembad 9"
-      - SG_37_@proxy_kafee
-      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 10"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 2
       - "@filembad 11"
-      - "@MTproxy22_v2ray"
-      - "@MTproxy22_v2ray 2"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 3
       - "@filembad 12"
       - "@filembad 13"
+      - ⚡@V2ray_official
+      - SG_17_@proxy_kafee
       - "@filembad 14"
       - "@filembad 15"
-      - "@Vpn_Tehran 🔆 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
-      - JP_39_@proxy_kafee
       - "@filembad 16"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
-      - "@Vpn_Tehran 💜 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
       - "@filembad 17"
-      - "@Vpn_Tehran 💠 کانال تلگرام"
-      - US_38_@proxy_kafee
+      - AT_29_@proxy_kafee
+      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 18"
+      - "@vpnbaz 🌊"
+      - "@FarazV2ray"
       - "@filembad 19"
+      - AT_30_@proxy_kafee
       - "@filembad 20"
-      - "@MTproxy22_v2ray 3"
+      - US_19_@proxy_kafee
+      - 50 گیگ 49 ت! تست رایگان😱TICKV2BOT@
       - "@filembad 21"
       - "@filembad 22"
-      - "@vpnbaz 🍭"
+      - US_20_@proxy_kafee
       - "@filembad 23"
-      - "Channel : @proxy_kafee"
-      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
+      - US_27_@proxy_kafee
+      - US_28_@proxy_kafee
       - "@filembad 24"
       - "@filembad 25"
+      - US_16_@proxy_kafee
       - "@filembad 26"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
+      - "@FarazV2ray 2"
+      - "@Vpn_Tehran 💜 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
+      - "@Vpn_Tehran 💠 کانال تلگرام"
+      - "@FarazV2ray 3"
       - "@filembad 27"
+      - CA_26_@proxy_kafee
       - "@filembad 28"
+      - "@filembad 29"
+      - "@filembad 30"
+      - "@filembad 31"
+      - "@vpnbaz 🍭"
+      - "@filembad 32"
+      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@filembad 33"
+      - "@filembad 34"
+      - "@filembad 35"
+      - "@filembad 36"
+      - "@filembad 37"
+      - "@filembad 38"
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - ""
-      - "@V2rayNGVPN > کانفیگ رایگان"
-      - "@V2rayNGVPN > کانفیگ رایگان 2"
       - "@filembad"
       - "@filembad 2"
       - "@filembad 3"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
       - "@filembad 4"
-      - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
-      - US_36_@proxy_kafee
-      - US_40_@proxy_kafee
       - "@filembad 7"
       - "@filembad 8"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
-      - "@FarazV2ray 2"
-      - "@FarazV2ray 3"
       - "@filembad 9"
-      - SG_37_@proxy_kafee
-      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 10"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 2
       - "@filembad 11"
-      - "@MTproxy22_v2ray"
-      - "@MTproxy22_v2ray 2"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 3
       - "@filembad 12"
       - "@filembad 13"
+      - ⚡@V2ray_official
+      - SG_17_@proxy_kafee
       - "@filembad 14"
       - "@filembad 15"
-      - "@Vpn_Tehran 🔆 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
-      - JP_39_@proxy_kafee
       - "@filembad 16"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
-      - "@Vpn_Tehran 💜 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
       - "@filembad 17"
-      - "@Vpn_Tehran 💠 کانال تلگرام"
-      - US_38_@proxy_kafee
+      - AT_29_@proxy_kafee
+      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 18"
+      - "@vpnbaz 🌊"
+      - "@FarazV2ray"
       - "@filembad 19"
+      - AT_30_@proxy_kafee
       - "@filembad 20"
-      - "@MTproxy22_v2ray 3"
+      - US_19_@proxy_kafee
+      - 50 گیگ 49 ت! تست رایگان😱TICKV2BOT@
       - "@filembad 21"
       - "@filembad 22"
-      - "@vpnbaz 🍭"
+      - US_20_@proxy_kafee
       - "@filembad 23"
-      - "Channel : @proxy_kafee"
-      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
+      - US_27_@proxy_kafee
+      - US_28_@proxy_kafee
       - "@filembad 24"
       - "@filembad 25"
+      - US_16_@proxy_kafee
       - "@filembad 26"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
+      - "@FarazV2ray 2"
+      - "@Vpn_Tehran 💜 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
+      - "@Vpn_Tehran 💠 کانال تلگرام"
+      - "@FarazV2ray 3"
       - "@filembad 27"
+      - CA_26_@proxy_kafee
       - "@filembad 28"
+      - "@filembad 29"
+      - "@filembad 30"
+      - "@filembad 31"
+      - "@vpnbaz 🍭"
+      - "@filembad 32"
+      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@filembad 33"
+      - "@filembad 34"
+      - "@filembad 35"
+      - "@filembad 36"
+      - "@filembad 37"
+      - "@filembad 38"
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - ""
-      - "@V2rayNGVPN > کانفیگ رایگان"
-      - "@V2rayNGVPN > کانفیگ رایگان 2"
       - "@filembad"
       - "@filembad 2"
       - "@filembad 3"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
       - "@filembad 4"
-      - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
-      - US_36_@proxy_kafee
-      - US_40_@proxy_kafee
       - "@filembad 7"
       - "@filembad 8"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
-      - "@FarazV2ray 2"
-      - "@FarazV2ray 3"
       - "@filembad 9"
-      - SG_37_@proxy_kafee
-      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 10"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 2
       - "@filembad 11"
-      - "@MTproxy22_v2ray"
-      - "@MTproxy22_v2ray 2"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 3
       - "@filembad 12"
       - "@filembad 13"
+      - ⚡@V2ray_official
+      - SG_17_@proxy_kafee
       - "@filembad 14"
       - "@filembad 15"
-      - "@Vpn_Tehran 🔆 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
-      - JP_39_@proxy_kafee
       - "@filembad 16"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
-      - "@Vpn_Tehran 💜 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
       - "@filembad 17"
-      - "@Vpn_Tehran 💠 کانال تلگرام"
-      - US_38_@proxy_kafee
+      - AT_29_@proxy_kafee
+      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 18"
+      - "@vpnbaz 🌊"
+      - "@FarazV2ray"
       - "@filembad 19"
+      - AT_30_@proxy_kafee
       - "@filembad 20"
-      - "@MTproxy22_v2ray 3"
+      - US_19_@proxy_kafee
+      - 50 گیگ 49 ت! تست رایگان😱TICKV2BOT@
       - "@filembad 21"
       - "@filembad 22"
-      - "@vpnbaz 🍭"
+      - US_20_@proxy_kafee
       - "@filembad 23"
-      - "Channel : @proxy_kafee"
-      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
+      - US_27_@proxy_kafee
+      - US_28_@proxy_kafee
       - "@filembad 24"
       - "@filembad 25"
+      - US_16_@proxy_kafee
       - "@filembad 26"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
+      - "@FarazV2ray 2"
+      - "@Vpn_Tehran 💜 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
+      - "@Vpn_Tehran 💠 کانال تلگرام"
+      - "@FarazV2ray 3"
       - "@filembad 27"
+      - CA_26_@proxy_kafee
       - "@filembad 28"
+      - "@filembad 29"
+      - "@filembad 30"
+      - "@filembad 31"
+      - "@vpnbaz 🍭"
+      - "@filembad 32"
+      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@filembad 33"
+      - "@filembad 34"
+      - "@filembad 35"
+      - "@filembad 36"
+      - "@filembad 37"
+      - "@filembad 38"
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -464,63 +499,68 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - ""
-      - "@V2rayNGVPN > کانفیگ رایگان"
-      - "@V2rayNGVPN > کانفیگ رایگان 2"
       - "@filembad"
       - "@filembad 2"
       - "@filembad 3"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
       - "@filembad 4"
-      - "@FarazV2ray"
       - "@filembad 5"
       - "@filembad 6"
-      - US_36_@proxy_kafee
-      - US_40_@proxy_kafee
       - "@filembad 7"
       - "@filembad 8"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
-      - "@FarazV2ray 2"
-      - "@FarazV2ray 3"
       - "@filembad 9"
-      - SG_37_@proxy_kafee
-      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 10"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 2
       - "@filembad 11"
-      - "@MTproxy22_v2ray"
-      - "@MTproxy22_v2ray 2"
-      - برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩 3
       - "@filembad 12"
       - "@filembad 13"
+      - ⚡@V2ray_official
+      - SG_17_@proxy_kafee
       - "@filembad 14"
       - "@filembad 15"
-      - "@Vpn_Tehran 🔆 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
-      - JP_39_@proxy_kafee
       - "@filembad 16"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
-      - "@Vpn_Tehran 💜 کانال تلگرام"
-      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
       - "@filembad 17"
-      - "@Vpn_Tehran 💠 کانال تلگرام"
-      - US_38_@proxy_kafee
+      - AT_29_@proxy_kafee
+      - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@filembad 18"
+      - "@vpnbaz 🌊"
+      - "@FarazV2ray"
       - "@filembad 19"
+      - AT_30_@proxy_kafee
       - "@filembad 20"
-      - "@MTproxy22_v2ray 3"
+      - US_19_@proxy_kafee
+      - 50 گیگ 49 ت! تست رایگان😱TICKV2BOT@
       - "@filembad 21"
       - "@filembad 22"
-      - "@vpnbaz 🍭"
+      - US_20_@proxy_kafee
       - "@filembad 23"
-      - "Channel : @proxy_kafee"
-      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 2"
+      - US_27_@proxy_kafee
+      - US_28_@proxy_kafee
       - "@filembad 24"
       - "@filembad 25"
+      - US_16_@proxy_kafee
       - "@filembad 26"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 3"
+      - "@FarazV2ray 2"
+      - "@Vpn_Tehran 💜 کانال تلگرام"
+      - "@Vpn_Tehran 🔆 کانال تلگرام 4"
+      - "@Vpn_Tehran 💠 کانال تلگرام"
+      - "@FarazV2ray 3"
       - "@filembad 27"
+      - CA_26_@proxy_kafee
       - "@filembad 28"
+      - "@filembad 29"
+      - "@filembad 30"
+      - "@filembad 31"
+      - "@vpnbaz 🍭"
+      - "@filembad 32"
+      - "@Vpn_Tehran 💚 کانال تلگرام"
+      - "@filembad 33"
+      - "@filembad 34"
+      - "@filembad 35"
+      - "@filembad 36"
+      - "@filembad 37"
+      - "@filembad 38"
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
