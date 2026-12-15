@@ -465,7 +465,9 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: 45.92.143.22:443, server: 45.92.143.22, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b, servername: 95e489t.pl17.hopnode.icu, host: 95e489t.pl17.hopnode.icu, path: /, reality-opts: {public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4, short-id: 1463e3da6fb051f8}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: op.bcv1.com:11000, server: op.bcv1.com, port: 11000, type: trojan, password: 38208e6f-9957-403d-a363-ab64e9664262, sni: www.biliimg.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: op.bcv1.com:11000 2, server: op.bcv1.com, port: 11000, type: trojan, password: da2ba9e8-dccd-44a5-ac80-dacbe128609c, sni: www.biliimg.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 79.182.72.1:443, server: 79.182.72.1, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 63752397-93b6-4508-960e-d02af372e220, servername: 4d4f0et.ee5.safetunn.shop, host: 4d4f0et.ee5.safetunn.shop, path: /, reality-opts: {public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI, short-id: e8295d03424ff37a}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -482,21 +484,27 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - 45.92.143.22:443
+      - op.bcv1.com:11000
+      - op.bcv1.com:11000 2
+      - 79.182.72.1:443
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - 45.92.143.22:443
+      - op.bcv1.com:11000
+      - op.bcv1.com:11000 2
+      - 79.182.72.1:443
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - 45.92.143.22:443
+      - op.bcv1.com:11000
+      - op.bcv1.com:11000 2
+      - 79.182.72.1:443
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -512,21 +520,27 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 45.92.143.22:443
+      - op.bcv1.com:11000
+      - op.bcv1.com:11000 2
+      - 79.182.72.1:443
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 45.92.143.22:443
+      - op.bcv1.com:11000
+      - op.bcv1.com:11000 2
+      - 79.182.72.1:443
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 45.92.143.22:443
+      - op.bcv1.com:11000
+      - op.bcv1.com:11000 2
+      - 79.182.72.1:443
   - name: دانلود منیجر 📥
     type: select
     proxies:
