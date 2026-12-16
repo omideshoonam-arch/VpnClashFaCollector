@@ -465,9 +465,9 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: op.bcv1.com:11000, server: op.bcv1.com, port: 11000, type: trojan, password: 38208e6f-9957-403d-a363-ab64e9664262, sni: www.biliimg.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: op.bcv1.com:11000 2, server: op.bcv1.com, port: 11000, type: trojan, password: da2ba9e8-dccd-44a5-ac80-dacbe128609c, sni: www.biliimg.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 79.182.72.1:443, server: 79.182.72.1, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 63752397-93b6-4508-960e-d02af372e220, servername: 4d4f0et.ee5.safetunn.shop, host: 4d4f0et.ee5.safetunn.shop, path: /, reality-opts: {public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI, short-id: e8295d03424ff37a}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 152.233.16.130:19999, server: 152.233.16.130, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: aisplay.ais.co.th:80, server: aisplay.ais.co.th, port: 80, type: vless, tls: true, packet-encoding: xudp, uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c, network: ws, ws-opts: {path: /put, headers: {Host: ds6fb3q8fg3nh.cloudfront.net}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 🇩🇪 cloud-de01.dynv6.net:443, server: cloud-de01.dynv6.net, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd, servername: tradingview.com, host: tradingview.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38, short-id: 8f3c6e2a1b5d4f09}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -484,27 +484,27 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - op.bcv1.com:11000
-      - op.bcv1.com:11000 2
-      - 79.182.72.1:443
+      - 152.233.16.130:19999
+      - aisplay.ais.co.th:80
+      - 🇩🇪 cloud-de01.dynv6.net:443
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - op.bcv1.com:11000
-      - op.bcv1.com:11000 2
-      - 79.182.72.1:443
+      - 152.233.16.130:19999
+      - aisplay.ais.co.th:80
+      - 🇩🇪 cloud-de01.dynv6.net:443
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - op.bcv1.com:11000
-      - op.bcv1.com:11000 2
-      - 79.182.72.1:443
+      - 152.233.16.130:19999
+      - aisplay.ais.co.th:80
+      - 🇩🇪 cloud-de01.dynv6.net:443
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -520,27 +520,27 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - op.bcv1.com:11000
-      - op.bcv1.com:11000 2
-      - 79.182.72.1:443
+      - 152.233.16.130:19999
+      - aisplay.ais.co.th:80
+      - 🇩🇪 cloud-de01.dynv6.net:443
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - op.bcv1.com:11000
-      - op.bcv1.com:11000 2
-      - 79.182.72.1:443
+      - 152.233.16.130:19999
+      - aisplay.ais.co.th:80
+      - 🇩🇪 cloud-de01.dynv6.net:443
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - op.bcv1.com:11000
-      - op.bcv1.com:11000 2
-      - 79.182.72.1:443
+      - 152.233.16.130:19999
+      - aisplay.ais.co.th:80
+      - 🇩🇪 cloud-de01.dynv6.net:443
   - name: دانلود منیجر 📥
     type: select
     proxies:
