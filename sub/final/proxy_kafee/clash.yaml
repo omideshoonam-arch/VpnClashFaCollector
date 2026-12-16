@@ -465,18 +465,25 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@proxy_kafee]", server: 172.104.231.229, port: 8443, type: ss, cipher: 2022-blake3-aes-256-gcm, password: 8Ez+SVFUh2KtF/KtSsf/NI8LPw1R6vA8jbV1WesEVcY=:xALPnQ4lrtg4dyGGhgP9eReyi9BsT18UjGQckcg1RkM=, udp: true, tfo: false}
-  - {name: "@proxy_kafee🇩🇪همه‌نت‌ها", server: 172.104.231.229, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: xALPnQ4lrtg4dyGGhgP9eReyi9BsT18UjGQckcg1RkM=, udp: true, tfo: false}
-  - {name: "@proxy_kafee", server: 84.75.64.154, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb, servername: 8d3887t.nl25.h1clayd.shop, host: 8d3887t.nl25.h1clayd.shop, path: /, reality-opts: {public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM, short-id: 3c32e1d148f1b29c}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@proxy_kafee 2", server: 82.24.145.123, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb, servername: ac41bet.lt1.hopnode.icu, host: ac41bet.lt1.hopnode.icu, path: /, reality-opts: {public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI, short-id: 392a64e80208ccbf}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@proxy_kafee 3", server: 45.198.0.190, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9, servername: www.nvidia.com, host: www.nvidia.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs, short-id: cd}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@proxy_kafee`", server: 164.37.224.51, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, servername: 15b171g.nl7.h1clayd.click, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: 5b79e8a94241}, reality-opts: {public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE, short-id: 50a749f0eccb628c}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@proxy_kafee 4", server: 79.182.39.135, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, servername: 15b171g.nl7.h1clayd.click, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: 5b79e8a94241}, reality-opts: {public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE, short-id: 50a749f0eccb628c}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: US_31_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: US_32_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: US_35_@proxy_kafee, server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: GB_34_@proxy_kafee, server: 142.202.51.42, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: US_33_@proxy_kafee, server: 162.251.60.97, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee`", server: 193.29.139.235, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee", server: 141.98.101.179, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 2", server: 141.98.101.181, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 3", server: 185.215.132.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 4", server: 104.21.84.217, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958, servername: ws.holograms.media, network: ws, ws-opts: {path: "/ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560", headers: {Host: ws.holograms.media}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 5", server: 130.78.23.12, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 2b884bbc-5674-4360-a782-62189b5ec314, servername: de3.global-cdn.org, host: de3.global-cdn.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg, short-id: f7d0420b8ab26060}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 6", server: 130.78.23.12, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 2b884bbc-5674-4360-a782-62189b5ec314, servername: de3.global-cdn.org, host: de3.global-cdn.org, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg, short-id: f7d0420b8ab26060}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 7", server: 62.210.91.2, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 8", server: 195.123.226.21, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 6589c320-db68-43cd-a273-b46299bab355, servername: gateway.icloud.com, host: gateway.icloud.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo, short-id: 77bb0d07bddbc832}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 9", server: 85.202.207.194, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 86a34033-54ba-43d7-9a8a-ca464b3c3d3e, servername: www.google.com, host: www.google.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: jSjImoxikOHxfrvf3MCvB-zo8zLyK_TXhe_vN4nmVQw, short-id: d15e50e9d81320bd}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 10", server: 109.172.54.170, port: 8443, type: vless, tls: true, packet-encoding: xudp, uuid: 9f195b92-1122-51ce-84de-13f339786fed, servername: fi.illusion-vpn.ru, host: fi.illusion-vpn.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc, short-id: 36a7c1d53916950c}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 11", server: 91.98.98.152, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: e3861ee2-1512-496c-bd5f-c49ca2608776, servername: www.asus.com, host: www.asus.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk, short-id: 158e0d07275f5969}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: US_2_@proxy_kafee, server: 66.163.125.51, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: GB_1_@proxy_kafee, server: 142.202.51.42, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: US_5_@proxy_kafee, server: 169.197.142.22, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 169.197.142.22, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 12", server: 217.217.212.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: CA_4_@proxy_kafee, server: 23.162.200.198, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: CA_3_@proxy_kafee, server: 23.162.200.198, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "Channel : @proxy_kafee 13", server: novin.pelnaro.ir, port: 8080, type: vmess, uuid: dca503fb-8b4d-4388-ac46-cd2cf1f7e26c, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -493,54 +500,75 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - "@proxy_kafee]"
-      - "@proxy_kafee🇩🇪همه‌نت‌ها"
-      - "@proxy_kafee"
-      - "@proxy_kafee 2"
-      - "@proxy_kafee 3"
-      - "@proxy_kafee`"
-      - "@proxy_kafee 4"
-      - US_31_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_35_@proxy_kafee
-      - GB_34_@proxy_kafee
-      - US_33_@proxy_kafee
+      - "Channel : @proxy_kafee`"
+      - "Channel : @proxy_kafee"
+      - "Channel : @proxy_kafee 2"
+      - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee 4"
+      - "Channel : @proxy_kafee 5"
+      - "Channel : @proxy_kafee 6"
+      - "Channel : @proxy_kafee 7"
+      - "Channel : @proxy_kafee 8"
+      - "Channel : @proxy_kafee 9"
+      - "Channel : @proxy_kafee 10"
+      - "Channel : @proxy_kafee 11"
+      - US_2_@proxy_kafee
+      - GB_1_@proxy_kafee
+      - US_5_@proxy_kafee
+      - "Channel : @proxy_kafee 12"
+      - CA_4_@proxy_kafee
+      - CA_3_@proxy_kafee
+      - "Channel : @proxy_kafee 13"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - "@proxy_kafee]"
-      - "@proxy_kafee🇩🇪همه‌نت‌ها"
-      - "@proxy_kafee"
-      - "@proxy_kafee 2"
-      - "@proxy_kafee 3"
-      - "@proxy_kafee`"
-      - "@proxy_kafee 4"
-      - US_31_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_35_@proxy_kafee
-      - GB_34_@proxy_kafee
-      - US_33_@proxy_kafee
+      - "Channel : @proxy_kafee`"
+      - "Channel : @proxy_kafee"
+      - "Channel : @proxy_kafee 2"
+      - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee 4"
+      - "Channel : @proxy_kafee 5"
+      - "Channel : @proxy_kafee 6"
+      - "Channel : @proxy_kafee 7"
+      - "Channel : @proxy_kafee 8"
+      - "Channel : @proxy_kafee 9"
+      - "Channel : @proxy_kafee 10"
+      - "Channel : @proxy_kafee 11"
+      - US_2_@proxy_kafee
+      - GB_1_@proxy_kafee
+      - US_5_@proxy_kafee
+      - "Channel : @proxy_kafee 12"
+      - CA_4_@proxy_kafee
+      - CA_3_@proxy_kafee
+      - "Channel : @proxy_kafee 13"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - "@proxy_kafee]"
-      - "@proxy_kafee🇩🇪همه‌نت‌ها"
-      - "@proxy_kafee"
-      - "@proxy_kafee 2"
-      - "@proxy_kafee 3"
-      - "@proxy_kafee`"
-      - "@proxy_kafee 4"
-      - US_31_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_35_@proxy_kafee
-      - GB_34_@proxy_kafee
-      - US_33_@proxy_kafee
+      - "Channel : @proxy_kafee`"
+      - "Channel : @proxy_kafee"
+      - "Channel : @proxy_kafee 2"
+      - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee 4"
+      - "Channel : @proxy_kafee 5"
+      - "Channel : @proxy_kafee 6"
+      - "Channel : @proxy_kafee 7"
+      - "Channel : @proxy_kafee 8"
+      - "Channel : @proxy_kafee 9"
+      - "Channel : @proxy_kafee 10"
+      - "Channel : @proxy_kafee 11"
+      - US_2_@proxy_kafee
+      - GB_1_@proxy_kafee
+      - US_5_@proxy_kafee
+      - "Channel : @proxy_kafee 12"
+      - CA_4_@proxy_kafee
+      - CA_3_@proxy_kafee
+      - "Channel : @proxy_kafee 13"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -556,54 +584,75 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@proxy_kafee]"
-      - "@proxy_kafee🇩🇪همه‌نت‌ها"
-      - "@proxy_kafee"
-      - "@proxy_kafee 2"
-      - "@proxy_kafee 3"
-      - "@proxy_kafee`"
-      - "@proxy_kafee 4"
-      - US_31_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_35_@proxy_kafee
-      - GB_34_@proxy_kafee
-      - US_33_@proxy_kafee
+      - "Channel : @proxy_kafee`"
+      - "Channel : @proxy_kafee"
+      - "Channel : @proxy_kafee 2"
+      - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee 4"
+      - "Channel : @proxy_kafee 5"
+      - "Channel : @proxy_kafee 6"
+      - "Channel : @proxy_kafee 7"
+      - "Channel : @proxy_kafee 8"
+      - "Channel : @proxy_kafee 9"
+      - "Channel : @proxy_kafee 10"
+      - "Channel : @proxy_kafee 11"
+      - US_2_@proxy_kafee
+      - GB_1_@proxy_kafee
+      - US_5_@proxy_kafee
+      - "Channel : @proxy_kafee 12"
+      - CA_4_@proxy_kafee
+      - CA_3_@proxy_kafee
+      - "Channel : @proxy_kafee 13"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@proxy_kafee]"
-      - "@proxy_kafee🇩🇪همه‌نت‌ها"
-      - "@proxy_kafee"
-      - "@proxy_kafee 2"
-      - "@proxy_kafee 3"
-      - "@proxy_kafee`"
-      - "@proxy_kafee 4"
-      - US_31_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_35_@proxy_kafee
-      - GB_34_@proxy_kafee
-      - US_33_@proxy_kafee
+      - "Channel : @proxy_kafee`"
+      - "Channel : @proxy_kafee"
+      - "Channel : @proxy_kafee 2"
+      - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee 4"
+      - "Channel : @proxy_kafee 5"
+      - "Channel : @proxy_kafee 6"
+      - "Channel : @proxy_kafee 7"
+      - "Channel : @proxy_kafee 8"
+      - "Channel : @proxy_kafee 9"
+      - "Channel : @proxy_kafee 10"
+      - "Channel : @proxy_kafee 11"
+      - US_2_@proxy_kafee
+      - GB_1_@proxy_kafee
+      - US_5_@proxy_kafee
+      - "Channel : @proxy_kafee 12"
+      - CA_4_@proxy_kafee
+      - CA_3_@proxy_kafee
+      - "Channel : @proxy_kafee 13"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@proxy_kafee]"
-      - "@proxy_kafee🇩🇪همه‌نت‌ها"
-      - "@proxy_kafee"
-      - "@proxy_kafee 2"
-      - "@proxy_kafee 3"
-      - "@proxy_kafee`"
-      - "@proxy_kafee 4"
-      - US_31_@proxy_kafee
-      - US_32_@proxy_kafee
-      - US_35_@proxy_kafee
-      - GB_34_@proxy_kafee
-      - US_33_@proxy_kafee
+      - "Channel : @proxy_kafee`"
+      - "Channel : @proxy_kafee"
+      - "Channel : @proxy_kafee 2"
+      - "Channel : @proxy_kafee 3"
+      - "Channel : @proxy_kafee 4"
+      - "Channel : @proxy_kafee 5"
+      - "Channel : @proxy_kafee 6"
+      - "Channel : @proxy_kafee 7"
+      - "Channel : @proxy_kafee 8"
+      - "Channel : @proxy_kafee 9"
+      - "Channel : @proxy_kafee 10"
+      - "Channel : @proxy_kafee 11"
+      - US_2_@proxy_kafee
+      - GB_1_@proxy_kafee
+      - US_5_@proxy_kafee
+      - "Channel : @proxy_kafee 12"
+      - CA_4_@proxy_kafee
+      - CA_3_@proxy_kafee
+      - "Channel : @proxy_kafee 13"
   - name: دانلود منیجر 📥
     type: select
     proxies:
