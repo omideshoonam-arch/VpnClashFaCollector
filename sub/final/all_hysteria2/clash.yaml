@@ -465,14 +465,12 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: ❇️97@oneclickvpnkeys, server: 188.225.39.176, port: 443, type: hysteria2, ports: 443, password: 0xJ5rAQVkpnQxcwec26DWh, sni: www.godotengine.org, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 244156 | ⚡️Telegram - t.me/SOSkeyNET, server: 188.225.39.176, port: 443, type: hysteria2, ports: 443, password: 0xJ5rAQVkpnQxcwec26DWh, sni: www.godotengine.org, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 244290 | ⚡️Telegram - t.me/SOSkeyNET, server: 189.74.114.170, port: 54183, type: hysteria2, ports: 54183, password: 956be5ef-acf8-4597-8277-f503293df5be, sni: api.willowferry.top, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 11@oneclickvpnkeys, server: 189.74.114.170, port: 54183, type: hysteria2, ports: 54183, password: 956be5ef-acf8-4597-8277-f503293df5be, sni: api.willowferry.top, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad`", server: 155.248.209.237, port: 33333, type: hysteria2, ports: 33333, password: bce6c821-200d-421f-bf3d-7159e5246ea0, sni: hy2.123266.xyz, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 244287 | ⚡️Telegram - t.me/SOSkeyNET, server: 189.74.114.201, port: 54183, type: hysteria2, ports: 54183, password: ce72a1ed-d74d-4e2c-9114-9633760a18a8, sni: api.willowferry.top, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 2@oneclickvpnkeys, server: 189.74.114.201, port: 54183, type: hysteria2, ports: 54183, password: ce72a1ed-d74d-4e2c-9114-9633760a18a8, sni: api.willowferry.top, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: ❇️2@oneclickvpnkeys, server: 179.61.138.145, port: 36264, type: hysteria2, ports: 36264, password: vPNjEy, obfs: salamander, obfs-password: Telegram%40vpnjey, sni: de2.jey.cc.cd, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad`", server: 179.254.94.184, port: 8443, type: hysteria2, ports: 8443, password: 0b396097d052915ef304b40d2bda6a2d, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 245706 | ⚡️Telegram - t.me/SOSkeyNET, server: 179.254.94.184, port: 8443, type: hysteria2, ports: 8443, password: 0b396097d052915ef304b40d2bda6a2d, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: Hamedvpns, server: 2cgn5kmj.easyiran.org, port: 27258, type: hysteria2, ports: 27258, password: axnwxoixb51k5fha, obfs: salamander, obfs-password: fslwb6bll5cf5duq, sni: 2cgn5kmj.easyiran.org, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 245694 | ⚡️Telegram - t.me/SOSkeyNET, server: 66.90.116.144, port: 443, type: hysteria2, ports: 443, password: ff7af332-575f-4078-b4cc-0c6945a90fa6, sni: app.streamru30.net, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 245693 | ⚡️Telegram - t.me/SOSkeyNET, server: 159.223.157.129, port: 8443, type: hysteria2, ports: 8443, password: suAmQS9LlInNq4Wumh-FUF4GGlpgmG_g, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 245692 | ⚡️Telegram - t.me/SOSkeyNET, server: 130.61.50.75, port: 6443, type: hysteria2, ports: 6443, password: zhangyang, sni: 130.61.50.75, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -489,42 +487,36 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - ❇️97@oneclickvpnkeys
-      - 244156 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244290 | ⚡️Telegram - t.me/SOSkeyNET
-      - 11@oneclickvpnkeys
       - "@filembad`"
-      - 244287 | ⚡️Telegram - t.me/SOSkeyNET
-      - 2@oneclickvpnkeys
-      - ❇️2@oneclickvpnkeys
+      - 245706 | ⚡️Telegram - t.me/SOSkeyNET
+      - Hamedvpns
+      - 245694 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245693 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245692 | ⚡️Telegram - t.me/SOSkeyNET
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - ❇️97@oneclickvpnkeys
-      - 244156 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244290 | ⚡️Telegram - t.me/SOSkeyNET
-      - 11@oneclickvpnkeys
       - "@filembad`"
-      - 244287 | ⚡️Telegram - t.me/SOSkeyNET
-      - 2@oneclickvpnkeys
-      - ❇️2@oneclickvpnkeys
+      - 245706 | ⚡️Telegram - t.me/SOSkeyNET
+      - Hamedvpns
+      - 245694 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245693 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245692 | ⚡️Telegram - t.me/SOSkeyNET
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - ❇️97@oneclickvpnkeys
-      - 244156 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244290 | ⚡️Telegram - t.me/SOSkeyNET
-      - 11@oneclickvpnkeys
       - "@filembad`"
-      - 244287 | ⚡️Telegram - t.me/SOSkeyNET
-      - 2@oneclickvpnkeys
-      - ❇️2@oneclickvpnkeys
+      - 245706 | ⚡️Telegram - t.me/SOSkeyNET
+      - Hamedvpns
+      - 245694 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245693 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245692 | ⚡️Telegram - t.me/SOSkeyNET
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -540,42 +532,36 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - ❇️97@oneclickvpnkeys
-      - 244156 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244290 | ⚡️Telegram - t.me/SOSkeyNET
-      - 11@oneclickvpnkeys
       - "@filembad`"
-      - 244287 | ⚡️Telegram - t.me/SOSkeyNET
-      - 2@oneclickvpnkeys
-      - ❇️2@oneclickvpnkeys
+      - 245706 | ⚡️Telegram - t.me/SOSkeyNET
+      - Hamedvpns
+      - 245694 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245693 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245692 | ⚡️Telegram - t.me/SOSkeyNET
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - ❇️97@oneclickvpnkeys
-      - 244156 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244290 | ⚡️Telegram - t.me/SOSkeyNET
-      - 11@oneclickvpnkeys
       - "@filembad`"
-      - 244287 | ⚡️Telegram - t.me/SOSkeyNET
-      - 2@oneclickvpnkeys
-      - ❇️2@oneclickvpnkeys
+      - 245706 | ⚡️Telegram - t.me/SOSkeyNET
+      - Hamedvpns
+      - 245694 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245693 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245692 | ⚡️Telegram - t.me/SOSkeyNET
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - ❇️97@oneclickvpnkeys
-      - 244156 | ⚡️Telegram - t.me/SOSkeyNET
-      - 244290 | ⚡️Telegram - t.me/SOSkeyNET
-      - 11@oneclickvpnkeys
       - "@filembad`"
-      - 244287 | ⚡️Telegram - t.me/SOSkeyNET
-      - 2@oneclickvpnkeys
-      - ❇️2@oneclickvpnkeys
+      - 245706 | ⚡️Telegram - t.me/SOSkeyNET
+      - Hamedvpns
+      - 245694 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245693 | ⚡️Telegram - t.me/SOSkeyNET
+      - 245692 | ⚡️Telegram - t.me/SOSkeyNET
   - name: دانلود منیجر 📥
     type: select
     proxies:

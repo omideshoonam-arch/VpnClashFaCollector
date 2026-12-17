@@ -465,7 +465,9 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
+  - {name: "@filembad`", server: 94.247.142.1, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 0a5df297-511f-411f-91a4-b7c86caec831, servername: 1fckussrnb.2eudh6nc7l.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: 1fckussrnb.2eudh6nc7l.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "***🐦‍🔥***-@SPEEDS_VPN", server: 104.24.39.51, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: bf4c614f-c46d-4db9-b031-62f7e4b85c2c, servername: hex.1tb.workers.dev, network: ws, ws-opts: {path: ws, headers: {Host: hex.1tb.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: icook.tw, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: f8f5d3a5-54bd-4f52-9759-137bdbf950db, network: ws, ws-opts: {path: /, headers: {Host: 23g-lively-resonance-96b9hsf.msc633k2.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -482,21 +484,27 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
+      - "@filembad`"
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 2"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
+      - "@filembad`"
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 2"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
+      - "@filembad`"
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 2"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -512,21 +520,27 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - "@filembad`"
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 2"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - "@filembad`"
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 2"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - "@filembad`"
       - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 2"
   - name: دانلود منیجر 📥
     type: select
     proxies:
