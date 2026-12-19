@@ -465,63 +465,87 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@flyv2ray", server: 13.38.77.58, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
-  - {name: "@flyv2ray 2", server: 35.180.202.232, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
-  - {name: "@bored_vpn", server: 35.180.57.195, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
-  - {name: "@bored_vpn 2", server: 35.181.171.140, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
-  - {name: "@flyv2ray 3", server: 108.129.166.24, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
-  - {name: "@flyv2ray 4", server: 3.250.68.83, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
-  - {name: "@flyv2ray 5", server: 3.251.64.206, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
-  - {name: ⚡@flyv2ray, server: 54.194.31.254, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
-  - {name: "@flyv2ray 6", server: 54.247.42.13, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 7HstuAK3+nvYIrIEPhfqX4XZ/dZg1+jpegsA44CYfMI=, udp: true, tfo: false}
-  - {name: "@flyv2ray 7", server: 46.137.39.8, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: f+owSIRSImB6o3fYH0GimW5ASEHIpBLOz03VfHd8Sxw=, udp: true, tfo: false}
-  - {name: "@flyv2ray 8", server: 3.250.10.240, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: mb6KeGSEgVq/rwEX4CtjrWELOepdsgBojZyWwQ+P+hM=, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray", server: 138.197.89.234, port: 28960, type: ss, cipher: chacha20-ietf-poly1305, password: DZRy4Q3QH0jUGfKFl2jDCZ, udp: true, tfo: false}
-  - {name: "@FarazV2ray", server: 193.29.139.168, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: QCXDxuDlTTMD7jtgHUjIoj, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 2", server: 102.133.165.160, port: 16233, type: ss, cipher: chacha20-ietf-poly1305, password: Xsy8Ox4yOV3xLlpxtjzs3X, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 3", server: 102.37.156.224, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: aduB9HGxQHjA2SBMRjkHX6, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 4", server: 198.98.53.130, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: eDfN7SODQceIOmIAbtJJtK, udp: true, tfo: false}
-  - {name: "@FarazV2ray 2", server: 82.38.31.185, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
-  - {name: "@FarazV2ray 3", server: 82.38.31.193, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
-  - {name: "@FarazV2ray 4", server: 82.38.31.205, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
-  - {name: "@FarazV2ray 5", server: 82.38.31.210, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
-  - {name: "@FarazV2ray 6", server: 82.38.31.215, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
-  - {name: "@flyv2ray 9", server: 82.38.31.217, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
-  - {name: "@FarazV2ray 7", server: 193.29.139.235, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true, tfo: false}
-  - {name: "@FarazV2ray 8", server: 82.38.31.157, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true, tfo: false}
-  - {name: "@FarazV2ray 9", server: 82.38.31.66, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true, tfo: false}
-  - {name: "@flyv2ray 10", server: 141.98.101.178, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 5", server: 47.242.116.137, port: 10612, type: ss, cipher: aes-256-gcm, password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=, udp: true, tfo: false}
-  - {name: 0526-NetFreedom0, server: 158.173.199.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@flyv2ray 11", server: 185.176.204.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@FarazV2ray 10", server: 193.151.160.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@flyv2ray 12", server: 89.222.112.206, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@flyv2ray 13", server: 89.40.166.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@flyv2ray 14", server: 95.155.131.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 6", server: 51.79.85.185, port: 8118, type: ss, cipher: aes-256-gcm, password: cdBIDV42DCwnfIN, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 7", server: 15.204.246.108, port: 8881, type: ss, cipher: aes-256-gcm, password: kDWvXYZoTBcGkC4, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 8", server: 15.204.247.244, port: 443, type: ss, cipher: aes-256-gcm, password: pKEW8JPByTVTLtM, udp: true, tfo: false}
-  - {name: "@MTproxy22_v2ray 9", server: 47.250.84.25, port: 443, type: trojan, password: 5931134d1cde66bf83a54acdfebe7ab2, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@FarazV2ray 11", server: 62.210.91.2, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@flyv2ray 15", server: 178.83.150.16, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@flyv2ray 16", server: 178.94.237.7, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@mehrosaboran", server: 178.94.237.7, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@FarazV2ray 12", server: clash.zehh.de5.net, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11, servername: gateway.icloud.com, host: gateway.icloud.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0, short-id: c5265be9bcd5c30c}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: ⚡@flyv2ray 2, server: 94.141.162.76, port: 4443, type: vless, tls: true, packet-encoding: xudp, uuid: 8182a5f5-f32c-47de-ac38-010e8681d7cb, servername: api-maps.yandex.ru, host: api-maps.yandex.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE, short-id: 3f645109a2aeec5c}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: c.c@MeLoVPN_config, server: 162.159.234.3, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: a826b281-9c89-c441-30ea-aeaa734eff09, servername: mom.modernstore3.ir, alpn: [http%2F1.1], network: ws, ws-opts: {path: /ws, headers: {Host: mom.modernstore3.ir}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: c.a@MeloVPN_config, server: inch.crossnet.ir, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: a826b281-9c89-c441-30ea-aeaa734eff09, servername: djweh9i8ltdsj.cloudfront.net, alpn: [http%2F1.1], network: ws, ws-opts: {path: /login, headers: {Host: djweh9i8ltdsj.cloudfront.net}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@FarazV2ray 13", server: tajomk.co.uk, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: b56a7590-d6fc-461f-8bbf-bbaa02e33747, servername: tajomk.co.uk, host: tajomk.co.uk, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU, short-id: 8f1672adae6b9a11}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@mehrosaboran 2", server: cache.loyalsmile.net, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: ce7917cd-ec91-4839-9fc2-544d51d747ea, servername: cache.loyalsmile.net, network: ws, ws-opts: {path: /cache, headers: {Host: cache.loyalsmile.net}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 13.36.231.1:22222, server: 13.36.231.1, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 13.36.247.210:22222, server: 13.36.247.210, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 13.37.77.111:22222, server: 13.37.77.111, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 13.39.9.5:22222, server: 13.39.9.5, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 18.168.161.220:22222, server: 18.168.161.220, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 18.168.80.188:22222, server: 18.168.80.188, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 50 گیگ 49 ت! تست رایگان😍TICKV2BOT@, server: 95.155.131.114, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@FarazV2ray 14", server: 38.91.107.49, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@FarazV2ray 15", server: 38.91.107.49, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@FarazV2ray 16", server: 38.110.1.246, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@bored_vpn", server: 35.180.75.215, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)", server: 35.181.49.158, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام) 2", server: 51.44.167.32, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
+  - {name: "@bored_vpn 2", server: 52.47.205.24, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=, udp: true, tfo: false}
+  - {name: "@mehrosaboran", server: 3.252.124.239, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام) 3", server: 63.35.162.253, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=, udp: true, tfo: false}
+  - {name: "@bored_vpn 3", server: 35.159.222.100, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true, tfo: false}
+  - {name: "@mehrosaboran 2", server: 18.130.98.49, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام) 4", server: 18.170.79.24, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام) 5", server: 54.77.246.189, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: BP1iKraGsh6AGVVqWWymOzJGqjWmRyFrOtZBe+vA+Lo=, udp: true, tfo: false}
+  - {name: "@bored_vpn 4", server: 3.250.41.2, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: bd5OwiUVtzDEjKg67z+PL2g/tz8kZlV7/PugydbKuEA=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray", server: 38.207.142.92, port: 3443, type: ss, cipher: chacha20-ietf-poly1305, password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 2", server: 193.29.139.147, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 3", server: 193.29.139.198, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 4", server: 82.38.31.181, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "@FarazV2ray", server: 82.38.31.202, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "@FarazV2ray 2", server: 82.38.31.211, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "@FarazV2ray 3", server: 82.38.31.214, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 5", server: 82.38.31.216, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true, tfo: false}
+  - {name: "@FarazV2ray 4", server: 82.38.31.162, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true, tfo: false}
+  - {name: "@FarazV2ray 5", server: 82.38.31.61, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true, tfo: false}
+  - {name: "@FarazV2ray 6", server: 82.38.31.62, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true, tfo: false}
+  - {name: "@ghand_sheken", server: 108.181.121.170, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: qItG8SueYQcP, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 6", server: 84.247.155.196, port: 443, type: ss, cipher: aes-256-gcm, password: 3eOFeNssde7PYYMv, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 7", server: 151.241.19.29, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 8", server: 151.241.19.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 9", server: 151.245.149.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: 0409 | 🇱🇺 NetFreedom0, server: 158.173.198.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: 0260 | 🇺🇸 NetFreedom0, server: 173.232.182.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: 0888 | 🇨🇦 NetFreedom0, server: 178.93.212.207, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 10", server: 185.176.206.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 11", server: 202.50.253.45, port: 2999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 12", server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 13", server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 14", server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 15", server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 16", server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy", server: 216.122.186.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 17", server: 82.110.60.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 18", server: 82.152.192.250, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@BaleNet_robot| تست رایگان از ربات🤖", server: 168.222.66.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: ⚡@BaleNet | چنل کانفیگ رایگان⚡️, server: 168.222.66.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 19", server: 198.244.202.215, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 2", server: proxy.csctvawtfagent.com, port: 443, type: trojan, password: SvCfTrojanbcdd0a945ddc, sni: proxy.csctvawtfagent.com, skip-cert-verify: false, network: ws, ws-opts: {path: /trojan-cf, headers: {Host: proxy.csctvawtfagent.com}}, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 20", server: 18.66.102.11, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 33bee56c-5708-417d-8f4a-2c132601a033, servername: d1qgbph83a8fw2.cloudfront.net, alpn: [http/1.1], network: ws, ws-opts: {path: /, headers: {Host: d1qgbph83a8fw2.cloudfront.net}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: Namira, server: 91zlcpezu9as.l3z9dgeuu58s.workers.dev, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 50414e45-4c5f-5a45-5553-502b9ebd116e, servername: 91zlcpezu9as.l3z9dgeuu58s.workers.dev, network: ws, ws-opts: {path: /stream/PANEL_ZEUS/502b9ebd116e, headers: {Host: 91zlcpezu9as.l3z9dgeuu58s.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: یکماهه 60 تومن|@BaleNet_robot💎, server: 168.222.66.16, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 3", server: 185.116.172.16, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@V2RAYVlP", server: 217.217.212.52, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@MTproxy22_v2ray 21", server: 144.31.171.20, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750, servername: pl2.omgcloud.ru, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: /}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 4", server: 91.107.255.199, port: 330, type: vless, tls: true, packet-encoding: xudp, uuid: 9f850a66-14c6-408e-ad8e-5870aba52d9a, servername: updates.cdn-apple.com, host: updates.cdn-apple.com, path: /, reality-opts: {public-key: x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg, short-id: f4a7307502937fdc}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@NamiraConfigs", server: 188.114.98.0, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: b69cf773-da16-486e-afce-a45b94f998b3, servername: senflarelink-node-c43.pages.dev, alpn: [http%2F1.1], network: ws, ws-opts: {path: /flow=, headers: {Host: senflarelink-node-c43.pages.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@NamiraConfigs 2", server: 104.21.57.86, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: bc591bd5-3fc9-9f3e-b194-939100000004, servername: flow-turbo-727.deloy10120.workers.dev, network: ws, ws-opts: {path: /, headers: {Host: flow-turbo-727.deloy10120.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@FarazV2ray 7", server: 172.64.150.13, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f, servername: site.check-looks.space, network: ws, ws-opts: {path: /, headers: {Host: site.check-looks.space}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@FarazV2ray 8", server: 188.114.99.137, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f, servername: site.check-looks.space, network: ws, ws-opts: {path: /, headers: {Host: site.check-looks.space}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@FarazV2ray 9", server: 45.131.4.255, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f, servername: site.check-looks.space, network: ws, ws-opts: {path: /, headers: {Host: site.check-looks.space}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@NamiraConfigs 3", server: 91.107.188.129, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f, servername: site.check-looks.space, network: ws, ws-opts: {path: /, headers: {Host: site.check-looks.space}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 194.238.79.86:443, server: 194.238.79.86, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, servername: 15b171g.nl7.h1clayd.click, network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: 5b79e8a94241}, reality-opts: {public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE, short-id: 50a749f0eccb628c}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 13.38.165.215:22222, server: 13.38.165.215, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 13.43.163.32:22222, server: 13.43.163.32, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 3.10.167.151:22222, server: 3.10.167.151, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 35.181.84.188:22222, server: 35.181.84.188, port: 22222, type: vless, tls: true, packet-encoding: xudp, uuid: e4514801-0d5a-42ba-869f-39bd605aef9e, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@NamiraConfigs 4", server: rangers-lawyer-intend-journalist.trycloudflare.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78, servername: rangers-lawyer-intend-journalist.trycloudflare.com, alpn: [h3%2Ch2], network: ws, ws-opts: {path: /49d3ae2f3ff2755edf3df545, headers: {Host: rangers-lawyer-intend-journalist.trycloudflare.com}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@MeLoVPN_config", server: 188.114.97.3, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: fc82d812-90a7-ecf8-b623-c0519aab63db, servername: momi.clinickazadi.ir, alpn: [http%2F1.1], network: ws, ws-opts: {path: /ws, headers: {Host: momi.clinickazadi.ir}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥", server: 64.204.147.51, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 2", server: 82.110.60.89, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 5", server: 84.17.41.2, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: bj1aa2zyjxyamyuk.v.3dns.vip, udp: true, tfo: false}
+  - {name: "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 3", server: 91.134.35.106, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 4", server: 91.134.54.237, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 5", server: 95.155.131.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@V2RAYVlP 2", server: 147.90.31.24, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@V2RAYVlP 3", server: 147.90.31.24, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@V2RAYVlP 4", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@V2RAYVlP 5", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: TR_1, server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 6", server: 212.60.154.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@V2RAYVlP 6", server: 217.217.212.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@V2RAYVlP 7", server: 217.217.212.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@V2RAYVlP 8", server: 217.217.212.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@V2RAYVlP 9", server: 217.217.212.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 7", server: 23.162.200.198, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -538,189 +562,261 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - "@flyv2ray"
-      - "@flyv2ray 2"
       - "@bored_vpn"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
       - "@bored_vpn 2"
-      - "@flyv2ray 3"
-      - "@flyv2ray 4"
-      - "@flyv2ray 5"
-      - ⚡@flyv2ray
-      - "@flyv2ray 6"
-      - "@flyv2ray 7"
-      - "@flyv2ray 8"
+      - "@mehrosaboran"
+      - "@prrofile_purple (تلگرام) 3"
+      - "@bored_vpn 3"
+      - "@mehrosaboran 2"
+      - "@prrofile_purple (تلگرام) 4"
+      - "@prrofile_purple (تلگرام) 5"
+      - "@bored_vpn 4"
       - "@MTproxy22_v2ray"
-      - "@FarazV2ray"
       - "@MTproxy22_v2ray 2"
       - "@MTproxy22_v2ray 3"
       - "@MTproxy22_v2ray 4"
+      - "@FarazV2ray"
       - "@FarazV2ray 2"
       - "@FarazV2ray 3"
+      - "@MTproxy22_v2ray 5"
       - "@FarazV2ray 4"
       - "@FarazV2ray 5"
       - "@FarazV2ray 6"
-      - "@flyv2ray 9"
-      - "@FarazV2ray 7"
-      - "@FarazV2ray 8"
-      - "@FarazV2ray 9"
-      - "@flyv2ray 10"
-      - "@MTproxy22_v2ray 5"
-      - 0526-NetFreedom0
-      - "@flyv2ray 11"
-      - "@FarazV2ray 10"
-      - "@flyv2ray 12"
-      - "@flyv2ray 13"
-      - "@flyv2ray 14"
+      - "@ghand_sheken"
       - "@MTproxy22_v2ray 6"
       - "@MTproxy22_v2ray 7"
       - "@MTproxy22_v2ray 8"
       - "@MTproxy22_v2ray 9"
-      - "@FarazV2ray 11"
-      - "@flyv2ray 15"
-      - "@flyv2ray 16"
-      - "@mehrosaboran"
-      - "@FarazV2ray 12"
-      - ⚡@flyv2ray 2
-      - c.c@MeLoVPN_config
-      - c.a@MeloVPN_config
-      - "@FarazV2ray 13"
-      - "@mehrosaboran 2"
-      - 13.36.231.1:22222
-      - 13.36.247.210:22222
-      - 13.37.77.111:22222
-      - 13.39.9.5:22222
-      - 18.168.161.220:22222
-      - 18.168.80.188:22222
-      - 50 گیگ 49 ت! تست رایگان😍TICKV2BOT@
-      - "@FarazV2ray 14"
-      - "@FarazV2ray 15"
-      - "@FarazV2ray 16"
+      - 0409 | 🇱🇺 NetFreedom0
+      - 0260 | 🇺🇸 NetFreedom0
+      - 0888 | 🇨🇦 NetFreedom0
+      - "@MTproxy22_v2ray 10"
+      - "@MTproxy22_v2ray 11"
+      - "@MTproxy22_v2ray 12"
+      - "@MTproxy22_v2ray 13"
+      - "@MTproxy22_v2ray 14"
+      - "@MTproxy22_v2ray 15"
+      - "@MTproxy22_v2ray 16"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
+      - "@MTproxy22_v2ray 17"
+      - "@MTproxy22_v2ray 18"
+      - "@BaleNet_robot| تست رایگان از ربات🤖"
+      - ⚡@BaleNet | چنل کانفیگ رایگان⚡️
+      - "@MTproxy22_v2ray 19"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
+      - "@MTproxy22_v2ray 20"
+      - Namira
+      - یکماهه 60 تومن|@BaleNet_robot💎
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
+      - "@V2RAYVlP"
+      - "@MTproxy22_v2ray 21"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@NamiraConfigs"
+      - "@NamiraConfigs 2"
+      - "@FarazV2ray 7"
+      - "@FarazV2ray 8"
+      - "@FarazV2ray 9"
+      - "@NamiraConfigs 3"
+      - 194.238.79.86:443
+      - 13.38.165.215:22222
+      - 13.43.163.32:22222
+      - 3.10.167.151:22222
+      - 35.181.84.188:22222
+      - "@NamiraConfigs 4"
+      - "@MeLoVPN_config"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 2"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 3"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 4"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 5"
+      - "@V2RAYVlP 2"
+      - "@V2RAYVlP 3"
+      - "@V2RAYVlP 4"
+      - "@V2RAYVlP 5"
+      - TR_1
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - "@V2RAYVlP 6"
+      - "@V2RAYVlP 7"
+      - "@V2RAYVlP 8"
+      - "@V2RAYVlP 9"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - "@flyv2ray"
-      - "@flyv2ray 2"
       - "@bored_vpn"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
       - "@bored_vpn 2"
-      - "@flyv2ray 3"
-      - "@flyv2ray 4"
-      - "@flyv2ray 5"
-      - ⚡@flyv2ray
-      - "@flyv2ray 6"
-      - "@flyv2ray 7"
-      - "@flyv2ray 8"
+      - "@mehrosaboran"
+      - "@prrofile_purple (تلگرام) 3"
+      - "@bored_vpn 3"
+      - "@mehrosaboran 2"
+      - "@prrofile_purple (تلگرام) 4"
+      - "@prrofile_purple (تلگرام) 5"
+      - "@bored_vpn 4"
       - "@MTproxy22_v2ray"
-      - "@FarazV2ray"
       - "@MTproxy22_v2ray 2"
       - "@MTproxy22_v2ray 3"
       - "@MTproxy22_v2ray 4"
+      - "@FarazV2ray"
       - "@FarazV2ray 2"
       - "@FarazV2ray 3"
+      - "@MTproxy22_v2ray 5"
       - "@FarazV2ray 4"
       - "@FarazV2ray 5"
       - "@FarazV2ray 6"
-      - "@flyv2ray 9"
-      - "@FarazV2ray 7"
-      - "@FarazV2ray 8"
-      - "@FarazV2ray 9"
-      - "@flyv2ray 10"
-      - "@MTproxy22_v2ray 5"
-      - 0526-NetFreedom0
-      - "@flyv2ray 11"
-      - "@FarazV2ray 10"
-      - "@flyv2ray 12"
-      - "@flyv2ray 13"
-      - "@flyv2ray 14"
+      - "@ghand_sheken"
       - "@MTproxy22_v2ray 6"
       - "@MTproxy22_v2ray 7"
       - "@MTproxy22_v2ray 8"
       - "@MTproxy22_v2ray 9"
-      - "@FarazV2ray 11"
-      - "@flyv2ray 15"
-      - "@flyv2ray 16"
-      - "@mehrosaboran"
-      - "@FarazV2ray 12"
-      - ⚡@flyv2ray 2
-      - c.c@MeLoVPN_config
-      - c.a@MeloVPN_config
-      - "@FarazV2ray 13"
-      - "@mehrosaboran 2"
-      - 13.36.231.1:22222
-      - 13.36.247.210:22222
-      - 13.37.77.111:22222
-      - 13.39.9.5:22222
-      - 18.168.161.220:22222
-      - 18.168.80.188:22222
-      - 50 گیگ 49 ت! تست رایگان😍TICKV2BOT@
-      - "@FarazV2ray 14"
-      - "@FarazV2ray 15"
-      - "@FarazV2ray 16"
+      - 0409 | 🇱🇺 NetFreedom0
+      - 0260 | 🇺🇸 NetFreedom0
+      - 0888 | 🇨🇦 NetFreedom0
+      - "@MTproxy22_v2ray 10"
+      - "@MTproxy22_v2ray 11"
+      - "@MTproxy22_v2ray 12"
+      - "@MTproxy22_v2ray 13"
+      - "@MTproxy22_v2ray 14"
+      - "@MTproxy22_v2ray 15"
+      - "@MTproxy22_v2ray 16"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
+      - "@MTproxy22_v2ray 17"
+      - "@MTproxy22_v2ray 18"
+      - "@BaleNet_robot| تست رایگان از ربات🤖"
+      - ⚡@BaleNet | چنل کانفیگ رایگان⚡️
+      - "@MTproxy22_v2ray 19"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
+      - "@MTproxy22_v2ray 20"
+      - Namira
+      - یکماهه 60 تومن|@BaleNet_robot💎
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
+      - "@V2RAYVlP"
+      - "@MTproxy22_v2ray 21"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@NamiraConfigs"
+      - "@NamiraConfigs 2"
+      - "@FarazV2ray 7"
+      - "@FarazV2ray 8"
+      - "@FarazV2ray 9"
+      - "@NamiraConfigs 3"
+      - 194.238.79.86:443
+      - 13.38.165.215:22222
+      - 13.43.163.32:22222
+      - 3.10.167.151:22222
+      - 35.181.84.188:22222
+      - "@NamiraConfigs 4"
+      - "@MeLoVPN_config"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 2"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 3"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 4"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 5"
+      - "@V2RAYVlP 2"
+      - "@V2RAYVlP 3"
+      - "@V2RAYVlP 4"
+      - "@V2RAYVlP 5"
+      - TR_1
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - "@V2RAYVlP 6"
+      - "@V2RAYVlP 7"
+      - "@V2RAYVlP 8"
+      - "@V2RAYVlP 9"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - "@flyv2ray"
-      - "@flyv2ray 2"
       - "@bored_vpn"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
       - "@bored_vpn 2"
-      - "@flyv2ray 3"
-      - "@flyv2ray 4"
-      - "@flyv2ray 5"
-      - ⚡@flyv2ray
-      - "@flyv2ray 6"
-      - "@flyv2ray 7"
-      - "@flyv2ray 8"
+      - "@mehrosaboran"
+      - "@prrofile_purple (تلگرام) 3"
+      - "@bored_vpn 3"
+      - "@mehrosaboran 2"
+      - "@prrofile_purple (تلگرام) 4"
+      - "@prrofile_purple (تلگرام) 5"
+      - "@bored_vpn 4"
       - "@MTproxy22_v2ray"
-      - "@FarazV2ray"
       - "@MTproxy22_v2ray 2"
       - "@MTproxy22_v2ray 3"
       - "@MTproxy22_v2ray 4"
+      - "@FarazV2ray"
       - "@FarazV2ray 2"
       - "@FarazV2ray 3"
+      - "@MTproxy22_v2ray 5"
       - "@FarazV2ray 4"
       - "@FarazV2ray 5"
       - "@FarazV2ray 6"
-      - "@flyv2ray 9"
-      - "@FarazV2ray 7"
-      - "@FarazV2ray 8"
-      - "@FarazV2ray 9"
-      - "@flyv2ray 10"
-      - "@MTproxy22_v2ray 5"
-      - 0526-NetFreedom0
-      - "@flyv2ray 11"
-      - "@FarazV2ray 10"
-      - "@flyv2ray 12"
-      - "@flyv2ray 13"
-      - "@flyv2ray 14"
+      - "@ghand_sheken"
       - "@MTproxy22_v2ray 6"
       - "@MTproxy22_v2ray 7"
       - "@MTproxy22_v2ray 8"
       - "@MTproxy22_v2ray 9"
-      - "@FarazV2ray 11"
-      - "@flyv2ray 15"
-      - "@flyv2ray 16"
-      - "@mehrosaboran"
-      - "@FarazV2ray 12"
-      - ⚡@flyv2ray 2
-      - c.c@MeLoVPN_config
-      - c.a@MeloVPN_config
-      - "@FarazV2ray 13"
-      - "@mehrosaboran 2"
-      - 13.36.231.1:22222
-      - 13.36.247.210:22222
-      - 13.37.77.111:22222
-      - 13.39.9.5:22222
-      - 18.168.161.220:22222
-      - 18.168.80.188:22222
-      - 50 گیگ 49 ت! تست رایگان😍TICKV2BOT@
-      - "@FarazV2ray 14"
-      - "@FarazV2ray 15"
-      - "@FarazV2ray 16"
+      - 0409 | 🇱🇺 NetFreedom0
+      - 0260 | 🇺🇸 NetFreedom0
+      - 0888 | 🇨🇦 NetFreedom0
+      - "@MTproxy22_v2ray 10"
+      - "@MTproxy22_v2ray 11"
+      - "@MTproxy22_v2ray 12"
+      - "@MTproxy22_v2ray 13"
+      - "@MTproxy22_v2ray 14"
+      - "@MTproxy22_v2ray 15"
+      - "@MTproxy22_v2ray 16"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
+      - "@MTproxy22_v2ray 17"
+      - "@MTproxy22_v2ray 18"
+      - "@BaleNet_robot| تست رایگان از ربات🤖"
+      - ⚡@BaleNet | چنل کانفیگ رایگان⚡️
+      - "@MTproxy22_v2ray 19"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
+      - "@MTproxy22_v2ray 20"
+      - Namira
+      - یکماهه 60 تومن|@BaleNet_robot💎
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
+      - "@V2RAYVlP"
+      - "@MTproxy22_v2ray 21"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@NamiraConfigs"
+      - "@NamiraConfigs 2"
+      - "@FarazV2ray 7"
+      - "@FarazV2ray 8"
+      - "@FarazV2ray 9"
+      - "@NamiraConfigs 3"
+      - 194.238.79.86:443
+      - 13.38.165.215:22222
+      - 13.43.163.32:22222
+      - 3.10.167.151:22222
+      - 35.181.84.188:22222
+      - "@NamiraConfigs 4"
+      - "@MeLoVPN_config"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 2"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 3"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 4"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 5"
+      - "@V2RAYVlP 2"
+      - "@V2RAYVlP 3"
+      - "@V2RAYVlP 4"
+      - "@V2RAYVlP 5"
+      - TR_1
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - "@V2RAYVlP 6"
+      - "@V2RAYVlP 7"
+      - "@V2RAYVlP 8"
+      - "@V2RAYVlP 9"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -736,189 +832,261 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@flyv2ray"
-      - "@flyv2ray 2"
       - "@bored_vpn"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
       - "@bored_vpn 2"
-      - "@flyv2ray 3"
-      - "@flyv2ray 4"
-      - "@flyv2ray 5"
-      - ⚡@flyv2ray
-      - "@flyv2ray 6"
-      - "@flyv2ray 7"
-      - "@flyv2ray 8"
+      - "@mehrosaboran"
+      - "@prrofile_purple (تلگرام) 3"
+      - "@bored_vpn 3"
+      - "@mehrosaboran 2"
+      - "@prrofile_purple (تلگرام) 4"
+      - "@prrofile_purple (تلگرام) 5"
+      - "@bored_vpn 4"
       - "@MTproxy22_v2ray"
-      - "@FarazV2ray"
       - "@MTproxy22_v2ray 2"
       - "@MTproxy22_v2ray 3"
       - "@MTproxy22_v2ray 4"
+      - "@FarazV2ray"
       - "@FarazV2ray 2"
       - "@FarazV2ray 3"
+      - "@MTproxy22_v2ray 5"
       - "@FarazV2ray 4"
       - "@FarazV2ray 5"
       - "@FarazV2ray 6"
-      - "@flyv2ray 9"
-      - "@FarazV2ray 7"
-      - "@FarazV2ray 8"
-      - "@FarazV2ray 9"
-      - "@flyv2ray 10"
-      - "@MTproxy22_v2ray 5"
-      - 0526-NetFreedom0
-      - "@flyv2ray 11"
-      - "@FarazV2ray 10"
-      - "@flyv2ray 12"
-      - "@flyv2ray 13"
-      - "@flyv2ray 14"
+      - "@ghand_sheken"
       - "@MTproxy22_v2ray 6"
       - "@MTproxy22_v2ray 7"
       - "@MTproxy22_v2ray 8"
       - "@MTproxy22_v2ray 9"
-      - "@FarazV2ray 11"
-      - "@flyv2ray 15"
-      - "@flyv2ray 16"
-      - "@mehrosaboran"
-      - "@FarazV2ray 12"
-      - ⚡@flyv2ray 2
-      - c.c@MeLoVPN_config
-      - c.a@MeloVPN_config
-      - "@FarazV2ray 13"
-      - "@mehrosaboran 2"
-      - 13.36.231.1:22222
-      - 13.36.247.210:22222
-      - 13.37.77.111:22222
-      - 13.39.9.5:22222
-      - 18.168.161.220:22222
-      - 18.168.80.188:22222
-      - 50 گیگ 49 ت! تست رایگان😍TICKV2BOT@
-      - "@FarazV2ray 14"
-      - "@FarazV2ray 15"
-      - "@FarazV2ray 16"
+      - 0409 | 🇱🇺 NetFreedom0
+      - 0260 | 🇺🇸 NetFreedom0
+      - 0888 | 🇨🇦 NetFreedom0
+      - "@MTproxy22_v2ray 10"
+      - "@MTproxy22_v2ray 11"
+      - "@MTproxy22_v2ray 12"
+      - "@MTproxy22_v2ray 13"
+      - "@MTproxy22_v2ray 14"
+      - "@MTproxy22_v2ray 15"
+      - "@MTproxy22_v2ray 16"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
+      - "@MTproxy22_v2ray 17"
+      - "@MTproxy22_v2ray 18"
+      - "@BaleNet_robot| تست رایگان از ربات🤖"
+      - ⚡@BaleNet | چنل کانفیگ رایگان⚡️
+      - "@MTproxy22_v2ray 19"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
+      - "@MTproxy22_v2ray 20"
+      - Namira
+      - یکماهه 60 تومن|@BaleNet_robot💎
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
+      - "@V2RAYVlP"
+      - "@MTproxy22_v2ray 21"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@NamiraConfigs"
+      - "@NamiraConfigs 2"
+      - "@FarazV2ray 7"
+      - "@FarazV2ray 8"
+      - "@FarazV2ray 9"
+      - "@NamiraConfigs 3"
+      - 194.238.79.86:443
+      - 13.38.165.215:22222
+      - 13.43.163.32:22222
+      - 3.10.167.151:22222
+      - 35.181.84.188:22222
+      - "@NamiraConfigs 4"
+      - "@MeLoVPN_config"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 2"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 3"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 4"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 5"
+      - "@V2RAYVlP 2"
+      - "@V2RAYVlP 3"
+      - "@V2RAYVlP 4"
+      - "@V2RAYVlP 5"
+      - TR_1
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - "@V2RAYVlP 6"
+      - "@V2RAYVlP 7"
+      - "@V2RAYVlP 8"
+      - "@V2RAYVlP 9"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@flyv2ray"
-      - "@flyv2ray 2"
       - "@bored_vpn"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
       - "@bored_vpn 2"
-      - "@flyv2ray 3"
-      - "@flyv2ray 4"
-      - "@flyv2ray 5"
-      - ⚡@flyv2ray
-      - "@flyv2ray 6"
-      - "@flyv2ray 7"
-      - "@flyv2ray 8"
+      - "@mehrosaboran"
+      - "@prrofile_purple (تلگرام) 3"
+      - "@bored_vpn 3"
+      - "@mehrosaboran 2"
+      - "@prrofile_purple (تلگرام) 4"
+      - "@prrofile_purple (تلگرام) 5"
+      - "@bored_vpn 4"
       - "@MTproxy22_v2ray"
-      - "@FarazV2ray"
       - "@MTproxy22_v2ray 2"
       - "@MTproxy22_v2ray 3"
       - "@MTproxy22_v2ray 4"
+      - "@FarazV2ray"
       - "@FarazV2ray 2"
       - "@FarazV2ray 3"
+      - "@MTproxy22_v2ray 5"
       - "@FarazV2ray 4"
       - "@FarazV2ray 5"
       - "@FarazV2ray 6"
-      - "@flyv2ray 9"
-      - "@FarazV2ray 7"
-      - "@FarazV2ray 8"
-      - "@FarazV2ray 9"
-      - "@flyv2ray 10"
-      - "@MTproxy22_v2ray 5"
-      - 0526-NetFreedom0
-      - "@flyv2ray 11"
-      - "@FarazV2ray 10"
-      - "@flyv2ray 12"
-      - "@flyv2ray 13"
-      - "@flyv2ray 14"
+      - "@ghand_sheken"
       - "@MTproxy22_v2ray 6"
       - "@MTproxy22_v2ray 7"
       - "@MTproxy22_v2ray 8"
       - "@MTproxy22_v2ray 9"
-      - "@FarazV2ray 11"
-      - "@flyv2ray 15"
-      - "@flyv2ray 16"
-      - "@mehrosaboran"
-      - "@FarazV2ray 12"
-      - ⚡@flyv2ray 2
-      - c.c@MeLoVPN_config
-      - c.a@MeloVPN_config
-      - "@FarazV2ray 13"
-      - "@mehrosaboran 2"
-      - 13.36.231.1:22222
-      - 13.36.247.210:22222
-      - 13.37.77.111:22222
-      - 13.39.9.5:22222
-      - 18.168.161.220:22222
-      - 18.168.80.188:22222
-      - 50 گیگ 49 ت! تست رایگان😍TICKV2BOT@
-      - "@FarazV2ray 14"
-      - "@FarazV2ray 15"
-      - "@FarazV2ray 16"
+      - 0409 | 🇱🇺 NetFreedom0
+      - 0260 | 🇺🇸 NetFreedom0
+      - 0888 | 🇨🇦 NetFreedom0
+      - "@MTproxy22_v2ray 10"
+      - "@MTproxy22_v2ray 11"
+      - "@MTproxy22_v2ray 12"
+      - "@MTproxy22_v2ray 13"
+      - "@MTproxy22_v2ray 14"
+      - "@MTproxy22_v2ray 15"
+      - "@MTproxy22_v2ray 16"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
+      - "@MTproxy22_v2ray 17"
+      - "@MTproxy22_v2ray 18"
+      - "@BaleNet_robot| تست رایگان از ربات🤖"
+      - ⚡@BaleNet | چنل کانفیگ رایگان⚡️
+      - "@MTproxy22_v2ray 19"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
+      - "@MTproxy22_v2ray 20"
+      - Namira
+      - یکماهه 60 تومن|@BaleNet_robot💎
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
+      - "@V2RAYVlP"
+      - "@MTproxy22_v2ray 21"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@NamiraConfigs"
+      - "@NamiraConfigs 2"
+      - "@FarazV2ray 7"
+      - "@FarazV2ray 8"
+      - "@FarazV2ray 9"
+      - "@NamiraConfigs 3"
+      - 194.238.79.86:443
+      - 13.38.165.215:22222
+      - 13.43.163.32:22222
+      - 3.10.167.151:22222
+      - 35.181.84.188:22222
+      - "@NamiraConfigs 4"
+      - "@MeLoVPN_config"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 2"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 3"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 4"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 5"
+      - "@V2RAYVlP 2"
+      - "@V2RAYVlP 3"
+      - "@V2RAYVlP 4"
+      - "@V2RAYVlP 5"
+      - TR_1
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - "@V2RAYVlP 6"
+      - "@V2RAYVlP 7"
+      - "@V2RAYVlP 8"
+      - "@V2RAYVlP 9"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@flyv2ray"
-      - "@flyv2ray 2"
       - "@bored_vpn"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
       - "@bored_vpn 2"
-      - "@flyv2ray 3"
-      - "@flyv2ray 4"
-      - "@flyv2ray 5"
-      - ⚡@flyv2ray
-      - "@flyv2ray 6"
-      - "@flyv2ray 7"
-      - "@flyv2ray 8"
+      - "@mehrosaboran"
+      - "@prrofile_purple (تلگرام) 3"
+      - "@bored_vpn 3"
+      - "@mehrosaboran 2"
+      - "@prrofile_purple (تلگرام) 4"
+      - "@prrofile_purple (تلگرام) 5"
+      - "@bored_vpn 4"
       - "@MTproxy22_v2ray"
-      - "@FarazV2ray"
       - "@MTproxy22_v2ray 2"
       - "@MTproxy22_v2ray 3"
       - "@MTproxy22_v2ray 4"
+      - "@FarazV2ray"
       - "@FarazV2ray 2"
       - "@FarazV2ray 3"
+      - "@MTproxy22_v2ray 5"
       - "@FarazV2ray 4"
       - "@FarazV2ray 5"
       - "@FarazV2ray 6"
-      - "@flyv2ray 9"
-      - "@FarazV2ray 7"
-      - "@FarazV2ray 8"
-      - "@FarazV2ray 9"
-      - "@flyv2ray 10"
-      - "@MTproxy22_v2ray 5"
-      - 0526-NetFreedom0
-      - "@flyv2ray 11"
-      - "@FarazV2ray 10"
-      - "@flyv2ray 12"
-      - "@flyv2ray 13"
-      - "@flyv2ray 14"
+      - "@ghand_sheken"
       - "@MTproxy22_v2ray 6"
       - "@MTproxy22_v2ray 7"
       - "@MTproxy22_v2ray 8"
       - "@MTproxy22_v2ray 9"
-      - "@FarazV2ray 11"
-      - "@flyv2ray 15"
-      - "@flyv2ray 16"
-      - "@mehrosaboran"
-      - "@FarazV2ray 12"
-      - ⚡@flyv2ray 2
-      - c.c@MeLoVPN_config
-      - c.a@MeloVPN_config
-      - "@FarazV2ray 13"
-      - "@mehrosaboran 2"
-      - 13.36.231.1:22222
-      - 13.36.247.210:22222
-      - 13.37.77.111:22222
-      - 13.39.9.5:22222
-      - 18.168.161.220:22222
-      - 18.168.80.188:22222
-      - 50 گیگ 49 ت! تست رایگان😍TICKV2BOT@
-      - "@FarazV2ray 14"
-      - "@FarazV2ray 15"
-      - "@FarazV2ray 16"
+      - 0409 | 🇱🇺 NetFreedom0
+      - 0260 | 🇺🇸 NetFreedom0
+      - 0888 | 🇨🇦 NetFreedom0
+      - "@MTproxy22_v2ray 10"
+      - "@MTproxy22_v2ray 11"
+      - "@MTproxy22_v2ray 12"
+      - "@MTproxy22_v2ray 13"
+      - "@MTproxy22_v2ray 14"
+      - "@MTproxy22_v2ray 15"
+      - "@MTproxy22_v2ray 16"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
+      - "@MTproxy22_v2ray 17"
+      - "@MTproxy22_v2ray 18"
+      - "@BaleNet_robot| تست رایگان از ربات🤖"
+      - ⚡@BaleNet | چنل کانفیگ رایگان⚡️
+      - "@MTproxy22_v2ray 19"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
+      - "@MTproxy22_v2ray 20"
+      - Namira
+      - یکماهه 60 تومن|@BaleNet_robot💎
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
+      - "@V2RAYVlP"
+      - "@MTproxy22_v2ray 21"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@NamiraConfigs"
+      - "@NamiraConfigs 2"
+      - "@FarazV2ray 7"
+      - "@FarazV2ray 8"
+      - "@FarazV2ray 9"
+      - "@NamiraConfigs 3"
+      - 194.238.79.86:443
+      - 13.38.165.215:22222
+      - 13.43.163.32:22222
+      - 3.10.167.151:22222
+      - 35.181.84.188:22222
+      - "@NamiraConfigs 4"
+      - "@MeLoVPN_config"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 2"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 3"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 4"
+      - "@goololgoo 🔐 وی‌پی‌ان رایگان | Free Proxy💥 5"
+      - "@V2RAYVlP 2"
+      - "@V2RAYVlP 3"
+      - "@V2RAYVlP 4"
+      - "@V2RAYVlP 5"
+      - TR_1
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - "@V2RAYVlP 6"
+      - "@V2RAYVlP 7"
+      - "@V2RAYVlP 8"
+      - "@V2RAYVlP 9"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
   - name: دانلود منیجر 📥
     type: select
     proxies:

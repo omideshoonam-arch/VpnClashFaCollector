@@ -465,11 +465,11 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@filembad`", server: 171.22.183.158, port: 42848, type: hysteria2, ports: 42848, password: 04920673-035c-410d-94e4-5b1469d3fb6f, sni: 171.22.183.158, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad` 2", server: 91.211.27.231, port: 42848, type: hysteria2, ports: 42848, password: 04920673-035c-410d-94e4-5b1469d3fb6f, sni: 171.22.183.158, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad` 3", server: us-super.accuratenetworkchecker.ir, port: 37842, type: hysteria2, ports: 37842, password: StableInternet, obfs: salamander, obfs-password: jf1hn2edhv06cp6p, sni: us.accuratenetworkchecker.ir, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 245999 | ⚡️Telegram - t.me/SOSkeyNET, server: dehs5rob.easyiran.org, port: 49279, type: hysteria2, ports: 49279, password: nugyyys07r3jmobg, obfs: salamander, obfs-password: uc2o7jf2x4v7ftp7, sni: dehs5rob.easyiran.org, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: Hamedvpns, server: dehs5rob.easyiran.org, port: 49279, type: hysteria2, ports: 49279, password: nugyyys07r3jmobg, obfs: salamander, obfs-password: uc2o7jf2x4v7ftp7, sni: dehs5rob.easyiran.org, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad`", server: 91.211.27.231, port: 42848, type: hysteria2, ports: 42848, password: 04920673-035c-410d-94e4-5b1469d3fb6f, sni: 171.22.183.158, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 246721 | ⚡️Telegram - t.me/SOSkeyNET, server: 132.226.226.189, port: 50160, type: hysteria2, ports: 50160, password: 1671a252e2a97dc2bda4e515475931da, sni: www.bing.com%2ckr, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 246722 | ⚡️Telegram - t.me/SOSkeyNET, server: 152.69.231.175, port: 50160, type: hysteria2, ports: 50160, password: 1beb216e3f60aea9555dae60d219a5ca, sni: off, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 246723 | ⚡️Telegram - t.me/SOSkeyNET, server: 129.146.93.145, port: 443, type: hysteria2, ports: 443, password: 2621ab20b7e37eedec887eb440063566, sni: www.bing.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: 142.249.37.90, port: 44356, type: hysteria2, ports: 44356, password: dongtaiwang.com, sni: hy2.561891.xyz, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -487,10 +487,10 @@ proxy-groups:
     type: select
     proxies:
       - "@filembad`"
+      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad` 2"
-      - "@filembad` 3"
-      - 245999 | ⚡️Telegram - t.me/SOSkeyNET
-      - Hamedvpns
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
@@ -498,10 +498,10 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@filembad`"
+      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad` 2"
-      - "@filembad` 3"
-      - 245999 | ⚡️Telegram - t.me/SOSkeyNET
-      - Hamedvpns
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
@@ -509,10 +509,10 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@filembad`"
+      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad` 2"
-      - "@filembad` 3"
-      - 245999 | ⚡️Telegram - t.me/SOSkeyNET
-      - Hamedvpns
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -529,10 +529,10 @@ proxy-groups:
     interval: 600
     proxies:
       - "@filembad`"
+      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad` 2"
-      - "@filembad` 3"
-      - 245999 | ⚡️Telegram - t.me/SOSkeyNET
-      - Hamedvpns
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
@@ -540,10 +540,10 @@ proxy-groups:
     interval: 600
     proxies:
       - "@filembad`"
+      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad` 2"
-      - "@filembad` 3"
-      - 245999 | ⚡️Telegram - t.me/SOSkeyNET
-      - Hamedvpns
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
@@ -551,10 +551,10 @@ proxy-groups:
     interval: 600
     proxies:
       - "@filembad`"
+      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
+      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad` 2"
-      - "@filembad` 3"
-      - 245999 | ⚡️Telegram - t.me/SOSkeyNET
-      - Hamedvpns
   - name: دانلود منیجر 📥
     type: select
     proxies:
