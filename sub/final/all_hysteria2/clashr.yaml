@@ -5,74 +5,53 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: "@filembad`", server: 91.211.27.231, port: 42848, type: hysteria2, ports: 42848, password: 04920673-035c-410d-94e4-5b1469d3fb6f, sni: 171.22.183.158, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 246721 | ⚡️Telegram - t.me/SOSkeyNET, server: 132.226.226.189, port: 50160, type: hysteria2, ports: 50160, password: 1671a252e2a97dc2bda4e515475931da, sni: www.bing.com%2ckr, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 246722 | ⚡️Telegram - t.me/SOSkeyNET, server: 152.69.231.175, port: 50160, type: hysteria2, ports: 50160, password: 1beb216e3f60aea9555dae60d219a5ca, sni: off, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 246723 | ⚡️Telegram - t.me/SOSkeyNET, server: 129.146.93.145, port: 443, type: hysteria2, ports: 443, password: 2621ab20b7e37eedec887eb440063566, sni: www.bing.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad` 2", server: 142.249.37.90, port: 44356, type: hysteria2, ports: 44356, password: dongtaiwang.com, sni: hy2.561891.xyz, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 247293 | ⚡️Telegram - t.me/SOSkeyNET, server: 152-69-231-175.liao.kdns.fr, port: 50160, type: hysteria2, ports: 50160, password: 1beb216e3f60aea9555dae60d219a5ca, sni: 127.0.0.1, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 247294 | ⚡️Telegram - t.me/SOSkeyNET, server: vpn-kr-003.fastervpn.world, port: 443, type: hysteria2, ports: 443, password: H7mP2xY9kJ4nQ8wR5tF6vB3z, sni: vpn-kr-003.fastervpn.world, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - "@filembad`"
-      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
-      - "@filembad` 2"
+      - 247293 | ⚡️Telegram - t.me/SOSkeyNET
+      - 247294 | ⚡️Telegram - t.me/SOSkeyNET
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "@filembad`"
-      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
-      - "@filembad` 2"
+      - 247293 | ⚡️Telegram - t.me/SOSkeyNET
+      - 247294 | ⚡️Telegram - t.me/SOSkeyNET
   - name: 🌍 国外媒体
     type: select
     proxies:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - "@filembad`"
-      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
-      - "@filembad` 2"
+      - 247293 | ⚡️Telegram - t.me/SOSkeyNET
+      - 247294 | ⚡️Telegram - t.me/SOSkeyNET
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@filembad`"
-      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
-      - "@filembad` 2"
+      - 247293 | ⚡️Telegram - t.me/SOSkeyNET
+      - 247294 | ⚡️Telegram - t.me/SOSkeyNET
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - "@filembad`"
-      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
-      - "@filembad` 2"
+      - 247293 | ⚡️Telegram - t.me/SOSkeyNET
+      - 247294 | ⚡️Telegram - t.me/SOSkeyNET
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@filembad`"
-      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
-      - "@filembad` 2"
+      - 247293 | ⚡️Telegram - t.me/SOSkeyNET
+      - 247294 | ⚡️Telegram - t.me/SOSkeyNET
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -100,11 +79,8 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - "@filembad`"
-      - 246721 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246722 | ⚡️Telegram - t.me/SOSkeyNET
-      - 246723 | ⚡️Telegram - t.me/SOSkeyNET
-      - "@filembad` 2"
+      - 247293 | ⚡️Telegram - t.me/SOSkeyNET
+      - 247294 | ⚡️Telegram - t.me/SOSkeyNET
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
