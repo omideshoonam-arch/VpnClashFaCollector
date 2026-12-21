@@ -5,18 +5,7 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: 39@oneclickvpnkeys, server: 48.102.166.185, port: 443, type: hysteria2, ports: 443, password: aa1277571258a76e3274aa6bb30e38aa, obfs: salamander, obfs-password: da46afcd70aee39439c6bfdafa387235, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 38@oneclickvpnkeys, server: static.106.150.108.65.clients.your-server.de, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 52d94c41-f34c-4a17-8f73-d2765433cac5, servername: static.224.138.28.2.clients.your-server.de, alpn: [h2%2Chttp%2F1.1], host: static.224.138.28.2.clients.your-server.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 44@oneclickvpnkeys, server: static.134.109.167.89.clients.your-server.de, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 52d94c41-f34c-4a17-8f73-d2765433cac5, servername: static.232.89.222.5.clients.your-server.de, alpn: [h2%2Chttp%2F1.1], host: static.232.89.222.5.clients.your-server.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 37@oneclickvpnkeys, server: static.153.159.62.46.clients.your-server.de, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 52d94c41-f34c-4a17-8f73-d2765433cac5, servername: static.152.3.18.78.clients.your-server.de, alpn: [h2%2Chttp%2F1.1], host: static.152.3.18.78.clients.your-server.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 40@oneclickvpnkeys, server: static.181.213.217.95.clients.your-server.de, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 52d94c41-f34c-4a17-8f73-d2765433cac5, servername: static.232.89.222.5.clients.your-server.de, alpn: [h2%2Chttp%2F1.1], host: static.232.89.222.5.clients.your-server.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 41@oneclickvpnkeys, server: static.206.97.167.89.clients.your-server.de, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 52d94c41-f34c-4a17-8f73-d2765433cac5, servername: static.224.138.28.2.clients.your-server.de, alpn: [h2%2Chttp%2F1.1], host: static.224.138.28.2.clients.your-server.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 45@oneclickvpnkeys`, server: static.215.99.167.89.clients.your-server.de, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 52d94c41-f34c-4a17-8f73-d2765433cac5, servername: static.184.149.62.46.clients.your-server.de, alpn: [h2%2Chttp%2F1.1], host: static.184.149.62.46.clients.your-server.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 35@oneclickvpnkeys, server: static.224.138.28.2.clients.your-server.de, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 52d94c41-f34c-4a17-8f73-d2765433cac5, servername: static.107.213.78.5.clients.your-server.de, alpn: [h2%2Chttp%2F1.1], host: static.107.213.78.5.clients.your-server.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 43@oneclickvpnkeys, server: static.243.48.222.5.clients.your-server.de, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 52d94c41-f34c-4a17-8f73-d2765433cac5, servername: static.134.109.167.89.clients.your-server.de, alpn: [h2%2Chttp%2F1.1], host: static.134.109.167.89.clients.your-server.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 42@oneclickvpnkeys, server: static.47.77.238.62.clients.your-server.de, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 52d94c41-f34c-4a17-8f73-d2765433cac5, servername: static.120.109.167.89.clients.your-server.de, alpn: [h2%2Chttp%2F1.1], host: static.120.109.167.89.clients.your-server.de, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 72@oneclickvpnkeys, server: 142.214.215.218, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 36@oneclickvpnkeys, server: 87.229.35.7, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 98@oneclickvpnkeys, server: 92.113.194.16, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 91@oneclickvpnkeys, server: 95.173.217.120, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 62@oneclickvpnkeys, server: 188.130.139.13, port: 8506, type: vless, tls: true, packet-encoding: xudp, uuid: 878df5a3-3743-433b-b8cf-8120fc62000b, servername: figuno.karzino-connected.com, host: figuno.karzino-connected.com, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
@@ -26,18 +15,7 @@ proxy-groups:
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - 39@oneclickvpnkeys
-      - 38@oneclickvpnkeys
-      - 44@oneclickvpnkeys
-      - 37@oneclickvpnkeys
-      - 40@oneclickvpnkeys
-      - 41@oneclickvpnkeys
-      - 45@oneclickvpnkeys`
-      - 35@oneclickvpnkeys
-      - 43@oneclickvpnkeys
-      - 42@oneclickvpnkeys
       - 72@oneclickvpnkeys
-      - 36@oneclickvpnkeys
       - 98@oneclickvpnkeys
       - 91@oneclickvpnkeys
       - 62@oneclickvpnkeys
@@ -47,18 +25,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - 39@oneclickvpnkeys
-      - 38@oneclickvpnkeys
-      - 44@oneclickvpnkeys
-      - 37@oneclickvpnkeys
-      - 40@oneclickvpnkeys
-      - 41@oneclickvpnkeys
-      - 45@oneclickvpnkeys`
-      - 35@oneclickvpnkeys
-      - 43@oneclickvpnkeys
-      - 42@oneclickvpnkeys
       - 72@oneclickvpnkeys
-      - 36@oneclickvpnkeys
       - 98@oneclickvpnkeys
       - 91@oneclickvpnkeys
       - 62@oneclickvpnkeys
@@ -68,18 +35,7 @@ proxy-groups:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 39@oneclickvpnkeys
-      - 38@oneclickvpnkeys
-      - 44@oneclickvpnkeys
-      - 37@oneclickvpnkeys
-      - 40@oneclickvpnkeys
-      - 41@oneclickvpnkeys
-      - 45@oneclickvpnkeys`
-      - 35@oneclickvpnkeys
-      - 43@oneclickvpnkeys
-      - 42@oneclickvpnkeys
       - 72@oneclickvpnkeys
-      - 36@oneclickvpnkeys
       - 98@oneclickvpnkeys
       - 91@oneclickvpnkeys
       - 62@oneclickvpnkeys
@@ -88,18 +44,7 @@ proxy-groups:
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 39@oneclickvpnkeys
-      - 38@oneclickvpnkeys
-      - 44@oneclickvpnkeys
-      - 37@oneclickvpnkeys
-      - 40@oneclickvpnkeys
-      - 41@oneclickvpnkeys
-      - 45@oneclickvpnkeys`
-      - 35@oneclickvpnkeys
-      - 43@oneclickvpnkeys
-      - 42@oneclickvpnkeys
       - 72@oneclickvpnkeys
-      - 36@oneclickvpnkeys
       - 98@oneclickvpnkeys
       - 91@oneclickvpnkeys
       - 62@oneclickvpnkeys
@@ -108,18 +53,7 @@ proxy-groups:
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - 39@oneclickvpnkeys
-      - 38@oneclickvpnkeys
-      - 44@oneclickvpnkeys
-      - 37@oneclickvpnkeys
-      - 40@oneclickvpnkeys
-      - 41@oneclickvpnkeys
-      - 45@oneclickvpnkeys`
-      - 35@oneclickvpnkeys
-      - 43@oneclickvpnkeys
-      - 42@oneclickvpnkeys
       - 72@oneclickvpnkeys
-      - 36@oneclickvpnkeys
       - 98@oneclickvpnkeys
       - 91@oneclickvpnkeys
       - 62@oneclickvpnkeys
@@ -128,18 +62,7 @@ proxy-groups:
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - 39@oneclickvpnkeys
-      - 38@oneclickvpnkeys
-      - 44@oneclickvpnkeys
-      - 37@oneclickvpnkeys
-      - 40@oneclickvpnkeys
-      - 41@oneclickvpnkeys
-      - 45@oneclickvpnkeys`
-      - 35@oneclickvpnkeys
-      - 43@oneclickvpnkeys
-      - 42@oneclickvpnkeys
       - 72@oneclickvpnkeys
-      - 36@oneclickvpnkeys
       - 98@oneclickvpnkeys
       - 91@oneclickvpnkeys
       - 62@oneclickvpnkeys
@@ -170,18 +93,7 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 39@oneclickvpnkeys
-      - 38@oneclickvpnkeys
-      - 44@oneclickvpnkeys
-      - 37@oneclickvpnkeys
-      - 40@oneclickvpnkeys
-      - 41@oneclickvpnkeys
-      - 45@oneclickvpnkeys`
-      - 35@oneclickvpnkeys
-      - 43@oneclickvpnkeys
-      - 42@oneclickvpnkeys
       - 72@oneclickvpnkeys
-      - 36@oneclickvpnkeys
       - 98@oneclickvpnkeys
       - 91@oneclickvpnkeys
       - 62@oneclickvpnkeys

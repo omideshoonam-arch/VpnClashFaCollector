@@ -465,198 +465,162 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@filembad", server: 151.242.31.51, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 2", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 3", server: 162.211.120.108, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 4", server: 178.93.212.24, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 2", server: 162.211.120.108, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 3", server: 178.93.212.24, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 4", server: 172.111.36.222, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@filembad 5", server: 185.164.175.26, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 6", server: 185.164.175.62, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 7", server: 38.114.120.212, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 8", server: 38.91.106.143, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 9", server: 64.204.147.78, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 10", server: 66.241.124.229, port: 443, type: vmess, uuid: ea4909ef-7ca6-4b46-bf2e-6c07896ef338, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /ea4909ef-7ca6-4b46-bf2e-6c07896ef338-vm, headers: {Host: cold-dawn-9246.fly.dev}}, udp: true, tfo: false}
-  - {name: "@filembad 11", server: 93.177.115.87, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 12", server: ct3.ainivp.com, port: 33412, type: vmess, uuid: 9204afcd-026e-781f-1abc-c03efabd1344, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /ray, headers: {Host: ct3.ainivp.com}}, udp: true, tfo: false}
-  - {name: "@filembad 13", server: node.socks5.kdns.fr, port: 443, type: vmess, uuid: e53732d9-85c6-44fe-91eb-52fe9349dccc, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /e53732d9-85c6-44fe-91eb-52fe9349dccc-vm, headers: {Host: softball-chief-observations-myspace.trycloudflare.com}}, udp: true, tfo: false}
-  - {name: "@filembad 14", server: renderer-stream-1-832.mirra.now, port: 443, type: vmess, uuid: 8ffa41d4-e6b5-4af5-a8a9-69e26bec75f5, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: renderer-stream-1-832.mirra.now, network: ws, ws-opts: {path: /api/v1/gpu-stream/socket, headers: {Host: renderer-stream-1-832.mirra.now}}, udp: true, tfo: false}
-  - {name: "[openproxylist.com] vmess-BE", server: 82.152.192.153, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇩🇪 [openproxylist.com] vmess-DE", server: 151.242.31.51, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇩🇪 [openproxylist.com] vmess-DE 2", server: 64.204.147.26, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇩🇪 [openproxylist.com] vmess-DE 3", server: 82.153.62.53, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇪🇸 [openproxylist.com] vmess-ES", server: 93.177.115.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇬🇧 [openproxylist.com] vmess-GB", server: 176.126.192.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇬🇧 [openproxylist.com] vmess-GB 2", server: 87.83.1.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 6", server: 38.91.106.143, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 7", server: 66.241.124.229, port: 443, type: vmess, uuid: ea4909ef-7ca6-4b46-bf2e-6c07896ef338, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /ea4909ef-7ca6-4b46-bf2e-6c07896ef338-vm, headers: {Host: cold-dawn-9246.fly.dev}}, udp: true, tfo: false}
+  - {name: "@filembad 8", server: 87.83.1.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 9", server: 87.83.1.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 10", server: 93.177.115.87, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 11", server: ct3.ainivp.com, port: 33412, type: vmess, uuid: 9204afcd-026e-781f-1abc-c03efabd1344, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /ray, headers: {Host: ct3.ainivp.com}}, udp: true, tfo: false}
+  - {name: "@filembad 12", server: node.socks5.kdns.fr, port: 443, type: vmess, uuid: e53732d9-85c6-44fe-91eb-52fe9349dccc, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /e53732d9-85c6-44fe-91eb-52fe9349dccc-vm, headers: {Host: softball-chief-observations-myspace.trycloudflare.com}}, udp: true, tfo: false}
+  - {name: "🇨🇦 [openproxylist.com] vmess-CA", server: 178.93.212.204, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "🇬🇧 [openproxylist.com] vmess-GB", server: 87.83.1.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "[openproxylist.com] vmess-IT", server: 185.164.175.144, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "[openproxylist.com] vmess-IT 2", server: 185.164.175.51, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇳🇱 [openproxylist.com] vmess-NL", server: 82.23.165.69, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇺🇸 [openproxylist.com] vmess-US", server: 173.249.164.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇺🇸 [openproxylist.com] vmess-US 2", server: 139.64.165.128, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇺🇸 [openproxylist.com] vmess-US 3", server: 69.10.173.62, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 15", server: 178.93.212.132, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 16", server: 178.93.212.188, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 17", server: 82.153.62.71, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 18", server: dog-jp.kunlun01dns.com, port: 21017, type: vmess, uuid: 9464ca40-dd75-3742-a628-d931a9f413b2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "🇮🇳 [openproxylist.com] vmess-IN", server: 155.117.141.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "🇺🇸 [openproxylist.com] vmess-US", server: 139.64.165.128, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 13", server: 178.93.212.132, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 14", server: 178.93.212.188, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 15", server: dog-jp.kunlun01dns.com, port: 21017, type: vmess, uuid: 9464ca40-dd75-3742-a628-d931a9f413b2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy", server: 45.86.48.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 19", server: 45.86.48.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 20", server: 45.129.133.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 21", server: 45.159.13.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 22", server: 45.159.13.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 16", server: 45.86.48.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 17", server: 45.129.133.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 18", server: 45.159.13.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 19", server: 45.159.13.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@V2ray_official", server: 45.159.13.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 23", server: 5.78.63.45, port: 28635, type: vmess, uuid: 0e8ec3a5-27a1-4e78-9e48-ee4347e92ee2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: http, http-opts: {method: GET, path: [/]}, udp: true, tfo: false}
-  - {name: "@filembad 24", server: 51.68.34.78, port: 20327, type: vmess, uuid: 5485ddcf-562b-4638-b92e-5eabfe60ad86, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /bp-vmess}, udp: true, tfo: false}
-  - {name: "@filembad 25", server: 57.129.132.223, port: 80, type: vmess, uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /vmess/}, udp: true, tfo: false}
-  - {name: "@filembad 26", server: 64.204.147.87, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 20", server: 64.204.147.87, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 2", server: 64.204.147.87, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 3", server: 64.204.147.87, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: DE_11_@proxy_kafee, server: 64.204.147.87, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: DE_15_@proxy_kafee, server: 64.204.147.87, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@FarazV2ray", server: 67.220.95.3, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 27", server: 68.233.32.20, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 28", server: 78.105.114.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 21", server: 68.233.32.20, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 22", server: 78.105.114.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 4", server: 79.127.141.120, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 29", server: 81.22.36.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 30", server: 82.110.60.89, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 31", server: 82.152.192.207, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 32", server: 82.152.192.223, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 33", server: 82.153.62.133, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 23", server: 81.22.36.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 24", server: 82.110.60.89, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 25", server: 82.152.192.223, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 26", server: 82.153.62.133, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 5", server: 82.153.62.133, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 6", server: 82.153.62.133, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: DE_12_@proxy_kafee, server: 82.153.62.133, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 34", server: 83.245.45.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 27", server: 82.153.62.71, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 28", server: 83.245.45.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: DE_13_@proxy_kafeep, server: 83.245.45.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 35", server: 87.229.35.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 36", server: 89.163.157.147, port: 443, type: vmess, uuid: b8aedf50-c4f5-4255-b73d-3779db661d70, alterId: 64, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
-  - {name: "@filembad 37", server: 92.113.194.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 38", server: 95.155.131.87, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 39", server: 104.16.89.44, port: 443, type: vmess, uuid: 9a18cbb1-81d2-4720-9f09-46ea276b6ddb, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: zhuyong.hucloud-dns.xyz}}, udp: true, tfo: false}
-  - {name: "@filembad 40", server: 104.18.37.116, port: 8443, type: vmess, uuid: 60441548-b68e-43b2-8191-e3b884be4b3c, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /lMnsZUN4/, headers: {Host: v2ray1.dozapp.xyz}}, udp: true, tfo: false}
+  - {name: "@filembad 29", server: 87.229.35.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 30", server: 89.163.157.147, port: 443, type: vmess, uuid: b8aedf50-c4f5-4255-b73d-3779db661d70, alterId: 64, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: "@filembad 31", server: 89.163.157.147, port: 443, type: vmess, uuid: b8aedf50-c4f5-4255-b73d-3779db661d70, alterId: 64, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
+  - {name: "@filembad 32", server: 92.113.194.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 33", server: 104.16.89.44, port: 443, type: vmess, uuid: 9a18cbb1-81d2-4720-9f09-46ea276b6ddb, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: zhuyong.hucloud-dns.xyz}}, udp: true, tfo: false}
+  - {name: "@filembad 34", server: 104.18.37.116, port: 8443, type: vmess, uuid: 60441548-b68e-43b2-8191-e3b884be4b3c, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /lMnsZUN4/, headers: {Host: v2ray1.dozapp.xyz}}, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 🔰 کانال تلگرام", server: 104.21.3.99, port: 443, type: vmess, uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowsmsidownloads.com}}, udp: true, tfo: false}
-  - {name: "@filembad 41", server: 109.70.74.135, port: 20402, type: vmess, uuid: 94c7e13b-24e9-436f-88d8-8d471debb5a2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 42", server: 129.146.77.248, port: 39495, type: vmess, uuid: f836c736-87fc-4fde-aabc-00857ecdff3e, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /cctv13.m3u8}, udp: true, tfo: false}
-  - {name: "@filembad 43", server: 147.90.31.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 44", server: 149.88.108.123, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 45", server: 155.117.141.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 46", server: 158.173.140.208, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 47", server: 158.173.198.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇺🇸 [openproxylist.com] vmess-US 4", server: 158.173.4.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 35", server: 109.70.74.135, port: 20402, type: vmess, uuid: 94c7e13b-24e9-436f-88d8-8d471debb5a2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 36", server: 129.146.77.248, port: 39495, type: vmess, uuid: f836c736-87fc-4fde-aabc-00857ecdff3e, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /cctv13.m3u8}, udp: true, tfo: false}
+  - {name: "@filembad 37", server: 149.7.16.30, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 38", server: 149.88.108.123, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 39", server: 155.117.141.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 40", server: 158.173.198.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "🇺🇸 [openproxylist.com] vmess-US 2", server: 158.173.4.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@vpnbaz 🍭", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 48", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 41", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 🤍 کانال تلگرام", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 🩵 کانال تلگرام", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@V2ray_official 2", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 49", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 42", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 🩵 کانال تلگرام 2", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 50", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 51", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 52", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 53", server: 169.150.248.97, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 54", server: 170.178.179.189, port: 443, type: vmess, uuid: 418048af-a293-4b99-9b0c-98ca3580dd24, alterId: 64, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /}, udp: true, tfo: false}
-  - {name: "@filembad 55", server: 172.111.130.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 56", server: 172.111.130.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 43", server: 168.222.66.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 44", server: 169.150.248.97, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 45", server: 172.111.130.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💛 کانال تلگرام", server: 172.111.130.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 57", server: 172.111.38.196, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 58", server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8}, udp: true, tfo: false}
-  - {name: "@filembad 59", server: 173.208.207.210, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 60", server: 173.232.182.80, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 61", server: 173.232.182.80, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 46", server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: guanwang.awsno.com, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8}, udp: true, tfo: false}
+  - {name: "@filembad 47", server: 173.208.207.210, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 48", server: 173.232.182.80, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 49", server: 173.232.182.80, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@V2ray_official 3", server: 173.232.182.80, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 62", server: 173.232.182.150, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇺🇸 [openproxylist.com] vmess-US 5", server: 173.232.182.150, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 63", server: 178.208.186.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 64", server: 178.83.209.78, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 50", server: 173.232.182.150, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "🇺🇸 [openproxylist.com] vmess-US 3", server: 173.232.182.150, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 51", server: 178.83.209.78, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: CH_14_@proxy_kafee, server: 178.83.209.78, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 65", server: 178.93.212.125, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 7", server: 178.93.212.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 8", server: 178.93.212.33, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 66", server: 178.94.213.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 67", server: 178.94.213.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 52", server: 178.94.213.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: ❣️, server: 185.116.172.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@V2ray_official 4", server: 185.164.175.26, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 9", server: 185.222.203.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💛 کانال تلگرام 2", server: 185.222.203.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@FarazV2ray 2", server: 185.230.230.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 68", server: 185.230.230.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmflhpy.com, udp: true, tfo: false}
-  - {name: "@filembad 69", server: 185.230.230.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 70", server: 188.114.97.1, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: "@filembad 71", server: 188.114.97.1, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: "@filembad 72", server: 188.191.111.48, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 73", server: 188.191.111.48, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 53", server: 185.230.230.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmflhpy.com, udp: true, tfo: false}
+  - {name: "@filembad 54", server: 185.230.230.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 55", server: 188.191.111.48, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 56", server: 188.191.111.48, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@V2ray_official 5", server: 188.191.111.48, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 74", server: 188.191.111.56, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 75", server: 188.191.111.56, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 57", server: 188.191.111.56, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 58", server: 188.191.111.56, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@V2ray_official 6", server: 188.191.111.56, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 76", server: 188.191.111.38, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 77", server: 188.191.111.38, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 78", server: 188.191.111.38, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 59", server: 188.191.111.18, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 60", server: 188.191.111.38, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@V2ray_official 7", server: 188.191.111.38, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 79", server: 188.191.111.38, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 80", server: 209.38.42.238, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 61", server: 203.30.190.191, port: 443, type: vmess, uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: oplg1.zhujicn2.com}}, udp: true, tfo: false}
+  - {name: "@filembad 62", server: 209.38.42.238, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@V2ray_official 8", server: 212.60.154.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 81", server: 212.60.154.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 82", server: 212.60.154.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 83", server: 212.60.154.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 84", server: 212.60.154.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 63", server: 212.60.154.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 64", server: 212.60.154.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 65", server: 212.60.154.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@V2ray_official 9", server: 212.60.154.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 85", server: 217.216.242.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 86", server: 217.216.242.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 87", server: 217.217.212.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 88", server: 217.217.212.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 66", server: 217.216.242.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💝 کانال تلگرام", server: 217.217.212.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 89", server: 23.82.138.28, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 90", server: 23.162.200.198, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 91", server: 31.56.102.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 92", server: 31.77.118.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 93", server: 31.77.118.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 94", server: 31.77.118.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 95", server: 38.64.138.138, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 96", server: 38.91.106.13, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@FarazV2ray 3", server: 38.91.107.49, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, servername: 38.91.107.49, udp: true, tfo: false}
-  - {name: "@filembad 97", server: 38.110.1.246, port: 18000, type: vmess, uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 98", server: thugicd.thugiping.com, port: 80, type: vmess, uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 67", server: 23.82.138.28, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 68", server: 31.77.118.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 69", server: 31.77.118.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 70", server: 37.120.236.252, port: 443, type: vmess, uuid: 418048af-a293-4b99-9b0c-98ca3580dd24, alterId: 64, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: www.83571945.xyz}}, udp: true, tfo: false}
+  - {name: "@filembad 71", server: 38.64.138.138, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 72", server: 38.91.106.13, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 73", server: thugicd.thugiping.com, port: 80, type: vmess, uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💝 کانال تلگرام 2", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💝 کانال تلگرام 3", server: www.windowssearchtools.com, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
-  - {name: "@filembad 99", server: afshin.sub-daltoon.ir, port: 10916, type: vmess, uuid: 744cf0f9-9fc6-4929-8de9-34b346408558, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 100", server: dashboard.aframall.top, port: 5386, type: vmess, uuid: dc2d7720-0014-4020-afda-45e8322a3bb2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 101", server: dashboard.daylishop.top, port: 5388, type: vmess, uuid: dc2d7720-0014-4020-afda-45e8322a3bb2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 102", server: dashboard.nixonthost.top, port: 41042, type: vmess, uuid: e2207c07-15f8-4caf-907b-3bfdf45a115e, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 103", server: dashboard.nixonthost.top, port: 41042, type: vmess, uuid: e2207c07-15f8-4caf-907b-3bfdf45a115e, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 104", server: dashboard.parsishop.top, port: 5390, type: vmess, uuid: dc2d7720-0014-4020-afda-45e8322a3bb2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 105", server: gote.thugiping.com, port: 443, type: vmess, uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 106", server: leviko-ch6366.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 74", server: dashboard.aframall.top, port: 5386, type: vmess, uuid: dc2d7720-0014-4020-afda-45e8322a3bb2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 75", server: dashboard.daylishop.top, port: 5388, type: vmess, uuid: dc2d7720-0014-4020-afda-45e8322a3bb2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 76", server: dashboard.nixonthost.top, port: 41042, type: vmess, uuid: e2207c07-15f8-4caf-907b-3bfdf45a115e, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 77", server: dashboard.nixonthost.top, port: 41042, type: vmess, uuid: e2207c07-15f8-4caf-907b-3bfdf45a115e, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 78", server: dashboard.parsishop.top, port: 5390, type: vmess, uuid: dc2d7720-0014-4020-afda-45e8322a3bb2, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 79", server: gote.thugiping.com, port: 443, type: vmess, uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 80", server: leviko-ch6366.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 10", server: leviko-ch6366.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 107", server: leviko-at5072.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 81", server: leviko-at5072.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 11", server: leviko-at5072.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 12", server: leviko-at5072.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 108", server: leviko-at1150.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 82", server: leviko-at1150.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 13", server: leviko-at1150.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 14", server: leviko-be4062.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 109", server: leviko-be4062.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 83", server: leviko-be4062.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 15", server: leviko-be5197.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 16", server: leviko-be2316.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@configraygan", server: leviko-be2658.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 110", server: leviko-be2658.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 111", server: leviko-be2658.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 112", server: leviko-gb7311.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 113", server: leviko-gb1477.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 84", server: leviko-be2658.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 85", server: leviko-be2658.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 86", server: leviko-gb7311.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 87", server: leviko-gb1477.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@configraygan 2", server: leviko-fi1385.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 114", server: leviko-fi1385.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 88", server: leviko-fi1385.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 17", server: leviko-it6897.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 18", server: leviko-it6897.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 115", server: leviko-it7543.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 89", server: leviko-it7543.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 19", server: leviko-it7543.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@configraygan 3", server: leviko-no0570.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 20", server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 116", server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "@filembad 90", server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 21", server: leviko-sk1622.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 22", server: leviko-tm4499.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "اگه میخوای قطع نشی جوین شو : @farsiproxy 23", server: leviko-tm4499.shopingggg.ir, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
   - {name: "@configraygan 4", server: leviko-us0357.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 117", server: node8.liudonghoe.com, port: 443, type: vmess, uuid: 47050e4e-965d-41ca-976d-73c1f11e6905, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: node8.liudonghoe.com, network: ws, ws-opts: {path: /hoe8, headers: {Host: node8.liudonghoe.com}}, udp: true, tfo: false}
-  - {name: "@filembad 118", server: nnfr.sublinkplas.ir, port: 37703, type: vmess, uuid: 47e5e366-9619-4439-a7fa-2ae70233ce69, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 119", server: nnfr.sublinkplas.ir, port: 37703, type: vmess, uuid: 47e5e366-9619-4439-a7fa-2ae70233ce69, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 120", server: onyxvpn.cv, port: 80, type: vmess, uuid: 8204da81-130d-4236-881a-5c99d44a41e3, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 121", server: our.tune, port: 52897, type: vmess, uuid: 1940fac2-2d1b-4330-aebd-69a29271688e, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 122", server: siderail-production-fbfe.up.railway.app, port: 443, type: vmess, uuid: a039c6ac-5e2f-4f7e-a79b-27582a8d61e0, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: siderail-production-fbfe.up.railway.app, network: ws, ws-opts: {path: /api/IVSugr, headers: {Host: siderail-production-fbfe.up.railway.app}}, udp: true, tfo: false}
+  - {name: "@filembad 91", server: node8.liudonghoe.com, port: 443, type: vmess, uuid: 47050e4e-965d-41ca-976d-73c1f11e6905, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: node8.liudonghoe.com, network: ws, ws-opts: {path: /hoe8, headers: {Host: node8.liudonghoe.com}}, udp: true, tfo: false}
+  - {name: "@filembad 92", server: skk.moe, port: 8080, type: vmess, uuid: 54d4d640-731c-4572-d0d4-e8a617816470, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: icu4.mac2win.top}}, udp: true, tfo: false}
+  - {name: "@filembad 93", server: shopify.com, port: 80, type: vmess, uuid: 36bd9969-bb96-4bdd-a6df-960bbd8e4439, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: tguk.cloudflare.quest}}, udp: true, tfo: false}
+  - {name: "@filembad 94", server: siderail-production-fbfe.up.railway.app, port: 443, type: vmess, uuid: a039c6ac-5e2f-4f7e-a79b-27582a8d61e0, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: siderail-production-fbfe.up.railway.app, network: ws, ws-opts: {path: /api/IVSugr, headers: {Host: siderail-production-fbfe.up.railway.app}}, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -685,186 +649,150 @@ proxy-groups:
       - "@filembad 10"
       - "@filembad 11"
       - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "[openproxylist.com] vmess-BE"
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - 🇩🇪 [openproxylist.com] vmess-DE 2
-      - 🇩🇪 [openproxylist.com] vmess-DE 3
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - 🇨🇦 [openproxylist.com] vmess-CA
       - 🇬🇧 [openproxylist.com] vmess-GB
-      - 🇬🇧 [openproxylist.com] vmess-GB 2
       - "[openproxylist.com] vmess-IT"
       - "[openproxylist.com] vmess-IT 2"
-      - 🇳🇱 [openproxylist.com] vmess-NL
+      - 🇮🇳 [openproxylist.com] vmess-IN
       - 🇺🇸 [openproxylist.com] vmess-US
-      - 🇺🇸 [openproxylist.com] vmess-US 2
-      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 13"
+      - "@filembad 14"
       - "@filembad 15"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 16"
       - "@filembad 17"
       - "@filembad 18"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 19"
-      - "@filembad 20"
-      - "@filembad 21"
-      - "@filembad 22"
       - "@V2ray_official"
-      - "@filembad 23"
-      - "@filembad 24"
-      - "@filembad 25"
-      - "@filembad 26"
+      - "@filembad 20"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
       - DE_11_@proxy_kafee
       - DE_15_@proxy_kafee
       - "@FarazV2ray"
+      - "@filembad 21"
+      - "@filembad 22"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
+      - "@filembad 26"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - DE_12_@proxy_kafee
       - "@filembad 27"
       - "@filembad 28"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - DE_13_@proxy_kafeep
       - "@filembad 29"
       - "@filembad 30"
       - "@filembad 31"
       - "@filembad 32"
       - "@filembad 33"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
-      - DE_12_@proxy_kafee
       - "@filembad 34"
-      - DE_13_@proxy_kafeep
+      - "@Vpn_Tehran 🔰 کانال تلگرام"
       - "@filembad 35"
       - "@filembad 36"
       - "@filembad 37"
       - "@filembad 38"
       - "@filembad 39"
       - "@filembad 40"
-      - "@Vpn_Tehran 🔰 کانال تلگرام"
-      - "@filembad 41"
-      - "@filembad 42"
-      - "@filembad 43"
-      - "@filembad 44"
-      - "@filembad 45"
-      - "@filembad 46"
-      - "@filembad 47"
-      - 🇺🇸 [openproxylist.com] vmess-US 4
+      - 🇺🇸 [openproxylist.com] vmess-US 2
       - "@vpnbaz 🍭"
-      - "@filembad 48"
+      - "@filembad 41"
       - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@Vpn_Tehran 🩵 کانال تلگرام"
       - "@V2ray_official 2"
-      - "@filembad 49"
+      - "@filembad 42"
       - "@Vpn_Tehran 🩵 کانال تلگرام 2"
-      - "@filembad 50"
-      - "@filembad 51"
-      - "@filembad 52"
-      - "@filembad 53"
-      - "@filembad 54"
-      - "@filembad 55"
-      - "@filembad 56"
+      - "@filembad 43"
+      - "@filembad 44"
+      - "@filembad 45"
       - "@Vpn_Tehran 💛 کانال تلگرام"
-      - "@filembad 57"
-      - "@filembad 58"
-      - "@filembad 59"
-      - "@filembad 60"
-      - "@filembad 61"
+      - "@filembad 46"
+      - "@filembad 47"
+      - "@filembad 48"
+      - "@filembad 49"
       - "@V2ray_official 3"
-      - "@filembad 62"
-      - 🇺🇸 [openproxylist.com] vmess-US 5
-      - "@filembad 63"
-      - "@filembad 64"
+      - "@filembad 50"
+      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 51"
       - CH_14_@proxy_kafee
-      - "@filembad 65"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 8"
-      - "@filembad 66"
-      - "@filembad 67"
+      - "@filembad 52"
       - ❣️
       - "@V2ray_official 4"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 9"
       - "@Vpn_Tehran 💛 کانال تلگرام 2"
       - "@FarazV2ray 2"
+      - "@filembad 53"
+      - "@filembad 54"
+      - "@filembad 55"
+      - "@filembad 56"
+      - "@V2ray_official 5"
+      - "@filembad 57"
+      - "@filembad 58"
+      - "@V2ray_official 6"
+      - "@filembad 59"
+      - "@filembad 60"
+      - "@V2ray_official 7"
+      - "@filembad 61"
+      - "@filembad 62"
+      - "@V2ray_official 8"
+      - "@filembad 63"
+      - "@filembad 64"
+      - "@filembad 65"
+      - "@V2ray_official 9"
+      - "@filembad 66"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@filembad 67"
       - "@filembad 68"
       - "@filembad 69"
       - "@filembad 70"
       - "@filembad 71"
       - "@filembad 72"
       - "@filembad 73"
-      - "@V2ray_official 5"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@Vpn_Tehran 💝 کانال تلگرام 3"
       - "@filembad 74"
       - "@filembad 75"
-      - "@V2ray_official 6"
       - "@filembad 76"
       - "@filembad 77"
       - "@filembad 78"
-      - "@V2ray_official 7"
       - "@filembad 79"
       - "@filembad 80"
-      - "@V2ray_official 8"
-      - "@filembad 81"
-      - "@filembad 82"
-      - "@filembad 83"
-      - "@filembad 84"
-      - "@V2ray_official 9"
-      - "@filembad 85"
-      - "@filembad 86"
-      - "@filembad 87"
-      - "@filembad 88"
-      - "@Vpn_Tehran 💝 کانال تلگرام"
-      - "@filembad 89"
-      - "@filembad 90"
-      - "@filembad 91"
-      - "@filembad 92"
-      - "@filembad 93"
-      - "@filembad 94"
-      - "@filembad 95"
-      - "@filembad 96"
-      - "@FarazV2ray 3"
-      - "@filembad 97"
-      - "@filembad 98"
-      - "@Vpn_Tehran 💝 کانال تلگرام 2"
-      - "@Vpn_Tehran 💝 کانال تلگرام 3"
-      - "@filembad 99"
-      - "@filembad 100"
-      - "@filembad 101"
-      - "@filembad 102"
-      - "@filembad 103"
-      - "@filembad 104"
-      - "@filembad 105"
-      - "@filembad 106"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 10"
-      - "@filembad 107"
+      - "@filembad 81"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 11"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 12"
-      - "@filembad 108"
+      - "@filembad 82"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 13"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 14"
-      - "@filembad 109"
+      - "@filembad 83"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 15"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 16"
       - "@configraygan"
-      - "@filembad 110"
-      - "@filembad 111"
-      - "@filembad 112"
-      - "@filembad 113"
+      - "@filembad 84"
+      - "@filembad 85"
+      - "@filembad 86"
+      - "@filembad 87"
       - "@configraygan 2"
-      - "@filembad 114"
+      - "@filembad 88"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 17"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 18"
-      - "@filembad 115"
+      - "@filembad 89"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 19"
       - "@configraygan 3"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 20"
-      - "@filembad 116"
+      - "@filembad 90"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 21"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 22"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 23"
       - "@configraygan 4"
-      - "@filembad 117"
-      - "@filembad 118"
-      - "@filembad 119"
-      - "@filembad 120"
-      - "@filembad 121"
-      - "@filembad 122"
+      - "@filembad 91"
+      - "@filembad 92"
+      - "@filembad 93"
+      - "@filembad 94"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
@@ -883,186 +811,150 @@ proxy-groups:
       - "@filembad 10"
       - "@filembad 11"
       - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "[openproxylist.com] vmess-BE"
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - 🇩🇪 [openproxylist.com] vmess-DE 2
-      - 🇩🇪 [openproxylist.com] vmess-DE 3
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - 🇨🇦 [openproxylist.com] vmess-CA
       - 🇬🇧 [openproxylist.com] vmess-GB
-      - 🇬🇧 [openproxylist.com] vmess-GB 2
       - "[openproxylist.com] vmess-IT"
       - "[openproxylist.com] vmess-IT 2"
-      - 🇳🇱 [openproxylist.com] vmess-NL
+      - 🇮🇳 [openproxylist.com] vmess-IN
       - 🇺🇸 [openproxylist.com] vmess-US
-      - 🇺🇸 [openproxylist.com] vmess-US 2
-      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 13"
+      - "@filembad 14"
       - "@filembad 15"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 16"
       - "@filembad 17"
       - "@filembad 18"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 19"
-      - "@filembad 20"
-      - "@filembad 21"
-      - "@filembad 22"
       - "@V2ray_official"
-      - "@filembad 23"
-      - "@filembad 24"
-      - "@filembad 25"
-      - "@filembad 26"
+      - "@filembad 20"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
       - DE_11_@proxy_kafee
       - DE_15_@proxy_kafee
       - "@FarazV2ray"
+      - "@filembad 21"
+      - "@filembad 22"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
+      - "@filembad 26"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - DE_12_@proxy_kafee
       - "@filembad 27"
       - "@filembad 28"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - DE_13_@proxy_kafeep
       - "@filembad 29"
       - "@filembad 30"
       - "@filembad 31"
       - "@filembad 32"
       - "@filembad 33"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
-      - DE_12_@proxy_kafee
       - "@filembad 34"
-      - DE_13_@proxy_kafeep
+      - "@Vpn_Tehran 🔰 کانال تلگرام"
       - "@filembad 35"
       - "@filembad 36"
       - "@filembad 37"
       - "@filembad 38"
       - "@filembad 39"
       - "@filembad 40"
-      - "@Vpn_Tehran 🔰 کانال تلگرام"
-      - "@filembad 41"
-      - "@filembad 42"
-      - "@filembad 43"
-      - "@filembad 44"
-      - "@filembad 45"
-      - "@filembad 46"
-      - "@filembad 47"
-      - 🇺🇸 [openproxylist.com] vmess-US 4
+      - 🇺🇸 [openproxylist.com] vmess-US 2
       - "@vpnbaz 🍭"
-      - "@filembad 48"
+      - "@filembad 41"
       - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@Vpn_Tehran 🩵 کانال تلگرام"
       - "@V2ray_official 2"
-      - "@filembad 49"
+      - "@filembad 42"
       - "@Vpn_Tehran 🩵 کانال تلگرام 2"
-      - "@filembad 50"
-      - "@filembad 51"
-      - "@filembad 52"
-      - "@filembad 53"
-      - "@filembad 54"
-      - "@filembad 55"
-      - "@filembad 56"
+      - "@filembad 43"
+      - "@filembad 44"
+      - "@filembad 45"
       - "@Vpn_Tehran 💛 کانال تلگرام"
-      - "@filembad 57"
-      - "@filembad 58"
-      - "@filembad 59"
-      - "@filembad 60"
-      - "@filembad 61"
+      - "@filembad 46"
+      - "@filembad 47"
+      - "@filembad 48"
+      - "@filembad 49"
       - "@V2ray_official 3"
-      - "@filembad 62"
-      - 🇺🇸 [openproxylist.com] vmess-US 5
-      - "@filembad 63"
-      - "@filembad 64"
+      - "@filembad 50"
+      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 51"
       - CH_14_@proxy_kafee
-      - "@filembad 65"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 8"
-      - "@filembad 66"
-      - "@filembad 67"
+      - "@filembad 52"
       - ❣️
       - "@V2ray_official 4"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 9"
       - "@Vpn_Tehran 💛 کانال تلگرام 2"
       - "@FarazV2ray 2"
+      - "@filembad 53"
+      - "@filembad 54"
+      - "@filembad 55"
+      - "@filembad 56"
+      - "@V2ray_official 5"
+      - "@filembad 57"
+      - "@filembad 58"
+      - "@V2ray_official 6"
+      - "@filembad 59"
+      - "@filembad 60"
+      - "@V2ray_official 7"
+      - "@filembad 61"
+      - "@filembad 62"
+      - "@V2ray_official 8"
+      - "@filembad 63"
+      - "@filembad 64"
+      - "@filembad 65"
+      - "@V2ray_official 9"
+      - "@filembad 66"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@filembad 67"
       - "@filembad 68"
       - "@filembad 69"
       - "@filembad 70"
       - "@filembad 71"
       - "@filembad 72"
       - "@filembad 73"
-      - "@V2ray_official 5"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@Vpn_Tehran 💝 کانال تلگرام 3"
       - "@filembad 74"
       - "@filembad 75"
-      - "@V2ray_official 6"
       - "@filembad 76"
       - "@filembad 77"
       - "@filembad 78"
-      - "@V2ray_official 7"
       - "@filembad 79"
       - "@filembad 80"
-      - "@V2ray_official 8"
-      - "@filembad 81"
-      - "@filembad 82"
-      - "@filembad 83"
-      - "@filembad 84"
-      - "@V2ray_official 9"
-      - "@filembad 85"
-      - "@filembad 86"
-      - "@filembad 87"
-      - "@filembad 88"
-      - "@Vpn_Tehran 💝 کانال تلگرام"
-      - "@filembad 89"
-      - "@filembad 90"
-      - "@filembad 91"
-      - "@filembad 92"
-      - "@filembad 93"
-      - "@filembad 94"
-      - "@filembad 95"
-      - "@filembad 96"
-      - "@FarazV2ray 3"
-      - "@filembad 97"
-      - "@filembad 98"
-      - "@Vpn_Tehran 💝 کانال تلگرام 2"
-      - "@Vpn_Tehran 💝 کانال تلگرام 3"
-      - "@filembad 99"
-      - "@filembad 100"
-      - "@filembad 101"
-      - "@filembad 102"
-      - "@filembad 103"
-      - "@filembad 104"
-      - "@filembad 105"
-      - "@filembad 106"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 10"
-      - "@filembad 107"
+      - "@filembad 81"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 11"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 12"
-      - "@filembad 108"
+      - "@filembad 82"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 13"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 14"
-      - "@filembad 109"
+      - "@filembad 83"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 15"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 16"
       - "@configraygan"
-      - "@filembad 110"
-      - "@filembad 111"
-      - "@filembad 112"
-      - "@filembad 113"
+      - "@filembad 84"
+      - "@filembad 85"
+      - "@filembad 86"
+      - "@filembad 87"
       - "@configraygan 2"
-      - "@filembad 114"
+      - "@filembad 88"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 17"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 18"
-      - "@filembad 115"
+      - "@filembad 89"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 19"
       - "@configraygan 3"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 20"
-      - "@filembad 116"
+      - "@filembad 90"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 21"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 22"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 23"
       - "@configraygan 4"
-      - "@filembad 117"
-      - "@filembad 118"
-      - "@filembad 119"
-      - "@filembad 120"
-      - "@filembad 121"
-      - "@filembad 122"
+      - "@filembad 91"
+      - "@filembad 92"
+      - "@filembad 93"
+      - "@filembad 94"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
@@ -1081,186 +973,150 @@ proxy-groups:
       - "@filembad 10"
       - "@filembad 11"
       - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "[openproxylist.com] vmess-BE"
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - 🇩🇪 [openproxylist.com] vmess-DE 2
-      - 🇩🇪 [openproxylist.com] vmess-DE 3
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - 🇨🇦 [openproxylist.com] vmess-CA
       - 🇬🇧 [openproxylist.com] vmess-GB
-      - 🇬🇧 [openproxylist.com] vmess-GB 2
       - "[openproxylist.com] vmess-IT"
       - "[openproxylist.com] vmess-IT 2"
-      - 🇳🇱 [openproxylist.com] vmess-NL
+      - 🇮🇳 [openproxylist.com] vmess-IN
       - 🇺🇸 [openproxylist.com] vmess-US
-      - 🇺🇸 [openproxylist.com] vmess-US 2
-      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 13"
+      - "@filembad 14"
       - "@filembad 15"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 16"
       - "@filembad 17"
       - "@filembad 18"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 19"
-      - "@filembad 20"
-      - "@filembad 21"
-      - "@filembad 22"
       - "@V2ray_official"
-      - "@filembad 23"
-      - "@filembad 24"
-      - "@filembad 25"
-      - "@filembad 26"
+      - "@filembad 20"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
       - DE_11_@proxy_kafee
       - DE_15_@proxy_kafee
       - "@FarazV2ray"
+      - "@filembad 21"
+      - "@filembad 22"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
+      - "@filembad 26"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - DE_12_@proxy_kafee
       - "@filembad 27"
       - "@filembad 28"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - DE_13_@proxy_kafeep
       - "@filembad 29"
       - "@filembad 30"
       - "@filembad 31"
       - "@filembad 32"
       - "@filembad 33"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
-      - DE_12_@proxy_kafee
       - "@filembad 34"
-      - DE_13_@proxy_kafeep
+      - "@Vpn_Tehran 🔰 کانال تلگرام"
       - "@filembad 35"
       - "@filembad 36"
       - "@filembad 37"
       - "@filembad 38"
       - "@filembad 39"
       - "@filembad 40"
-      - "@Vpn_Tehran 🔰 کانال تلگرام"
-      - "@filembad 41"
-      - "@filembad 42"
-      - "@filembad 43"
-      - "@filembad 44"
-      - "@filembad 45"
-      - "@filembad 46"
-      - "@filembad 47"
-      - 🇺🇸 [openproxylist.com] vmess-US 4
+      - 🇺🇸 [openproxylist.com] vmess-US 2
       - "@vpnbaz 🍭"
-      - "@filembad 48"
+      - "@filembad 41"
       - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@Vpn_Tehran 🩵 کانال تلگرام"
       - "@V2ray_official 2"
-      - "@filembad 49"
+      - "@filembad 42"
       - "@Vpn_Tehran 🩵 کانال تلگرام 2"
-      - "@filembad 50"
-      - "@filembad 51"
-      - "@filembad 52"
-      - "@filembad 53"
-      - "@filembad 54"
-      - "@filembad 55"
-      - "@filembad 56"
+      - "@filembad 43"
+      - "@filembad 44"
+      - "@filembad 45"
       - "@Vpn_Tehran 💛 کانال تلگرام"
-      - "@filembad 57"
-      - "@filembad 58"
-      - "@filembad 59"
-      - "@filembad 60"
-      - "@filembad 61"
+      - "@filembad 46"
+      - "@filembad 47"
+      - "@filembad 48"
+      - "@filembad 49"
       - "@V2ray_official 3"
-      - "@filembad 62"
-      - 🇺🇸 [openproxylist.com] vmess-US 5
-      - "@filembad 63"
-      - "@filembad 64"
+      - "@filembad 50"
+      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 51"
       - CH_14_@proxy_kafee
-      - "@filembad 65"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 8"
-      - "@filembad 66"
-      - "@filembad 67"
+      - "@filembad 52"
       - ❣️
       - "@V2ray_official 4"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 9"
       - "@Vpn_Tehran 💛 کانال تلگرام 2"
       - "@FarazV2ray 2"
+      - "@filembad 53"
+      - "@filembad 54"
+      - "@filembad 55"
+      - "@filembad 56"
+      - "@V2ray_official 5"
+      - "@filembad 57"
+      - "@filembad 58"
+      - "@V2ray_official 6"
+      - "@filembad 59"
+      - "@filembad 60"
+      - "@V2ray_official 7"
+      - "@filembad 61"
+      - "@filembad 62"
+      - "@V2ray_official 8"
+      - "@filembad 63"
+      - "@filembad 64"
+      - "@filembad 65"
+      - "@V2ray_official 9"
+      - "@filembad 66"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@filembad 67"
       - "@filembad 68"
       - "@filembad 69"
       - "@filembad 70"
       - "@filembad 71"
       - "@filembad 72"
       - "@filembad 73"
-      - "@V2ray_official 5"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@Vpn_Tehran 💝 کانال تلگرام 3"
       - "@filembad 74"
       - "@filembad 75"
-      - "@V2ray_official 6"
       - "@filembad 76"
       - "@filembad 77"
       - "@filembad 78"
-      - "@V2ray_official 7"
       - "@filembad 79"
       - "@filembad 80"
-      - "@V2ray_official 8"
-      - "@filembad 81"
-      - "@filembad 82"
-      - "@filembad 83"
-      - "@filembad 84"
-      - "@V2ray_official 9"
-      - "@filembad 85"
-      - "@filembad 86"
-      - "@filembad 87"
-      - "@filembad 88"
-      - "@Vpn_Tehran 💝 کانال تلگرام"
-      - "@filembad 89"
-      - "@filembad 90"
-      - "@filembad 91"
-      - "@filembad 92"
-      - "@filembad 93"
-      - "@filembad 94"
-      - "@filembad 95"
-      - "@filembad 96"
-      - "@FarazV2ray 3"
-      - "@filembad 97"
-      - "@filembad 98"
-      - "@Vpn_Tehran 💝 کانال تلگرام 2"
-      - "@Vpn_Tehran 💝 کانال تلگرام 3"
-      - "@filembad 99"
-      - "@filembad 100"
-      - "@filembad 101"
-      - "@filembad 102"
-      - "@filembad 103"
-      - "@filembad 104"
-      - "@filembad 105"
-      - "@filembad 106"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 10"
-      - "@filembad 107"
+      - "@filembad 81"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 11"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 12"
-      - "@filembad 108"
+      - "@filembad 82"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 13"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 14"
-      - "@filembad 109"
+      - "@filembad 83"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 15"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 16"
       - "@configraygan"
-      - "@filembad 110"
-      - "@filembad 111"
-      - "@filembad 112"
-      - "@filembad 113"
+      - "@filembad 84"
+      - "@filembad 85"
+      - "@filembad 86"
+      - "@filembad 87"
       - "@configraygan 2"
-      - "@filembad 114"
+      - "@filembad 88"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 17"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 18"
-      - "@filembad 115"
+      - "@filembad 89"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 19"
       - "@configraygan 3"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 20"
-      - "@filembad 116"
+      - "@filembad 90"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 21"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 22"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 23"
       - "@configraygan 4"
-      - "@filembad 117"
-      - "@filembad 118"
-      - "@filembad 119"
-      - "@filembad 120"
-      - "@filembad 121"
-      - "@filembad 122"
+      - "@filembad 91"
+      - "@filembad 92"
+      - "@filembad 93"
+      - "@filembad 94"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -1288,186 +1144,150 @@ proxy-groups:
       - "@filembad 10"
       - "@filembad 11"
       - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "[openproxylist.com] vmess-BE"
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - 🇩🇪 [openproxylist.com] vmess-DE 2
-      - 🇩🇪 [openproxylist.com] vmess-DE 3
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - 🇨🇦 [openproxylist.com] vmess-CA
       - 🇬🇧 [openproxylist.com] vmess-GB
-      - 🇬🇧 [openproxylist.com] vmess-GB 2
       - "[openproxylist.com] vmess-IT"
       - "[openproxylist.com] vmess-IT 2"
-      - 🇳🇱 [openproxylist.com] vmess-NL
+      - 🇮🇳 [openproxylist.com] vmess-IN
       - 🇺🇸 [openproxylist.com] vmess-US
-      - 🇺🇸 [openproxylist.com] vmess-US 2
-      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 13"
+      - "@filembad 14"
       - "@filembad 15"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 16"
       - "@filembad 17"
       - "@filembad 18"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 19"
-      - "@filembad 20"
-      - "@filembad 21"
-      - "@filembad 22"
       - "@V2ray_official"
-      - "@filembad 23"
-      - "@filembad 24"
-      - "@filembad 25"
-      - "@filembad 26"
+      - "@filembad 20"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
       - DE_11_@proxy_kafee
       - DE_15_@proxy_kafee
       - "@FarazV2ray"
+      - "@filembad 21"
+      - "@filembad 22"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
+      - "@filembad 26"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - DE_12_@proxy_kafee
       - "@filembad 27"
       - "@filembad 28"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - DE_13_@proxy_kafeep
       - "@filembad 29"
       - "@filembad 30"
       - "@filembad 31"
       - "@filembad 32"
       - "@filembad 33"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
-      - DE_12_@proxy_kafee
       - "@filembad 34"
-      - DE_13_@proxy_kafeep
+      - "@Vpn_Tehran 🔰 کانال تلگرام"
       - "@filembad 35"
       - "@filembad 36"
       - "@filembad 37"
       - "@filembad 38"
       - "@filembad 39"
       - "@filembad 40"
-      - "@Vpn_Tehran 🔰 کانال تلگرام"
-      - "@filembad 41"
-      - "@filembad 42"
-      - "@filembad 43"
-      - "@filembad 44"
-      - "@filembad 45"
-      - "@filembad 46"
-      - "@filembad 47"
-      - 🇺🇸 [openproxylist.com] vmess-US 4
+      - 🇺🇸 [openproxylist.com] vmess-US 2
       - "@vpnbaz 🍭"
-      - "@filembad 48"
+      - "@filembad 41"
       - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@Vpn_Tehran 🩵 کانال تلگرام"
       - "@V2ray_official 2"
-      - "@filembad 49"
+      - "@filembad 42"
       - "@Vpn_Tehran 🩵 کانال تلگرام 2"
-      - "@filembad 50"
-      - "@filembad 51"
-      - "@filembad 52"
-      - "@filembad 53"
-      - "@filembad 54"
-      - "@filembad 55"
-      - "@filembad 56"
+      - "@filembad 43"
+      - "@filembad 44"
+      - "@filembad 45"
       - "@Vpn_Tehran 💛 کانال تلگرام"
-      - "@filembad 57"
-      - "@filembad 58"
-      - "@filembad 59"
-      - "@filembad 60"
-      - "@filembad 61"
+      - "@filembad 46"
+      - "@filembad 47"
+      - "@filembad 48"
+      - "@filembad 49"
       - "@V2ray_official 3"
-      - "@filembad 62"
-      - 🇺🇸 [openproxylist.com] vmess-US 5
-      - "@filembad 63"
-      - "@filembad 64"
+      - "@filembad 50"
+      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 51"
       - CH_14_@proxy_kafee
-      - "@filembad 65"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 8"
-      - "@filembad 66"
-      - "@filembad 67"
+      - "@filembad 52"
       - ❣️
       - "@V2ray_official 4"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 9"
       - "@Vpn_Tehran 💛 کانال تلگرام 2"
       - "@FarazV2ray 2"
+      - "@filembad 53"
+      - "@filembad 54"
+      - "@filembad 55"
+      - "@filembad 56"
+      - "@V2ray_official 5"
+      - "@filembad 57"
+      - "@filembad 58"
+      - "@V2ray_official 6"
+      - "@filembad 59"
+      - "@filembad 60"
+      - "@V2ray_official 7"
+      - "@filembad 61"
+      - "@filembad 62"
+      - "@V2ray_official 8"
+      - "@filembad 63"
+      - "@filembad 64"
+      - "@filembad 65"
+      - "@V2ray_official 9"
+      - "@filembad 66"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@filembad 67"
       - "@filembad 68"
       - "@filembad 69"
       - "@filembad 70"
       - "@filembad 71"
       - "@filembad 72"
       - "@filembad 73"
-      - "@V2ray_official 5"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@Vpn_Tehran 💝 کانال تلگرام 3"
       - "@filembad 74"
       - "@filembad 75"
-      - "@V2ray_official 6"
       - "@filembad 76"
       - "@filembad 77"
       - "@filembad 78"
-      - "@V2ray_official 7"
       - "@filembad 79"
       - "@filembad 80"
-      - "@V2ray_official 8"
-      - "@filembad 81"
-      - "@filembad 82"
-      - "@filembad 83"
-      - "@filembad 84"
-      - "@V2ray_official 9"
-      - "@filembad 85"
-      - "@filembad 86"
-      - "@filembad 87"
-      - "@filembad 88"
-      - "@Vpn_Tehran 💝 کانال تلگرام"
-      - "@filembad 89"
-      - "@filembad 90"
-      - "@filembad 91"
-      - "@filembad 92"
-      - "@filembad 93"
-      - "@filembad 94"
-      - "@filembad 95"
-      - "@filembad 96"
-      - "@FarazV2ray 3"
-      - "@filembad 97"
-      - "@filembad 98"
-      - "@Vpn_Tehran 💝 کانال تلگرام 2"
-      - "@Vpn_Tehran 💝 کانال تلگرام 3"
-      - "@filembad 99"
-      - "@filembad 100"
-      - "@filembad 101"
-      - "@filembad 102"
-      - "@filembad 103"
-      - "@filembad 104"
-      - "@filembad 105"
-      - "@filembad 106"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 10"
-      - "@filembad 107"
+      - "@filembad 81"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 11"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 12"
-      - "@filembad 108"
+      - "@filembad 82"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 13"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 14"
-      - "@filembad 109"
+      - "@filembad 83"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 15"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 16"
       - "@configraygan"
-      - "@filembad 110"
-      - "@filembad 111"
-      - "@filembad 112"
-      - "@filembad 113"
+      - "@filembad 84"
+      - "@filembad 85"
+      - "@filembad 86"
+      - "@filembad 87"
       - "@configraygan 2"
-      - "@filembad 114"
+      - "@filembad 88"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 17"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 18"
-      - "@filembad 115"
+      - "@filembad 89"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 19"
       - "@configraygan 3"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 20"
-      - "@filembad 116"
+      - "@filembad 90"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 21"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 22"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 23"
       - "@configraygan 4"
-      - "@filembad 117"
-      - "@filembad 118"
-      - "@filembad 119"
-      - "@filembad 120"
-      - "@filembad 121"
-      - "@filembad 122"
+      - "@filembad 91"
+      - "@filembad 92"
+      - "@filembad 93"
+      - "@filembad 94"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
@@ -1486,186 +1306,150 @@ proxy-groups:
       - "@filembad 10"
       - "@filembad 11"
       - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "[openproxylist.com] vmess-BE"
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - 🇩🇪 [openproxylist.com] vmess-DE 2
-      - 🇩🇪 [openproxylist.com] vmess-DE 3
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - 🇨🇦 [openproxylist.com] vmess-CA
       - 🇬🇧 [openproxylist.com] vmess-GB
-      - 🇬🇧 [openproxylist.com] vmess-GB 2
       - "[openproxylist.com] vmess-IT"
       - "[openproxylist.com] vmess-IT 2"
-      - 🇳🇱 [openproxylist.com] vmess-NL
+      - 🇮🇳 [openproxylist.com] vmess-IN
       - 🇺🇸 [openproxylist.com] vmess-US
-      - 🇺🇸 [openproxylist.com] vmess-US 2
-      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 13"
+      - "@filembad 14"
       - "@filembad 15"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 16"
       - "@filembad 17"
       - "@filembad 18"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 19"
-      - "@filembad 20"
-      - "@filembad 21"
-      - "@filembad 22"
       - "@V2ray_official"
-      - "@filembad 23"
-      - "@filembad 24"
-      - "@filembad 25"
-      - "@filembad 26"
+      - "@filembad 20"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
       - DE_11_@proxy_kafee
       - DE_15_@proxy_kafee
       - "@FarazV2ray"
+      - "@filembad 21"
+      - "@filembad 22"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
+      - "@filembad 26"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - DE_12_@proxy_kafee
       - "@filembad 27"
       - "@filembad 28"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - DE_13_@proxy_kafeep
       - "@filembad 29"
       - "@filembad 30"
       - "@filembad 31"
       - "@filembad 32"
       - "@filembad 33"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
-      - DE_12_@proxy_kafee
       - "@filembad 34"
-      - DE_13_@proxy_kafeep
+      - "@Vpn_Tehran 🔰 کانال تلگرام"
       - "@filembad 35"
       - "@filembad 36"
       - "@filembad 37"
       - "@filembad 38"
       - "@filembad 39"
       - "@filembad 40"
-      - "@Vpn_Tehran 🔰 کانال تلگرام"
-      - "@filembad 41"
-      - "@filembad 42"
-      - "@filembad 43"
-      - "@filembad 44"
-      - "@filembad 45"
-      - "@filembad 46"
-      - "@filembad 47"
-      - 🇺🇸 [openproxylist.com] vmess-US 4
+      - 🇺🇸 [openproxylist.com] vmess-US 2
       - "@vpnbaz 🍭"
-      - "@filembad 48"
+      - "@filembad 41"
       - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@Vpn_Tehran 🩵 کانال تلگرام"
       - "@V2ray_official 2"
-      - "@filembad 49"
+      - "@filembad 42"
       - "@Vpn_Tehran 🩵 کانال تلگرام 2"
-      - "@filembad 50"
-      - "@filembad 51"
-      - "@filembad 52"
-      - "@filembad 53"
-      - "@filembad 54"
-      - "@filembad 55"
-      - "@filembad 56"
+      - "@filembad 43"
+      - "@filembad 44"
+      - "@filembad 45"
       - "@Vpn_Tehran 💛 کانال تلگرام"
-      - "@filembad 57"
-      - "@filembad 58"
-      - "@filembad 59"
-      - "@filembad 60"
-      - "@filembad 61"
+      - "@filembad 46"
+      - "@filembad 47"
+      - "@filembad 48"
+      - "@filembad 49"
       - "@V2ray_official 3"
-      - "@filembad 62"
-      - 🇺🇸 [openproxylist.com] vmess-US 5
-      - "@filembad 63"
-      - "@filembad 64"
+      - "@filembad 50"
+      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 51"
       - CH_14_@proxy_kafee
-      - "@filembad 65"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 8"
-      - "@filembad 66"
-      - "@filembad 67"
+      - "@filembad 52"
       - ❣️
       - "@V2ray_official 4"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 9"
       - "@Vpn_Tehran 💛 کانال تلگرام 2"
       - "@FarazV2ray 2"
+      - "@filembad 53"
+      - "@filembad 54"
+      - "@filembad 55"
+      - "@filembad 56"
+      - "@V2ray_official 5"
+      - "@filembad 57"
+      - "@filembad 58"
+      - "@V2ray_official 6"
+      - "@filembad 59"
+      - "@filembad 60"
+      - "@V2ray_official 7"
+      - "@filembad 61"
+      - "@filembad 62"
+      - "@V2ray_official 8"
+      - "@filembad 63"
+      - "@filembad 64"
+      - "@filembad 65"
+      - "@V2ray_official 9"
+      - "@filembad 66"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@filembad 67"
       - "@filembad 68"
       - "@filembad 69"
       - "@filembad 70"
       - "@filembad 71"
       - "@filembad 72"
       - "@filembad 73"
-      - "@V2ray_official 5"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@Vpn_Tehran 💝 کانال تلگرام 3"
       - "@filembad 74"
       - "@filembad 75"
-      - "@V2ray_official 6"
       - "@filembad 76"
       - "@filembad 77"
       - "@filembad 78"
-      - "@V2ray_official 7"
       - "@filembad 79"
       - "@filembad 80"
-      - "@V2ray_official 8"
-      - "@filembad 81"
-      - "@filembad 82"
-      - "@filembad 83"
-      - "@filembad 84"
-      - "@V2ray_official 9"
-      - "@filembad 85"
-      - "@filembad 86"
-      - "@filembad 87"
-      - "@filembad 88"
-      - "@Vpn_Tehran 💝 کانال تلگرام"
-      - "@filembad 89"
-      - "@filembad 90"
-      - "@filembad 91"
-      - "@filembad 92"
-      - "@filembad 93"
-      - "@filembad 94"
-      - "@filembad 95"
-      - "@filembad 96"
-      - "@FarazV2ray 3"
-      - "@filembad 97"
-      - "@filembad 98"
-      - "@Vpn_Tehran 💝 کانال تلگرام 2"
-      - "@Vpn_Tehran 💝 کانال تلگرام 3"
-      - "@filembad 99"
-      - "@filembad 100"
-      - "@filembad 101"
-      - "@filembad 102"
-      - "@filembad 103"
-      - "@filembad 104"
-      - "@filembad 105"
-      - "@filembad 106"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 10"
-      - "@filembad 107"
+      - "@filembad 81"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 11"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 12"
-      - "@filembad 108"
+      - "@filembad 82"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 13"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 14"
-      - "@filembad 109"
+      - "@filembad 83"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 15"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 16"
       - "@configraygan"
-      - "@filembad 110"
-      - "@filembad 111"
-      - "@filembad 112"
-      - "@filembad 113"
+      - "@filembad 84"
+      - "@filembad 85"
+      - "@filembad 86"
+      - "@filembad 87"
       - "@configraygan 2"
-      - "@filembad 114"
+      - "@filembad 88"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 17"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 18"
-      - "@filembad 115"
+      - "@filembad 89"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 19"
       - "@configraygan 3"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 20"
-      - "@filembad 116"
+      - "@filembad 90"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 21"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 22"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 23"
       - "@configraygan 4"
-      - "@filembad 117"
-      - "@filembad 118"
-      - "@filembad 119"
-      - "@filembad 120"
-      - "@filembad 121"
-      - "@filembad 122"
+      - "@filembad 91"
+      - "@filembad 92"
+      - "@filembad 93"
+      - "@filembad 94"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
@@ -1684,186 +1468,150 @@ proxy-groups:
       - "@filembad 10"
       - "@filembad 11"
       - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "[openproxylist.com] vmess-BE"
-      - 🇩🇪 [openproxylist.com] vmess-DE
-      - 🇩🇪 [openproxylist.com] vmess-DE 2
-      - 🇩🇪 [openproxylist.com] vmess-DE 3
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - 🇨🇦 [openproxylist.com] vmess-CA
       - 🇬🇧 [openproxylist.com] vmess-GB
-      - 🇬🇧 [openproxylist.com] vmess-GB 2
       - "[openproxylist.com] vmess-IT"
       - "[openproxylist.com] vmess-IT 2"
-      - 🇳🇱 [openproxylist.com] vmess-NL
+      - 🇮🇳 [openproxylist.com] vmess-IN
       - 🇺🇸 [openproxylist.com] vmess-US
-      - 🇺🇸 [openproxylist.com] vmess-US 2
-      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 13"
+      - "@filembad 14"
       - "@filembad 15"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 16"
       - "@filembad 17"
       - "@filembad 18"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy"
       - "@filembad 19"
-      - "@filembad 20"
-      - "@filembad 21"
-      - "@filembad 22"
       - "@V2ray_official"
-      - "@filembad 23"
-      - "@filembad 24"
-      - "@filembad 25"
-      - "@filembad 26"
+      - "@filembad 20"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 2"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 3"
       - DE_11_@proxy_kafee
       - DE_15_@proxy_kafee
       - "@FarazV2ray"
+      - "@filembad 21"
+      - "@filembad 22"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - "@filembad 23"
+      - "@filembad 24"
+      - "@filembad 25"
+      - "@filembad 26"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
+      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
+      - DE_12_@proxy_kafee
       - "@filembad 27"
       - "@filembad 28"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 4"
+      - DE_13_@proxy_kafeep
       - "@filembad 29"
       - "@filembad 30"
       - "@filembad 31"
       - "@filembad 32"
       - "@filembad 33"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 5"
-      - "اگه میخوای قطع نشی جوین شو : @farsiproxy 6"
-      - DE_12_@proxy_kafee
       - "@filembad 34"
-      - DE_13_@proxy_kafeep
+      - "@Vpn_Tehran 🔰 کانال تلگرام"
       - "@filembad 35"
       - "@filembad 36"
       - "@filembad 37"
       - "@filembad 38"
       - "@filembad 39"
       - "@filembad 40"
-      - "@Vpn_Tehran 🔰 کانال تلگرام"
-      - "@filembad 41"
-      - "@filembad 42"
-      - "@filembad 43"
-      - "@filembad 44"
-      - "@filembad 45"
-      - "@filembad 46"
-      - "@filembad 47"
-      - 🇺🇸 [openproxylist.com] vmess-US 4
+      - 🇺🇸 [openproxylist.com] vmess-US 2
       - "@vpnbaz 🍭"
-      - "@filembad 48"
+      - "@filembad 41"
       - "@Vpn_Tehran 🤍 کانال تلگرام"
       - "@Vpn_Tehran 🩵 کانال تلگرام"
       - "@V2ray_official 2"
-      - "@filembad 49"
+      - "@filembad 42"
       - "@Vpn_Tehran 🩵 کانال تلگرام 2"
-      - "@filembad 50"
-      - "@filembad 51"
-      - "@filembad 52"
-      - "@filembad 53"
-      - "@filembad 54"
-      - "@filembad 55"
-      - "@filembad 56"
+      - "@filembad 43"
+      - "@filembad 44"
+      - "@filembad 45"
       - "@Vpn_Tehran 💛 کانال تلگرام"
-      - "@filembad 57"
-      - "@filembad 58"
-      - "@filembad 59"
-      - "@filembad 60"
-      - "@filembad 61"
+      - "@filembad 46"
+      - "@filembad 47"
+      - "@filembad 48"
+      - "@filembad 49"
       - "@V2ray_official 3"
-      - "@filembad 62"
-      - 🇺🇸 [openproxylist.com] vmess-US 5
-      - "@filembad 63"
-      - "@filembad 64"
+      - "@filembad 50"
+      - 🇺🇸 [openproxylist.com] vmess-US 3
+      - "@filembad 51"
       - CH_14_@proxy_kafee
-      - "@filembad 65"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 7"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 8"
-      - "@filembad 66"
-      - "@filembad 67"
+      - "@filembad 52"
       - ❣️
       - "@V2ray_official 4"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 9"
       - "@Vpn_Tehran 💛 کانال تلگرام 2"
       - "@FarazV2ray 2"
+      - "@filembad 53"
+      - "@filembad 54"
+      - "@filembad 55"
+      - "@filembad 56"
+      - "@V2ray_official 5"
+      - "@filembad 57"
+      - "@filembad 58"
+      - "@V2ray_official 6"
+      - "@filembad 59"
+      - "@filembad 60"
+      - "@V2ray_official 7"
+      - "@filembad 61"
+      - "@filembad 62"
+      - "@V2ray_official 8"
+      - "@filembad 63"
+      - "@filembad 64"
+      - "@filembad 65"
+      - "@V2ray_official 9"
+      - "@filembad 66"
+      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - "@filembad 67"
       - "@filembad 68"
       - "@filembad 69"
       - "@filembad 70"
       - "@filembad 71"
       - "@filembad 72"
       - "@filembad 73"
-      - "@V2ray_official 5"
+      - "@Vpn_Tehran 💝 کانال تلگرام 2"
+      - "@Vpn_Tehran 💝 کانال تلگرام 3"
       - "@filembad 74"
       - "@filembad 75"
-      - "@V2ray_official 6"
       - "@filembad 76"
       - "@filembad 77"
       - "@filembad 78"
-      - "@V2ray_official 7"
       - "@filembad 79"
       - "@filembad 80"
-      - "@V2ray_official 8"
-      - "@filembad 81"
-      - "@filembad 82"
-      - "@filembad 83"
-      - "@filembad 84"
-      - "@V2ray_official 9"
-      - "@filembad 85"
-      - "@filembad 86"
-      - "@filembad 87"
-      - "@filembad 88"
-      - "@Vpn_Tehran 💝 کانال تلگرام"
-      - "@filembad 89"
-      - "@filembad 90"
-      - "@filembad 91"
-      - "@filembad 92"
-      - "@filembad 93"
-      - "@filembad 94"
-      - "@filembad 95"
-      - "@filembad 96"
-      - "@FarazV2ray 3"
-      - "@filembad 97"
-      - "@filembad 98"
-      - "@Vpn_Tehran 💝 کانال تلگرام 2"
-      - "@Vpn_Tehran 💝 کانال تلگرام 3"
-      - "@filembad 99"
-      - "@filembad 100"
-      - "@filembad 101"
-      - "@filembad 102"
-      - "@filembad 103"
-      - "@filembad 104"
-      - "@filembad 105"
-      - "@filembad 106"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 10"
-      - "@filembad 107"
+      - "@filembad 81"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 11"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 12"
-      - "@filembad 108"
+      - "@filembad 82"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 13"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 14"
-      - "@filembad 109"
+      - "@filembad 83"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 15"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 16"
       - "@configraygan"
-      - "@filembad 110"
-      - "@filembad 111"
-      - "@filembad 112"
-      - "@filembad 113"
+      - "@filembad 84"
+      - "@filembad 85"
+      - "@filembad 86"
+      - "@filembad 87"
       - "@configraygan 2"
-      - "@filembad 114"
+      - "@filembad 88"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 17"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 18"
-      - "@filembad 115"
+      - "@filembad 89"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 19"
       - "@configraygan 3"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 20"
-      - "@filembad 116"
+      - "@filembad 90"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 21"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 22"
       - "اگه میخوای قطع نشی جوین شو : @farsiproxy 23"
       - "@configraygan 4"
-      - "@filembad 117"
-      - "@filembad 118"
-      - "@filembad 119"
-      - "@filembad 120"
-      - "@filembad 121"
-      - "@filembad 122"
+      - "@filembad 91"
+      - "@filembad 92"
+      - "@filembad 93"
+      - "@filembad 94"
   - name: دانلود منیجر 📥
     type: select
     proxies:
