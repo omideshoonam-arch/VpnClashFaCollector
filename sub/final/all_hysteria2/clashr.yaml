@@ -5,7 +5,11 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: "@filembad`", server: 179.61.138.145, port: 36264, type: hysteria2, ports: 36264, password: vPNJEY, obfs: salamander, obfs-password: Telegram@vpnjey, sni: de2.jey.cc.cd, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad`", server: 91.211.27.231, port: 42848, type: hysteria2, ports: 42848, password: 04920673-035c-410d-94e4-5b1469d3fb6f, sni: 171.22.183.158, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: dl.shayanshopsoftnew.ir, port: 27822, type: hysteria2, ports: 27822, password: 55sr4jfcmwvaddh4, obfs: salamander, obfs-password: eqzkfwjlso4xl4dn, sni: dl.shayanshopsoftnew.ir, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248507 | ⚡️Telegram - t.me/SOSkeyNET, server: dl.shayanshopsoftnew.ir, port: 27822, type: hysteria2, ports: 27822, password: 55sr4jfcmwvaddh4, obfs: salamander, obfs-password: eqzkfwjlso4xl4dn, sni: dl.shayanshopsoftnew.ir, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad", server: dl.shayanshopsoftnew.ir, port: 27822, type: hysteria2, ports: 27822, password: 55sr4jfcmwvaddh4, obfs: salamander, obfs-password: eqzkfwjlso4xl4dn, sni: dl.shayanshopsoftnew.ir, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248471 | ⚡️Telegram - t.me/SOSkeyNET, server: dl.shayanshopsoftnew.ir, port: 27822, type: hysteria2, ports: 27822, password: kimvkvwo4gmzidpy, obfs: salamander, obfs-password: eqzkfwjlso4xl4dn, sni: dl.shayanshopsoftnew.ir, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -13,6 +17,10 @@ proxy-groups:
       - ♻️ 自动选择
       - DIRECT
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -20,6 +28,10 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: 🌍 国外媒体
     type: select
     proxies:
@@ -27,24 +39,40 @@ proxy-groups:
       - ♻️ 自动选择
       - 🎯 全球直连
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -73,6 +101,10 @@ proxy-groups:
       - 🎯 全球直连
       - ♻️ 自动选择
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连

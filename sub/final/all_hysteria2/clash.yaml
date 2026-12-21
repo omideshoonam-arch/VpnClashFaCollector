@@ -465,7 +465,11 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@filembad`", server: 179.61.138.145, port: 36264, type: hysteria2, ports: 36264, password: vPNJEY, obfs: salamander, obfs-password: Telegram@vpnjey, sni: de2.jey.cc.cd, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad`", server: 91.211.27.231, port: 42848, type: hysteria2, ports: 42848, password: 04920673-035c-410d-94e4-5b1469d3fb6f, sni: 171.22.183.158, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: dl.shayanshopsoftnew.ir, port: 27822, type: hysteria2, ports: 27822, password: 55sr4jfcmwvaddh4, obfs: salamander, obfs-password: eqzkfwjlso4xl4dn, sni: dl.shayanshopsoftnew.ir, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248507 | ⚡️Telegram - t.me/SOSkeyNET, server: dl.shayanshopsoftnew.ir, port: 27822, type: hysteria2, ports: 27822, password: 55sr4jfcmwvaddh4, obfs: salamander, obfs-password: eqzkfwjlso4xl4dn, sni: dl.shayanshopsoftnew.ir, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad", server: dl.shayanshopsoftnew.ir, port: 27822, type: hysteria2, ports: 27822, password: 55sr4jfcmwvaddh4, obfs: salamander, obfs-password: eqzkfwjlso4xl4dn, sni: dl.shayanshopsoftnew.ir, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 248471 | ⚡️Telegram - t.me/SOSkeyNET, server: dl.shayanshopsoftnew.ir, port: 27822, type: hysteria2, ports: 27822, password: kimvkvwo4gmzidpy, obfs: salamander, obfs-password: eqzkfwjlso4xl4dn, sni: dl.shayanshopsoftnew.ir, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -483,6 +487,10 @@ proxy-groups:
     type: select
     proxies:
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
@@ -490,6 +498,10 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
@@ -497,6 +509,10 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -513,6 +529,10 @@ proxy-groups:
     interval: 600
     proxies:
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
@@ -520,6 +540,10 @@ proxy-groups:
     interval: 600
     proxies:
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
@@ -527,6 +551,10 @@ proxy-groups:
     interval: 600
     proxies:
       - "@filembad`"
+      - "@filembad` 2"
+      - 248507 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@filembad"
+      - 248471 | ⚡️Telegram - t.me/SOSkeyNET
   - name: دانلود منیجر 📥
     type: select
     proxies:
