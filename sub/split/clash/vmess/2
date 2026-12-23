@@ -465,24 +465,18 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@filembad", server: dashboard.nixonthost.top, port: 41042, type: vmess, uuid: d17739da-686e-4440-8737-ae05e98a088b, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 2", server: dl7-live.sabzipoloo.com, port: 2433, type: vmess, uuid: 01ebee45-3204-40ba-b6c6-5d6411479737, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 3", server: ger.traffic-tak.ir, port: 2053, type: vmess, uuid: 660cff97-4368-42c5-9647-ad510b0d722c, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /ssh, headers: {Host: ssh.com}}, udp: true, tfo: false}
-  - {name: "@filembad 4", server: leviko-gb5585.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@meliproxyy", server: leviko-gb5585.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 5", server: leviko-eg9074.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 6", server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 7", server: leviko-sk5332.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 8", server: leviko-us0357.shopingggg.ir, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "@filembad 9", server: ot.digistoretg.ir, port: 8989, type: vmess, uuid: 605607d5-3b68-4cce-847a-46844941202f, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 10", server: ot.digistoretg.ir, port: 8989, type: vmess, uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 11", server: ot.digistoretg.ir, port: 8989, type: vmess, uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 12", server: ot.digistoretg.ir, port: 8989, type: vmess, uuid: 605607d5-3b68-4cce-847a-46844941202f, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 13", server: ot.digistoretg.ir, port: 8989, type: vmess, uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 14", server: proud-serves-broadband-covering.trycloudflare.com, port: 443, type: vmess, uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: proud-serves-broadband-covering.trycloudflare.com, network: ws, ws-opts: {path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm, headers: {Host: proud-serves-broadband-covering.trycloudflare.com}}, udp: true, tfo: false}
-  - {name: "@filembad 15", server: shangool.hormozmobile10.ir, port: 22246, type: vmess, uuid: 9ea50714-7c64-485d-b711-e3d7ea2132f6, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 16", server: shangool.hormozmobile10.ir, port: 38715, type: vmess, uuid: 9ea50714-7c64-485d-b711-e3d7ea2132f6, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad 17", server: shangool.hormozmobile10.ir, port: 42596, type: vmess, uuid: 9ea50714-7c64-485d-b711-e3d7ea2132f6, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad", server: ot.digistoretg.ir, port: 8989, type: vmess, uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: ⚡@V2ray_official, server: ot.digistoretg.ir, port: 8989, type: vmess, uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 2", server: ot.digistoretg.ir, port: 8989, type: vmess, uuid: 605607d5-3b68-4cce-847a-46844941202f, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 3", server: ot.digistoretg.ir, port: 8989, type: vmess, uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 4", server: p4.cnb.linuxlh.xin, port: 16617, type: vmess, uuid: 6ee2a7ba-cd92-427f-ac4f-2f8d284e316c, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: 5b22547ba5cc9b83a7a9534b4a7cf9ea.mobgslb.tbcache.com}}, udp: true, tfo: false}
+  - {name: "@filembad 5", server: proud-serves-broadband-covering.trycloudflare.com, port: 443, type: vmess, uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: proud-serves-broadband-covering.trycloudflare.com, network: ws, ws-opts: {path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm, headers: {Host: proud-serves-broadband-covering.trycloudflare.com}}, udp: true, tfo: false}
+  - {name: "@filembad 6", server: shangool.hormozmobile10.ir, port: 22246, type: vmess, uuid: 9ea50714-7c64-485d-b711-e3d7ea2132f6, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 7", server: shangool.hormozmobile10.ir, port: 38715, type: vmess, uuid: 9ea50714-7c64-485d-b711-e3d7ea2132f6, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 8", server: shangool.hormozmobile10.ir, port: 42596, type: vmess, uuid: 9ea50714-7c64-485d-b711-e3d7ea2132f6, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad 9", server: ssl.zorfel.ir, port: 2053, type: vmess, uuid: 2dcd1d10-30f0-48a0-b618-534ccfb7d3ed, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /ssh, headers: {Host: ssh.com}}, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام)", server: ssl.zorfel.ir, port: 2053, type: vmess, uuid: 2dcd1d10-30f0-48a0-b618-534ccfb7d3ed, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /ssh, headers: {Host: ssh.com}}, udp: true, tfo: false}
+  - {name: "@prrofile_purple (تلگرام) 2", server: ssl.zorfel.ir, port: 2053, type: vmess, uuid: 2dcd1d10-30f0-48a0-b618-534ccfb7d3ed, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false, network: ws, ws-opts: {path: /ssh, headers: {Host: ssh.com}}, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -500,23 +494,17 @@ proxy-groups:
     type: select
     proxies:
       - "@filembad"
+      - ⚡@V2ray_official
       - "@filembad 2"
       - "@filembad 3"
       - "@filembad 4"
-      - "@meliproxyy"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
       - "@filembad 9"
-      - "@filembad 10"
-      - "@filembad 11"
-      - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "@filembad 15"
-      - "@filembad 16"
-      - "@filembad 17"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
@@ -524,23 +512,17 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@filembad"
+      - ⚡@V2ray_official
       - "@filembad 2"
       - "@filembad 3"
       - "@filembad 4"
-      - "@meliproxyy"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
       - "@filembad 9"
-      - "@filembad 10"
-      - "@filembad 11"
-      - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "@filembad 15"
-      - "@filembad 16"
-      - "@filembad 17"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
@@ -548,23 +530,17 @@ proxy-groups:
     tolerance: 50
     proxies:
       - "@filembad"
+      - ⚡@V2ray_official
       - "@filembad 2"
       - "@filembad 3"
       - "@filembad 4"
-      - "@meliproxyy"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
       - "@filembad 9"
-      - "@filembad 10"
-      - "@filembad 11"
-      - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "@filembad 15"
-      - "@filembad 16"
-      - "@filembad 17"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -581,23 +557,17 @@ proxy-groups:
     interval: 600
     proxies:
       - "@filembad"
+      - ⚡@V2ray_official
       - "@filembad 2"
       - "@filembad 3"
       - "@filembad 4"
-      - "@meliproxyy"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
       - "@filembad 9"
-      - "@filembad 10"
-      - "@filembad 11"
-      - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "@filembad 15"
-      - "@filembad 16"
-      - "@filembad 17"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
@@ -605,23 +575,17 @@ proxy-groups:
     interval: 600
     proxies:
       - "@filembad"
+      - ⚡@V2ray_official
       - "@filembad 2"
       - "@filembad 3"
       - "@filembad 4"
-      - "@meliproxyy"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
       - "@filembad 9"
-      - "@filembad 10"
-      - "@filembad 11"
-      - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "@filembad 15"
-      - "@filembad 16"
-      - "@filembad 17"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
@@ -629,23 +593,17 @@ proxy-groups:
     interval: 600
     proxies:
       - "@filembad"
+      - ⚡@V2ray_official
       - "@filembad 2"
       - "@filembad 3"
       - "@filembad 4"
-      - "@meliproxyy"
       - "@filembad 5"
       - "@filembad 6"
       - "@filembad 7"
       - "@filembad 8"
       - "@filembad 9"
-      - "@filembad 10"
-      - "@filembad 11"
-      - "@filembad 12"
-      - "@filembad 13"
-      - "@filembad 14"
-      - "@filembad 15"
-      - "@filembad 16"
-      - "@filembad 17"
+      - "@prrofile_purple (تلگرام)"
+      - "@prrofile_purple (تلگرام) 2"
   - name: دانلود منیجر 📥
     type: select
     proxies:
