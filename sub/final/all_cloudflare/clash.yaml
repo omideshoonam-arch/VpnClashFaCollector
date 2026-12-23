@@ -466,12 +466,9 @@ rule-providers:
     path: ./ruleset/mihSpotify.yaml
 proxies:
   - {name: "@filembad`", server: www.wto.org, port: 8443, type: trojan, password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f, sni: jiangjc.pages.dev, skip-cert-verify: false, network: ws, ws-opts: {path: /, headers: {Host: jiangjc.pages.dev}}, udp: true, tfo: false}
-  - {name: "@filembad` 2", server: 8.6.112.0, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293, network: ws, ws-opts: {path: /, headers: {Host: worker3.jiyaho8345.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad` 3", server: 188.114.97.6, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 6b6733fb-580b-411b-8bf8-51137c2aa037, servername: restless-sky-eb31.438-aa8.workers.dev, network: ws, ws-opts: {path: /pyip=ProxyIP.KR.CMLiussss.net, headers: {Host: restless-sky-eb31.438-aa8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad` 4", server: 141.193.213.21, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 8ccfaee8-d991-4218-8062-63c7a13c45e4, servername: F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev, network: ws, ws-opts: {path: /, headers: {Host: F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 249002 | ⚡️Telegram - t.me/SOSkeyNET, server: 141.193.213.21, port: 2053, type: vless, tls: true, packet-encoding: xudp, uuid: 8ccfaee8-d991-4218-8062-63c7a13c45e4, servername: F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev, network: ws, ws-opts: {path: /, headers: {Host: F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: 188.114.97.6, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 6b6733fb-580b-411b-8bf8-51137c2aa037, servername: restless-sky-eb31.438-aa8.workers.dev, network: ws, ws-opts: {path: /pyip=ProxyIP.KR.CMLiussss.net, headers: {Host: restless-sky-eb31.438-aa8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 3", server: www.ipget.net, port: 8880, type: vless, tls: true, packet-encoding: xudp, uuid: 6b6733fb-580b-411b-8bf8-51137c2aa037, network: ws, ws-opts: {path: /pyip=ProxyIP.KR.CMLiussss.net, headers: {Host: restless-sky-eb31.438-aa8.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "***🐦‍🔥***-@SPEEDS_VPN", server: 104.24.39.51, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: bf4c614f-c46d-4db9-b031-62f7e4b85c2c, servername: hex.1tb.workers.dev, network: ws, ws-opts: {path: ws, headers: {Host: hex.1tb.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 249006 | ⚡️Telegram - t.me/SOSkeyNET, server: 142.91.101.39, port: 627, type: vless, tls: true, packet-encoding: xudp, uuid: f077e9ba-5aa5-4b54-814e-4fbf87df4484, servername: jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev, network: ws, ws-opts: {path: /@Marisa_kristi, headers: {Host: jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@filembad", server: proud-serves-broadband-covering.trycloudflare.com, port: 443, type: vmess, uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: proud-serves-broadband-covering.trycloudflare.com, network: ws, ws-opts: {path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm, headers: {Host: proud-serves-broadband-covering.trycloudflare.com}}, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
@@ -492,10 +489,7 @@ proxy-groups:
       - "@filembad`"
       - "@filembad` 2"
       - "@filembad` 3"
-      - "@filembad` 4"
-      - 249002 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
-      - 249006 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
@@ -506,10 +500,7 @@ proxy-groups:
       - "@filembad`"
       - "@filembad` 2"
       - "@filembad` 3"
-      - "@filembad` 4"
-      - 249002 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
-      - 249006 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
@@ -520,10 +511,7 @@ proxy-groups:
       - "@filembad`"
       - "@filembad` 2"
       - "@filembad` 3"
-      - "@filembad` 4"
-      - 249002 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
-      - 249006 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad"
   - name: اتصال پایدار 🔗
     type: url-test
@@ -543,10 +531,7 @@ proxy-groups:
       - "@filembad`"
       - "@filembad` 2"
       - "@filembad` 3"
-      - "@filembad` 4"
-      - 249002 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
-      - 249006 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
@@ -557,10 +542,7 @@ proxy-groups:
       - "@filembad`"
       - "@filembad` 2"
       - "@filembad` 3"
-      - "@filembad` 4"
-      - 249002 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
-      - 249006 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
@@ -571,10 +553,7 @@ proxy-groups:
       - "@filembad`"
       - "@filembad` 2"
       - "@filembad` 3"
-      - "@filembad` 4"
-      - 249002 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN"
-      - 249006 | ⚡️Telegram - t.me/SOSkeyNET
       - "@filembad"
   - name: دانلود منیجر 📥
     type: select
