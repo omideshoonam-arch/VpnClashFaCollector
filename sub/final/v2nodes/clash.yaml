@@ -465,7 +465,9 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
+  - {name: sclass-c2.catcat321.com:20003, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: false, udp: true, tfo: false}
   - {name: 152.175.12.244:55619, server: 152.175.12.244, port: 55619, type: trojan, password: e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1, sni: www.biliimg.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: daa92e0e9a3f276b529e6a07.excloud.fun:25012, server: daa92e0e9a3f276b529e6a07.excloud.fun, port: 25012, type: vless, tls: true, packet-encoding: xudp, uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930, servername: daa92e0e9a3f276b529e6a07.excloud.fun, alpn: [h2], network: grpc, grpc-opts: {grpc-mode: gun, grpc-service-name: grpc}, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -482,21 +484,27 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
+      - sclass-c2.catcat321.com:20003
       - 152.175.12.244:55619
+      - daa92e0e9a3f276b529e6a07.excloud.fun:25012
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
+      - sclass-c2.catcat321.com:20003
       - 152.175.12.244:55619
+      - daa92e0e9a3f276b529e6a07.excloud.fun:25012
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
+      - sclass-c2.catcat321.com:20003
       - 152.175.12.244:55619
+      - daa92e0e9a3f276b529e6a07.excloud.fun:25012
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -512,21 +520,27 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - sclass-c2.catcat321.com:20003
       - 152.175.12.244:55619
+      - daa92e0e9a3f276b529e6a07.excloud.fun:25012
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - sclass-c2.catcat321.com:20003
       - 152.175.12.244:55619
+      - daa92e0e9a3f276b529e6a07.excloud.fun:25012
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - sclass-c2.catcat321.com:20003
       - 152.175.12.244:55619
+      - daa92e0e9a3f276b529e6a07.excloud.fun:25012
   - name: دانلود منیجر 📥
     type: select
     proxies:
