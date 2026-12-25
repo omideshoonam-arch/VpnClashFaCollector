@@ -465,12 +465,14 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: 13.140.198.99:7341, server: 13.140.198.99, port: 7341, type: ss, cipher: chacha20-ietf-poly1305, password: xncV7u7I9d4RH22tGv_cisjitXez8003, udp: true, tfo: false}
-  - {name: 95.177.109.35:19999, server: 95.177.109.35, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
-  - {name: 45.43.206.79:52014, server: 45.43.206.79, port: 52014, type: vless, tls: true, packet-encoding: xudp, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, servername: cloudflare.com, host: cloudflare.com, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: d4b7e8c1a9f2b3e5}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "🇪🇸 [openproxylist.com] vmess-ES", server: 151.247.78.35, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇺🇸 [openproxylist.com] vmess-US", server: 188.208.48.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
-  - {name: "🇺🇸 [openproxylist.com] vmess-US 2", server: 68.67.199.44, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "[openproxylist.com] vmess-AT", server: 82.110.60.60, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "🇩🇪 [openproxylist.com] vmess-DE", server: 178.208.186.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "🇩🇪 [openproxylist.com] vmess-DE 2", server: 82.153.62.44, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "[openproxylist.com] vmess-ID", server: 87.229.48.17, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "[openproxylist.com] vmess-LT", server: 87.86.208.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "[openproxylist.com] vmess-NO", server: 84.75.165.26, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "🇺🇸 [openproxylist.com] vmess-US", server: 188.208.49.8, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
+  - {name: "🇺🇸 [openproxylist.com] vmess-US 2", server: 66.163.114.246, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: xmfhlpy.com, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -487,10 +489,12 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - 13.140.198.99:7341
-      - 95.177.109.35:19999
-      - 45.43.206.79:52014
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - "[openproxylist.com] vmess-AT"
+      - 🇩🇪 [openproxylist.com] vmess-DE
+      - 🇩🇪 [openproxylist.com] vmess-DE 2
+      - "[openproxylist.com] vmess-ID"
+      - "[openproxylist.com] vmess-LT"
+      - "[openproxylist.com] vmess-NO"
       - 🇺🇸 [openproxylist.com] vmess-US
       - 🇺🇸 [openproxylist.com] vmess-US 2
   - name: خودکار (بهترین پینگ) 🤖
@@ -499,10 +503,12 @@ proxy-groups:
     interval: 600
     tolerance: 50
     proxies:
-      - 13.140.198.99:7341
-      - 95.177.109.35:19999
-      - 45.43.206.79:52014
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - "[openproxylist.com] vmess-AT"
+      - 🇩🇪 [openproxylist.com] vmess-DE
+      - 🇩🇪 [openproxylist.com] vmess-DE 2
+      - "[openproxylist.com] vmess-ID"
+      - "[openproxylist.com] vmess-LT"
+      - "[openproxylist.com] vmess-NO"
       - 🇺🇸 [openproxylist.com] vmess-US
       - 🇺🇸 [openproxylist.com] vmess-US 2
   - name: پشتیبان (در صورت قطعی) 🧯
@@ -511,10 +517,12 @@ proxy-groups:
     interval: 600
     tolerance: 50
     proxies:
-      - 13.140.198.99:7341
-      - 95.177.109.35:19999
-      - 45.43.206.79:52014
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - "[openproxylist.com] vmess-AT"
+      - 🇩🇪 [openproxylist.com] vmess-DE
+      - 🇩🇪 [openproxylist.com] vmess-DE 2
+      - "[openproxylist.com] vmess-ID"
+      - "[openproxylist.com] vmess-LT"
+      - "[openproxylist.com] vmess-NO"
       - 🇺🇸 [openproxylist.com] vmess-US
       - 🇺🇸 [openproxylist.com] vmess-US 2
   - name: اتصال پایدار 🔗
@@ -532,10 +540,12 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 13.140.198.99:7341
-      - 95.177.109.35:19999
-      - 45.43.206.79:52014
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - "[openproxylist.com] vmess-AT"
+      - 🇩🇪 [openproxylist.com] vmess-DE
+      - 🇩🇪 [openproxylist.com] vmess-DE 2
+      - "[openproxylist.com] vmess-ID"
+      - "[openproxylist.com] vmess-LT"
+      - "[openproxylist.com] vmess-NO"
       - 🇺🇸 [openproxylist.com] vmess-US
       - 🇺🇸 [openproxylist.com] vmess-US 2
   - name: توزیع بار (گردشی) 🔁
@@ -544,10 +554,12 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 13.140.198.99:7341
-      - 95.177.109.35:19999
-      - 45.43.206.79:52014
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - "[openproxylist.com] vmess-AT"
+      - 🇩🇪 [openproxylist.com] vmess-DE
+      - 🇩🇪 [openproxylist.com] vmess-DE 2
+      - "[openproxylist.com] vmess-ID"
+      - "[openproxylist.com] vmess-LT"
+      - "[openproxylist.com] vmess-NO"
       - 🇺🇸 [openproxylist.com] vmess-US
       - 🇺🇸 [openproxylist.com] vmess-US 2
   - name: توزیع بار (موقت) ⏳
@@ -556,10 +568,12 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 13.140.198.99:7341
-      - 95.177.109.35:19999
-      - 45.43.206.79:52014
-      - 🇪🇸 [openproxylist.com] vmess-ES
+      - "[openproxylist.com] vmess-AT"
+      - 🇩🇪 [openproxylist.com] vmess-DE
+      - 🇩🇪 [openproxylist.com] vmess-DE 2
+      - "[openproxylist.com] vmess-ID"
+      - "[openproxylist.com] vmess-LT"
+      - "[openproxylist.com] vmess-NO"
       - 🇺🇸 [openproxylist.com] vmess-US
       - 🇺🇸 [openproxylist.com] vmess-US 2
   - name: دانلود منیجر 📥
