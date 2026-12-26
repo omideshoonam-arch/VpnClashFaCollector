@@ -465,14 +465,13 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
+  - {name: 167.88.61.52:443, server: 167.88.61.52, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 251052 | ⚡️Telegram - t.me/SOSkeyNET, server: 167.88.61.52, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "***🐦‍🔥***-@SPEEDS_VPN`", server: 79.127.82.170, port: 443, type: trojan, password: 2a599135-886f-4359-bf68-0993baa990f1, sni: wow-game-server-gb-nb-d.world-of-warcraft-game-server.cfd, skip-cert-verify: false, network: ws, ws-opts: {path: /1000/10/b449693f-1869-4379-946d-279f2ad95021, headers: {Host: wow-game-server-gb-nb-d.world-of-warcraft-game-server.cfd}}, udp: true, tfo: false}
   - {name: "@i10VPN - Psiphon 79", server: 79.127.82.170, port: 443, type: trojan, password: 2a599135-886f-4359-bf68-0993baa990f1, sni: wow-game-server-gb-nb-d.world-of-warcraft-game-server.cfd, skip-cert-verify: false, network: ws, ws-opts: {path: /1000/10/b449693f-1869-4379-946d-279f2ad95021, headers: {Host: wow-game-server-gb-nb-d.world-of-warcraft-game-server.cfd}}, udp: true, tfo: false}
   - {name: configraygan, server: ssl-ger.zorfel.ir, port: 8443, type: trojan, password: F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J, sni: play.google.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: sclass-c2.catcat321.com:20003, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: 250851 | ⚡️Telegram - t.me/SOSkeyNET, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: sclass-b1.catcat321.com:20027, server: sclass-b1.catcat321.com, port: 20027, type: trojan, password: d7563108-615c-4338-a7bd-77f359869a4a, sni: hk.catxstar.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad`", server: sclass-b1.catcat321.com, port: 20028, type: trojan, password: d7563108-615c-4338-a7bd-77f359869a4a, sni: hk.catxstar.com, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad` 2", server: 104.18.32.47, port: 443, type: trojan, password: humanity, sni: www.multiplydose.com, skip-cert-verify: false, network: ws, ws-opts: {path: /assignment, headers: {Host: www.multiplydose.com}}, udp: true, tfo: false}
+  - {name: "@filembad`", server: proxy.csctvawtfagent.com, port: 443, type: trojan, password: SvCfTrojanbcdd0a945ddc, skip-cert-verify: false, network: ws, ws-opts: {path: /trojan-cf}, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: sclass-b1.catcat321.com, port: 20028, type: trojan, password: d7563108-615c-4338-a7bd-77f359869a4a, sni: hk.catxstar.com, skip-cert-verify: false, udp: true, tfo: false}
   - {name: configraygan 2, server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
   - {name: configraygan 3, server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
   - {name: configraygan 4, server: ipfaast1.kingmna.com, port: 443, type: trojan, password: q40A_5jyfqg8X1i__GcNfA, sni: office.net, skip-cert-verify: false, udp: true, tfo: false}
@@ -494,12 +493,11 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
+      - 167.88.61.52:443
+      - 251052 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN`"
       - "@i10VPN - Psiphon 79"
       - configraygan
-      - sclass-c2.catcat321.com:20003
-      - 250851 | ⚡️Telegram - t.me/SOSkeyNET
-      - sclass-b1.catcat321.com:20027
       - "@filembad`"
       - "@filembad` 2"
       - configraygan 2
@@ -513,12 +511,11 @@ proxy-groups:
     interval: 600
     tolerance: 50
     proxies:
+      - 167.88.61.52:443
+      - 251052 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN`"
       - "@i10VPN - Psiphon 79"
       - configraygan
-      - sclass-c2.catcat321.com:20003
-      - 250851 | ⚡️Telegram - t.me/SOSkeyNET
-      - sclass-b1.catcat321.com:20027
       - "@filembad`"
       - "@filembad` 2"
       - configraygan 2
@@ -532,12 +529,11 @@ proxy-groups:
     interval: 600
     tolerance: 50
     proxies:
+      - 167.88.61.52:443
+      - 251052 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN`"
       - "@i10VPN - Psiphon 79"
       - configraygan
-      - sclass-c2.catcat321.com:20003
-      - 250851 | ⚡️Telegram - t.me/SOSkeyNET
-      - sclass-b1.catcat321.com:20027
       - "@filembad`"
       - "@filembad` 2"
       - configraygan 2
@@ -560,12 +556,11 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - 167.88.61.52:443
+      - 251052 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN`"
       - "@i10VPN - Psiphon 79"
       - configraygan
-      - sclass-c2.catcat321.com:20003
-      - 250851 | ⚡️Telegram - t.me/SOSkeyNET
-      - sclass-b1.catcat321.com:20027
       - "@filembad`"
       - "@filembad` 2"
       - configraygan 2
@@ -579,12 +574,11 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - 167.88.61.52:443
+      - 251052 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN`"
       - "@i10VPN - Psiphon 79"
       - configraygan
-      - sclass-c2.catcat321.com:20003
-      - 250851 | ⚡️Telegram - t.me/SOSkeyNET
-      - sclass-b1.catcat321.com:20027
       - "@filembad`"
       - "@filembad` 2"
       - configraygan 2
@@ -598,12 +592,11 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
+      - 167.88.61.52:443
+      - 251052 | ⚡️Telegram - t.me/SOSkeyNET
       - "***🐦‍🔥***-@SPEEDS_VPN`"
       - "@i10VPN - Psiphon 79"
       - configraygan
-      - sclass-c2.catcat321.com:20003
-      - 250851 | ⚡️Telegram - t.me/SOSkeyNET
-      - sclass-b1.catcat321.com:20027
       - "@filembad`"
       - "@filembad` 2"
       - configraygan 2

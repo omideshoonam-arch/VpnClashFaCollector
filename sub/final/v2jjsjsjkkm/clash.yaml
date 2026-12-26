@@ -465,9 +465,7 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@mehrosaboran", server: 3.70.248.44, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true, tfo: false}
-  - {name: "@mehrosaboran`", server: 34.241.244.177, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: ids8OqmKieWf4/K+wufhH7vs32vcCkKMzZfTm6z0KYs=, udp: true, tfo: false}
-  - {name: "@mehrosaboran 2", server: 79.127.141.103, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@mehrosaboran`", server: kwkwkwkw.captain-na.com, port: 29083, type: vless, tls: true, packet-encoding: xudp, uuid: 4510982e-27aa-42ec-b7b8-22e6b7d345ca, servername: www.google.com, host: www.google.com, path: /, reality-opts: {public-key: TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU, short-id: e38d74e1}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -484,27 +482,21 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -520,27 +512,21 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: دانلود منیجر 📥
     type: select
     proxies:

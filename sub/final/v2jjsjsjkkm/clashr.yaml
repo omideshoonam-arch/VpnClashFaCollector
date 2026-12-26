@@ -5,60 +5,46 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: "@mehrosaboran", server: 3.70.248.44, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true, tfo: false}
-  - {name: "@mehrosaboran`", server: 34.241.244.177, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: ids8OqmKieWf4/K+wufhH7vs32vcCkKMzZfTm6z0KYs=, udp: true, tfo: false}
-  - {name: "@mehrosaboran 2", server: 79.127.141.103, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true, tfo: false}
+  - {name: "@mehrosaboran`", server: kwkwkwkw.captain-na.com, port: 29083, type: vless, tls: true, packet-encoding: xudp, uuid: 4510982e-27aa-42ec-b7b8-22e6b7d345ca, servername: www.google.com, host: www.google.com, path: /, reality-opts: {public-key: TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU, short-id: e38d74e1}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: 🌍 国外媒体
     type: select
     proxies:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -86,9 +72,7 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - "@mehrosaboran"
       - "@mehrosaboran`"
-      - "@mehrosaboran 2"
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
