@@ -5,67 +5,88 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
+  - {name: 104.26.13.31:8080, server: 104.26.13.31, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d, servername: ip.sb, network: ws, ws-opts: {path: /, headers: {Host: ip.sb}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad`", server: 104.26.13.31, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d, servername: ip.sb, network: ws, ws-opts: {path: /, headers: {Host: ip.sb}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 251757 | ⚡️Telegram - t.me/SOSkeyNET, server: 104.26.13.31, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d, servername: ip.sb, network: ws, ws-opts: {path: /, headers: {Host: ip.sb}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💝 کانال تلگرام", server: lay-prairie-corporation-lines.trycloudflare.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050, servername: lay-prairie-corporation-lines.trycloudflare.com, network: ws, ws-opts: {path: /AXiiovrXQp, headers: {Host: lay-prairie-corporation-lines.trycloudflare.com}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad`", server: small-tree-9ec0.84-971.workers.dev, port: 8880, type: vless, tls: true, packet-encoding: xudp, uuid: 8546bcef-8456-41a2-82bc-d2231b42b769, network: ws, ws-opts: {path: /, headers: {Host: small-tree-9ec0.84-971.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: small-tree-9ec0.84-971.workers.dev, port: 8880, type: vless, tls: true, packet-encoding: xudp, uuid: 8546bcef-8456-41a2-82bc-d2231b42b769, network: ws, ws-opts: {path: /, headers: {Host: small-tree-9ec0.84-971.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "***🐦‍🔥***-@SPEEDS_VPN", server: 104.24.39.51, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: bf4c614f-c46d-4db9-b031-62f7e4b85c2c, servername: hex.1tb.workers.dev, network: ws, ws-opts: {path: ws, headers: {Host: hex.1tb.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad` 2", server: 23.227.38.74, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: f06b7460-1371-4dfa-a37d-be983ae74827, servername: q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv, network: ws, ws-opts: {path: /, headers: {Host: q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 3", server: 23.227.38.74, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: f06b7460-1371-4dfa-a37d-be983ae74827, servername: q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv, network: ws, ws-opts: {path: /, headers: {Host: q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv}}, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: 🌍 国外媒体
     type: select
     proxies:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -93,10 +114,13 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
 rules:
   - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
   - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连

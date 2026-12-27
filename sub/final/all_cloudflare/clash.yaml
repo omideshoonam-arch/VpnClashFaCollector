@@ -465,10 +465,13 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
+  - {name: 104.26.13.31:8080, server: 104.26.13.31, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d, servername: ip.sb, network: ws, ws-opts: {path: /, headers: {Host: ip.sb}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad`", server: 104.26.13.31, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d, servername: ip.sb, network: ws, ws-opts: {path: /, headers: {Host: ip.sb}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 251757 | ⚡️Telegram - t.me/SOSkeyNET, server: 104.26.13.31, port: 8080, type: vless, tls: true, packet-encoding: xudp, uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d, servername: ip.sb, network: ws, ws-opts: {path: /, headers: {Host: ip.sb}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@Vpn_Tehran 💝 کانال تلگرام", server: lay-prairie-corporation-lines.trycloudflare.com, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050, servername: lay-prairie-corporation-lines.trycloudflare.com, network: ws, ws-opts: {path: /AXiiovrXQp, headers: {Host: lay-prairie-corporation-lines.trycloudflare.com}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad`", server: small-tree-9ec0.84-971.workers.dev, port: 8880, type: vless, tls: true, packet-encoding: xudp, uuid: 8546bcef-8456-41a2-82bc-d2231b42b769, network: ws, ws-opts: {path: /, headers: {Host: small-tree-9ec0.84-971.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 2", server: small-tree-9ec0.84-971.workers.dev, port: 8880, type: vless, tls: true, packet-encoding: xudp, uuid: 8546bcef-8456-41a2-82bc-d2231b42b769, network: ws, ws-opts: {path: /, headers: {Host: small-tree-9ec0.84-971.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "***🐦‍🔥***-@SPEEDS_VPN", server: 104.24.39.51, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: bf4c614f-c46d-4db9-b031-62f7e4b85c2c, servername: hex.1tb.workers.dev, network: ws, ws-opts: {path: ws, headers: {Host: hex.1tb.workers.dev}}, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@filembad` 2", server: 23.227.38.74, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: f06b7460-1371-4dfa-a37d-be983ae74827, servername: q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv, network: ws, ws-opts: {path: /, headers: {Host: q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv}}, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@filembad` 3", server: 23.227.38.74, port: 2083, type: vless, tls: true, packet-encoding: xudp, uuid: f06b7460-1371-4dfa-a37d-be983ae74827, servername: q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv, network: ws, ws-opts: {path: /, headers: {Host: q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv}}, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -485,30 +488,39 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -524,30 +536,39 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@Vpn_Tehran 💝 کانال تلگرام"
+      - 104.26.13.31:8080
       - "@filembad`"
-      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - 251757 | ⚡️Telegram - t.me/SOSkeyNET
+      - "@Vpn_Tehran 💝 کانال تلگرام"
       - "@filembad` 2"
+      - "***🐦‍🔥***-@SPEEDS_VPN"
+      - "@filembad` 3"
   - name: دانلود منیجر 📥
     type: select
     proxies:
