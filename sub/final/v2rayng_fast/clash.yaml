@@ -466,13 +466,9 @@ rule-providers:
     path: ./ruleset/mihSpotify.yaml
 proxies:
   - {name: Tel@V2rayng_Fast 🇺🇦, server: 51.158.206.26, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: Tel@V2rayng_Fast 🇺🇦`, server: 51.158.206.26, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
   - {name: "@V2rayng_Fast 🇷🇺", server: 51.158.206.26, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: "@V2rayng_Fast 🇷🇺`", server: 51.158.206.26, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
   - {name: Tel@V2rayng_Fast 🇺🇸, server: 51.158.206.26, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: Tel@V2rayng_Fast 🇺🇸`, server: 51.158.206.26, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
   - {name: Tel@V2rayng_Fast 🇧🇷, server: 51.158.206.34, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
-  - {name: Tel@V2rayng_Fast 🇧🇷`, server: 51.158.206.34, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, skip-cert-verify: false, udp: true, tfo: false}
   - {name: Tel@V2rayng_Fast 🇩🇪, server: 62.210.91.2, port: 23576, type: vless, tls: true, packet-encoding: xudp, uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5, servername: fuck.rkn, host: fuck.rkn, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s, short-id: 01}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
@@ -491,13 +487,9 @@ proxy-groups:
     type: select
     proxies:
       - Tel@V2rayng_Fast 🇺🇦
-      - Tel@V2rayng_Fast 🇺🇦`
       - "@V2rayng_Fast 🇷🇺"
-      - "@V2rayng_Fast 🇷🇺`"
       - Tel@V2rayng_Fast 🇺🇸
-      - Tel@V2rayng_Fast 🇺🇸`
       - Tel@V2rayng_Fast 🇧🇷
-      - Tel@V2rayng_Fast 🇧🇷`
       - Tel@V2rayng_Fast 🇩🇪
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
@@ -506,13 +498,9 @@ proxy-groups:
     tolerance: 50
     proxies:
       - Tel@V2rayng_Fast 🇺🇦
-      - Tel@V2rayng_Fast 🇺🇦`
       - "@V2rayng_Fast 🇷🇺"
-      - "@V2rayng_Fast 🇷🇺`"
       - Tel@V2rayng_Fast 🇺🇸
-      - Tel@V2rayng_Fast 🇺🇸`
       - Tel@V2rayng_Fast 🇧🇷
-      - Tel@V2rayng_Fast 🇧🇷`
       - Tel@V2rayng_Fast 🇩🇪
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
@@ -521,13 +509,9 @@ proxy-groups:
     tolerance: 50
     proxies:
       - Tel@V2rayng_Fast 🇺🇦
-      - Tel@V2rayng_Fast 🇺🇦`
       - "@V2rayng_Fast 🇷🇺"
-      - "@V2rayng_Fast 🇷🇺`"
       - Tel@V2rayng_Fast 🇺🇸
-      - Tel@V2rayng_Fast 🇺🇸`
       - Tel@V2rayng_Fast 🇧🇷
-      - Tel@V2rayng_Fast 🇧🇷`
       - Tel@V2rayng_Fast 🇩🇪
   - name: اتصال پایدار 🔗
     type: url-test
@@ -545,13 +529,9 @@ proxy-groups:
     interval: 600
     proxies:
       - Tel@V2rayng_Fast 🇺🇦
-      - Tel@V2rayng_Fast 🇺🇦`
       - "@V2rayng_Fast 🇷🇺"
-      - "@V2rayng_Fast 🇷🇺`"
       - Tel@V2rayng_Fast 🇺🇸
-      - Tel@V2rayng_Fast 🇺🇸`
       - Tel@V2rayng_Fast 🇧🇷
-      - Tel@V2rayng_Fast 🇧🇷`
       - Tel@V2rayng_Fast 🇩🇪
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
@@ -560,13 +540,9 @@ proxy-groups:
     interval: 600
     proxies:
       - Tel@V2rayng_Fast 🇺🇦
-      - Tel@V2rayng_Fast 🇺🇦`
       - "@V2rayng_Fast 🇷🇺"
-      - "@V2rayng_Fast 🇷🇺`"
       - Tel@V2rayng_Fast 🇺🇸
-      - Tel@V2rayng_Fast 🇺🇸`
       - Tel@V2rayng_Fast 🇧🇷
-      - Tel@V2rayng_Fast 🇧🇷`
       - Tel@V2rayng_Fast 🇩🇪
   - name: توزیع بار (موقت) ⏳
     type: load-balance
@@ -575,13 +551,9 @@ proxy-groups:
     interval: 600
     proxies:
       - Tel@V2rayng_Fast 🇺🇦
-      - Tel@V2rayng_Fast 🇺🇦`
       - "@V2rayng_Fast 🇷🇺"
-      - "@V2rayng_Fast 🇷🇺`"
       - Tel@V2rayng_Fast 🇺🇸
-      - Tel@V2rayng_Fast 🇺🇸`
       - Tel@V2rayng_Fast 🇧🇷
-      - Tel@V2rayng_Fast 🇧🇷`
       - Tel@V2rayng_Fast 🇩🇪
   - name: دانلود منیجر 📥
     type: select
