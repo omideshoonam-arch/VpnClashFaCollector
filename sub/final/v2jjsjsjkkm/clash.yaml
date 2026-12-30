@@ -465,7 +465,9 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: "@mehrosaboran`", server: kwkwkwkw.captain-na.com, port: 29083, type: vless, tls: true, packet-encoding: xudp, uuid: 4510982e-27aa-42ec-b7b8-22e6b7d345ca, servername: www.google.com, host: www.google.com, path: /, reality-opts: {public-key: TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU, short-id: e38d74e1}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@bored_vpn", server: fi-outgress.cdn.msemse.ru, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: 06285b43-b428-4512-9e49-715154406d4a, servername: fi-outgress.cdn.msemse.ru, host: fi-outgress.cdn.msemse.ru, path: /, flow: xtls-rprx-vision, reality-opts: {public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww, short-id: 56cf3d9448b626bf}, client-fingerprint: random, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@bored_vpn`", server: f-input-1.kryvento.ir, port: 443, type: vless, tls: true, packet-encoding: xudp, uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168, servername: f-output-1.kryvento.ir, alpn: [h2%2Chttp%2F1.1], host: f-output-1.kryvento.ir, path: /, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: "@bored_vpn 2", server: 104.21.15.251, port: 443, type: vmess, uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970, alterId: 0, cipher: auto, tls: true, skip-cert-verify: false, servername: www.windowssearchtools.com, network: ws, ws-opts: {path: /truth, headers: {Host: www.windowssearchtools.com}}, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -482,21 +484,27 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - "@mehrosaboran`"
+      - "@bored_vpn"
+      - "@bored_vpn`"
+      - "@bored_vpn 2"
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - "@mehrosaboran`"
+      - "@bored_vpn"
+      - "@bored_vpn`"
+      - "@bored_vpn 2"
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - "@mehrosaboran`"
+      - "@bored_vpn"
+      - "@bored_vpn`"
+      - "@bored_vpn 2"
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -512,21 +520,27 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@mehrosaboran`"
+      - "@bored_vpn"
+      - "@bored_vpn`"
+      - "@bored_vpn 2"
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@mehrosaboran`"
+      - "@bored_vpn"
+      - "@bored_vpn`"
+      - "@bored_vpn 2"
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - "@mehrosaboran`"
+      - "@bored_vpn"
+      - "@bored_vpn`"
+      - "@bored_vpn 2"
   - name: دانلود منیجر 📥
     type: select
     proxies:
