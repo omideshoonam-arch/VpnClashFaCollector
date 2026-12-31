@@ -465,7 +465,9 @@ rule-providers:
     interval: 86400
     path: ./ruleset/mihSpotify.yaml
 proxies:
-  - {name: 254412 | ⚡️Telegram - t.me/SOSkeyNET, server: 172.239.237.120, port: 47751, type: hysteria2, ports: 47751, password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU, obfs: salamander, obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY, sni: api.push.apple.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 254896 | ⚡️Telegram - t.me/SOSkeyNET, server: 104.105.95.80, port: 52446, type: hysteria2, ports: 52446, password: 28b48446ccb714a831ed40b9dbd845e9, obfs: salamander, obfs-password: 38db7215428a2328ac66f512b3782c7d, sni: api.push.apple.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 254894 | ⚡️Telegram - t.me/SOSkeyNET, server: 172.104.203.43, port: 31443, type: hysteria2, ports: 31443, password: 582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe, obfs: salamander, obfs-password: DuyU1j1JaA426Xyo3yowNl1BWmghYQC2, sni: api.push.apple.com, skip-cert-verify: false, udp: true, tfo: false}
+  - {name: 254811 | ⚡️Telegram - t.me/SOSkeyNET, server: 179.61.138.145, port: 36264, type: hysteria2, ports: 36264, password: vpnjeY, obfs: salamander, obfs-password: Telegram%40vpnjey, sni: de2.jey.cc.cd, skip-cert-verify: false, udp: true, tfo: false}
 proxy-groups:
   - name: نوع انتخاب پروکسی 🔀
     type: select
@@ -482,21 +484,27 @@ proxy-groups:
   - name: دستی 🤏🏻
     type: select
     proxies:
-      - 254412 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254896 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254894 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254811 | ⚡️Telegram - t.me/SOSkeyNET
   - name: خودکار (بهترین پینگ) 🤖
     type: url-test
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     tolerance: 50
     proxies:
-      - 254412 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254896 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254894 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254811 | ⚡️Telegram - t.me/SOSkeyNET
   - name: پشتیبان (در صورت قطعی) 🧯
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 600
     tolerance: 50
     proxies:
-      - 254412 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254896 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254894 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254811 | ⚡️Telegram - t.me/SOSkeyNET
   - name: اتصال پایدار 🔗
     type: url-test
     url: https://cp.cloudflare.com/generate_204
@@ -512,21 +520,27 @@ proxy-groups:
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 254412 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254896 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254894 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254811 | ⚡️Telegram - t.me/SOSkeyNET
   - name: توزیع بار (گردشی) 🔁
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 254412 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254896 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254894 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254811 | ⚡️Telegram - t.me/SOSkeyNET
   - name: توزیع بار (موقت) ⏳
     type: load-balance
     strategy: consistent-hashing
     url: https://api.v2fly.org/checkConnection.svgz
     interval: 600
     proxies:
-      - 254412 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254896 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254894 | ⚡️Telegram - t.me/SOSkeyNET
+      - 254811 | ⚡️Telegram - t.me/SOSkeyNET
   - name: دانلود منیجر 📥
     type: select
     proxies:
